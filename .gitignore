@@ -1,0 +1,53 @@
+# ---------- Unity ----------
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/[Aa]ssets/AssetStoreTools*
+/[Aa]ssets/Plugins/Editor/JetBrains*
+
+# Unity 自动生成的工程文件
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# 构建产物
+*.apk
+*.aab
+*.unitypackage
+*.app
+crashlytics-build.properties
+sysinfo.txt
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- 第三方大体积资源（Unity 官方 Fantasy Kingdom 示例）----------
+# 这些资源使用 Non-standard EULA：仅限学习/教育，禁止再分发。
+# 因此不入库，本地保留；clone 后需自行从 Unity Asset Store 获取后放回。
+/[Aa]ssets/[Aa]rt/
+/[Aa]ssets/[Aa]udio/
+/[Aa]ssets/[Tt]errain/
+
+# 角色 GLB 预览文件（FBX 已入库，GLB 只用于网页预览）
+/[Aa]ssets/**/*.glb
