@@ -1,0 +1,1498 @@
+PASS catalog resolves imported meshes
+PASS Composition_107_LOD0 retains building geometry
+PASS Composition_107_LOD1 retains building geometry
+PASS Composition_107_LOD2 retains building geometry
+PASS Composition_107_SP retains building geometry
+PASS Composition_108_LOD0 retains building geometry
+PASS Composition_108_LOD1 retains building geometry
+PASS Composition_108_LOD2 retains building geometry
+PASS Composition_108_SP retains building geometry
+PASS Composition_17_LOD0 retains building geometry
+PASS Composition_17_LOD1 retains building geometry
+PASS Composition_17_LOD2 retains building geometry
+PASS Composition_17A_SP retains building geometry
+PASS Composition_18_LOD0 retains building geometry
+PASS Composition_18_LOD1 retains building geometry
+PASS Composition_18_LOD2 retains building geometry
+PASS Composition_18_SP retains building geometry
+PASS Composition_19_LOD0 retains building geometry
+PASS Composition_19_LOD1 retains building geometry
+PASS Composition_19_LOD2 retains building geometry
+PASS Composition_19_SP retains building geometry
+PASS Composition_20_LOD0 retains building geometry
+PASS Composition_20_LOD1 retains building geometry
+PASS Composition_20_LOD2 retains building geometry
+PASS Composition_20_SP retains building geometry
+PASS Composition_21_LOD0 retains building geometry
+PASS Composition_21_LOD1 retains building geometry
+PASS Composition_21_LOD2 retains building geometry
+PASS Composition_21_SP retains building geometry
+PASS Composition_22_LOD0 retains building geometry
+PASS Composition_22_LOD1 retains building geometry
+PASS Composition_22_LOD2 retains building geometry
+PASS Composition_22_SP retains building geometry
+PASS Composition_23_LOD0 retains building geometry
+PASS Composition_23_LOD1 retains building geometry
+PASS Composition_23_LOD2 retains building geometry
+PASS Composition_23_SP retains building geometry
+PASS Composition_24_LOD0 retains building geometry
+PASS Composition_24_LOD1 retains building geometry
+PASS Composition_24_LOD2 retains building geometry
+PASS Composition_24_SP retains building geometry
+PASS Composition_25_LOD0 retains building geometry
+PASS Composition_25_LOD1 retains building geometry
+PASS Composition_25_LOD2 retains building geometry
+PASS Composition_25_SP retains building geometry
+PASS Composition_26_LOD0 retains building geometry
+PASS Composition_26_LOD1 retains building geometry
+PASS Composition_26_LOD2 retains building geometry
+PASS Composition_26_SP retains building geometry
+PASS Composition_28_LOD0 retains building geometry
+PASS Composition_28_LOD1 retains building geometry
+PASS Composition_28_LOD2 retains building geometry
+PASS Composition_28_SP retains building geometry
+PASS Composition_29_LOD0 retains building geometry
+PASS Composition_29_LOD1 retains building geometry
+PASS Composition_29_LOD2 retains building geometry
+PASS Composition_29_SP retains building geometry
+PASS Composition_82_LOD0 retains building geometry
+PASS Composition_82_LOD1 retains building geometry
+PASS Composition_82_LOD2 retains building geometry
+PASS Composition_82_SP retains building geometry
+PASS Composition_83_LOD0 retains building geometry
+PASS Composition_83_LOD1 retains building geometry
+PASS Composition_83_LOD2 retains building geometry
+PASS Composition_83_SP retains building geometry
+PASS Composition_92_LOD0 retains building geometry
+PASS Composition_92_LOD1 retains building geometry
+PASS Composition_92_LOD2 retains building geometry
+PASS Composition_92_SP retains building geometry
+PASS Composition_94_LOD0 retains building geometry
+PASS Composition_94_LOD1 retains building geometry
+PASS Composition_94_LOD2 retains building geometry
+PASS Composition_94_SP retains building geometry
+PASS Composition_95_LOD0 retains building geometry
+PASS Composition_95_LOD1 retains building geometry
+PASS Composition_95_LOD2 retains building geometry
+PASS Composition_95_SP retains building geometry
+PASS Composition_96_LOD0 retains building geometry
+PASS Composition_96_LOD1 retains building geometry
+PASS Composition_96_LOD2 retains building geometry
+PASS Composition_96_SP retains building geometry
+PASS Preset_Blacksmith_01_LOD0 retains building geometry
+PASS Preset_Blacksmith_01_LOD1 retains building geometry
+PASS Preset_Blacksmith_01_LOD2 retains building geometry
+PASS Preset_Blacksmith_01_SP retains building geometry
+PASS Preset_Church_01_A_LOD0 retains building geometry
+PASS Preset_Church_01_A_LOD1 retains building geometry
+PASS Preset_Church_01_A_LOD2 retains building geometry
+PASS Preset_Church_01_A_SP retains building geometry
+PASS Preset_Church_01_B_LOD0 retains building geometry
+PASS Preset_Church_01_B_LOD1 retains building geometry
+PASS Preset_Church_01_B_LOD2 retains building geometry
+PASS Preset_Church_01_B_SP retains building geometry
+PASS Preset_House_01_A_LOD0 retains building geometry
+PASS Preset_House_01_A_LOD1 retains building geometry
+PASS Preset_House_01_A_LOD2 retains building geometry
+PASS Preset_House_01_A_SP retains building geometry
+PASS Preset_House_01_B_LOD0 retains building geometry
+PASS Preset_House_01_B_LOD1 retains building geometry
+PASS Preset_House_01_B_LOD2 retains building geometry
+PASS Preset_House_01_B_SP retains building geometry
+PASS Preset_House_02_A_LOD0 retains building geometry
+PASS Preset_House_02_A_LOD1 retains building geometry
+PASS Preset_House_02_A_LOD2 retains building geometry
+PASS Preset_House_02_A_SP retains building geometry
+PASS Preset_House_02_B_LOD0 retains building geometry
+PASS Preset_House_02_B_LOD1 retains building geometry
+PASS Preset_House_02_B_LOD2 retains building geometry
+PASS Preset_House_02_B_SP retains building geometry
+PASS Preset_House_02_C_LOD0 retains building geometry
+PASS Preset_House_02_C_LOD1 retains building geometry
+PASS Preset_House_02_C_LOD2 retains building geometry
+PASS Preset_House_02_C_SP retains building geometry
+PASS Preset_House_03_LOD0 retains building geometry
+PASS Preset_House_03_LOD1 retains building geometry
+PASS Preset_House_03_LOD2 retains building geometry
+PASS Preset_House_03_SP retains building geometry
+PASS Preset_House_04_LOD0 retains building geometry
+PASS Preset_House_04_LOD1 retains building geometry
+PASS Preset_House_04_LOD2 retains building geometry
+PASS Preset_House_04_SP retains building geometry
+PASS Preset_House_05_LOD0 retains building geometry
+PASS Preset_House_05_LOD1 retains building geometry
+PASS Preset_House_05_LOD2 retains building geometry
+PASS Preset_House_05_SP retains building geometry
+PASS Preset_House_06_LOD0 retains building geometry
+PASS Preset_House_06_LOD1 retains building geometry
+PASS Preset_House_06_LOD2 retains building geometry
+PASS Preset_House_06_SP retains building geometry
+PASS Preset_House_07_LOD0 retains building geometry
+PASS Preset_House_07_LOD1 retains building geometry
+PASS Preset_House_07_LOD2 retains building geometry
+PASS Preset_House_07_SP retains building geometry
+PASS Preset_House_08_LOD0 retains building geometry
+PASS Preset_House_08_LOD1 retains building geometry
+PASS Preset_House_08_LOD2 retains building geometry
+PASS Preset_House_08_SP retains building geometry
+PASS Preset_House_09_A_LOD0 retains building geometry
+PASS Preset_House_09_A_LOD1 retains building geometry
+PASS Preset_House_09_A_LOD2 retains building geometry
+PASS Preset_House_09_A_SP retains building geometry
+PASS Preset_House_09_B_LOD0 retains building geometry
+PASS Preset_House_09_B_LOD1 retains building geometry
+PASS Preset_House_09_B_LOD2 retains building geometry
+PASS Preset_House_09_B_SP retains building geometry
+PASS Preset_House_09_C_LOD0 retains building geometry
+PASS Preset_House_09_C_LOD1 retains building geometry
+PASS Preset_House_09_C_LOD2 retains building geometry
+PASS Preset_House_09_C_SP retains building geometry
+PASS Preset_House_09_D_LOD0 retains building geometry
+PASS Preset_House_09_D_LOD1 retains building geometry
+PASS Preset_House_09_D_LOD2 retains building geometry
+PASS Preset_House_09_D_SP retains building geometry
+PASS Preset_House_10_LOD0 retains building geometry
+PASS Preset_House_10_LOD1 retains building geometry
+PASS Preset_House_10_LOD2 retains building geometry
+PASS Preset_House_10_SP retains building geometry
+PASS Preset_House_Archway_01_LOD0 retains building geometry
+PASS Preset_House_Archway_01_LOD1 retains building geometry
+PASS Preset_House_Archway_01_LOD2 retains building geometry
+PASS Preset_House_Archway_01_SP retains building geometry
+PASS Preset_House_Archway_02_LOD0 retains building geometry
+PASS Preset_House_Archway_02_LOD1 retains building geometry
+PASS Preset_House_Archway_02_LOD2 retains building geometry
+PASS Preset_House_Archway_02_SP retains building geometry
+PASS Preset_House_Windmill_01_LOD0 retains building geometry
+PASS Preset_House_Windmill_01_LOD1 retains building geometry
+PASS Preset_House_Windmill_01_LOD2 retains building geometry
+PASS Preset_House_Windmill_01_SP retains building geometry
+PASS Preset_Hut_01_LOD0 retains building geometry
+PASS Preset_Hut_01_LOD1 retains building geometry
+PASS Preset_Hut_01_LOD2 retains building geometry
+PASS Preset_Hut_01_SP retains building geometry
+PASS Preset_Hut_02_LOD0 retains building geometry
+PASS Preset_Hut_02_LOD1 retains building geometry
+PASS Preset_Hut_02_LOD2 retains building geometry
+PASS Preset_Hut_02_SP retains building geometry
+PASS Preset_Outhouse_01_LOD0 retains building geometry
+PASS Preset_Outhouse_01_LOD1 retains building geometry
+PASS Preset_Outhouse_01_LOD2 retains building geometry
+PASS Preset_Outhouse_01_SP retains building geometry
+PASS Preset_Shelter_01_LOD0 retains building geometry
+PASS Preset_Shelter_01_LOD1 retains building geometry
+PASS Preset_Shelter_01_LOD2 retains building geometry
+PASS Preset_Shelter_01_SP retains building geometry
+PASS Preset_Stables_01_LOD0 retains building geometry
+PASS Preset_Stables_01_LOD1 retains building geometry
+PASS Preset_Stables_01_LOD2 retains building geometry
+PASS Preset_Stables_01_SP retains building geometry
+PASS Preset_Tavern_01_LOD0 retains building geometry
+PASS Preset_Tavern_01_LOD1 retains building geometry
+PASS Preset_Tavern_01_LOD2 retains building geometry
+PASS Preset_Tavern_01_SP retains building geometry
+PASS Preset_Tower_01_LOD0 retains building geometry
+PASS Preset_Tower_01_LOD1 retains building geometry
+PASS Preset_Tower_01_LOD2 retains building geometry
+PASS Preset_Tower_01_SP retains building geometry
+PASS Composition_107_LOD0 spawns all doors
+PASS Composition_107_LOD0 setup is idempotent
+PASS Composition_107_LOD0 replaces old collision
+PASS Composition_107_LOD0 preserves filtered submesh
+PASS Composition_107_LOD0 filtered collision uses door frame
+PASS Composition_107_LOD0 doors persist across LODs
+PASS Composition_107_LOD0 door0 closed collider
+PASS Composition_107_LOD0 door0 frame has clear opening
+PASS Composition_107_LOD0 door0 opens passage
+PASS Composition_107_LOD0 door0 reaches open pose
+PASS Composition_107_LOD0 door0 closes exactly
+PASS Composition_108_LOD0 spawns all doors
+PASS Composition_108_LOD0 setup is idempotent
+PASS Composition_108_LOD0 replaces old collision
+PASS Composition_108_LOD0 preserves filtered submesh
+PASS Composition_108_LOD0 filtered collision uses door frame
+PASS Composition_108_LOD0 doors persist across LODs
+PASS Composition_108_LOD0 door0 closed collider
+PASS Composition_108_LOD0 door0 frame has clear opening
+PASS Composition_108_LOD0 door0 opens passage
+PASS Composition_108_LOD0 door0 reaches open pose
+PASS Composition_108_LOD0 door0 closes exactly
+PASS Composition_17_LOD0 spawns all doors
+PASS Composition_17_LOD0 setup is idempotent
+PASS Composition_17_LOD0 replaces old collision
+PASS Composition_17_LOD0 preserves filtered submesh
+PASS Composition_17_LOD0 filtered collision uses door frame
+PASS Composition_17_LOD0 doors persist across LODs
+PASS Composition_17_LOD0 door0 closed collider
+PASS Composition_17_LOD0 door0 frame has clear opening
+PASS Composition_17_LOD0 door0 opens passage
+PASS Composition_17_LOD0 door0 reaches open pose
+PASS Composition_17_LOD0 door0 closes exactly
+PASS Composition_18_LOD0 spawns all doors
+PASS Composition_18_LOD0 setup is idempotent
+PASS Composition_18_LOD0 replaces old collision
+PASS Composition_18_LOD0 preserves filtered submesh
+PASS Composition_18_LOD0 filtered collision uses door frame
+PASS Composition_18_LOD0 doors persist across LODs
+PASS Composition_18_LOD0 door0 closed collider
+PASS Composition_18_LOD0 door0 frame has clear opening
+PASS Composition_18_LOD0 door0 opens passage
+PASS Composition_18_LOD0 door0 reaches open pose
+PASS Composition_18_LOD0 door0 closes exactly
+PASS Composition_18_LOD0 door1 closed collider
+PASS Composition_18_LOD0 door1 frame has clear opening
+PASS Composition_18_LOD0 door1 opens passage
+PASS Composition_18_LOD0 door1 reaches open pose
+PASS Composition_18_LOD0 door1 closes exactly
+PASS Composition_19_LOD0 spawns all doors
+PASS Composition_19_LOD0 setup is idempotent
+PASS Composition_19_LOD0 replaces old collision
+PASS Composition_19_LOD0 preserves filtered submesh
+PASS Composition_19_LOD0 filtered collision uses door frame
+PASS Composition_19_LOD0 doors persist across LODs
+PASS Composition_19_LOD0 door0 closed collider
+PASS Composition_19_LOD0 door0 frame has clear opening
+PASS Composition_19_LOD0 door0 opens passage
+PASS Composition_19_LOD0 door0 reaches open pose
+PASS Composition_19_LOD0 door0 closes exactly
+PASS Composition_19_LOD0 door1 closed collider
+PASS Composition_19_LOD0 door1 frame has clear opening
+PASS Composition_19_LOD0 door1 opens passage
+PASS Composition_19_LOD0 door1 reaches open pose
+PASS Composition_19_LOD0 door1 closes exactly
+PASS Composition_20_LOD0 spawns all doors
+PASS Composition_20_LOD0 setup is idempotent
+PASS Composition_20_LOD0 replaces old collision
+PASS Composition_20_LOD0 preserves filtered submesh
+PASS Composition_20_LOD0 filtered collision uses door frame
+PASS Composition_20_LOD0 doors persist across LODs
+PASS Composition_20_LOD0 door0 closed collider
+PASS Composition_20_LOD0 door0 frame has clear opening
+PASS Composition_20_LOD0 door0 opens passage
+PASS Composition_20_LOD0 door0 reaches open pose
+PASS Composition_20_LOD0 door0 closes exactly
+PASS Composition_20_LOD0 door1 closed collider
+PASS Composition_20_LOD0 door1 frame has clear opening
+PASS Composition_20_LOD0 door1 opens passage
+PASS Composition_20_LOD0 door1 reaches open pose
+PASS Composition_20_LOD0 door1 closes exactly
+PASS Composition_21_LOD0 spawns all doors
+PASS Composition_21_LOD0 setup is idempotent
+PASS Composition_21_LOD0 replaces old collision
+PASS Composition_21_LOD0 preserves filtered submesh
+PASS Composition_21_LOD0 filtered collision uses door frame
+PASS Composition_21_LOD0 doors persist across LODs
+PASS Composition_21_LOD0 door0 closed collider
+PASS Composition_21_LOD0 door0 frame has clear opening
+PASS Composition_21_LOD0 door0 opens passage
+PASS Composition_21_LOD0 door0 reaches open pose
+PASS Composition_21_LOD0 door0 closes exactly
+PASS Composition_21_LOD0 door1 closed collider
+PASS Composition_21_LOD0 door1 frame has clear opening
+PASS Composition_21_LOD0 door1 opens passage
+PASS Composition_21_LOD0 door1 reaches open pose
+PASS Composition_21_LOD0 door1 closes exactly
+PASS Composition_22_LOD0 spawns all doors
+PASS Composition_22_LOD0 setup is idempotent
+PASS Composition_22_LOD0 replaces old collision
+PASS Composition_22_LOD0 preserves filtered submesh
+PASS Composition_22_LOD0 filtered collision uses door frame
+PASS Composition_22_LOD0 doors persist across LODs
+PASS Composition_22_LOD0 door0 closed collider
+PASS Composition_22_LOD0 door0 frame has clear opening
+PASS Composition_22_LOD0 door0 opens passage
+PASS Composition_22_LOD0 door0 reaches open pose
+PASS Composition_22_LOD0 door0 closes exactly
+PASS Composition_22_LOD0 door1 closed collider
+PASS Composition_22_LOD0 door1 frame has clear opening
+PASS Composition_22_LOD0 door1 opens passage
+PASS Composition_22_LOD0 door1 reaches open pose
+PASS Composition_22_LOD0 door1 closes exactly
+PASS Composition_22_LOD0 door2 closed collider
+PASS Composition_22_LOD0 door2 frame has clear opening
+PASS Composition_22_LOD0 door2 opens passage
+PASS Composition_22_LOD0 door2 reaches open pose
+PASS Composition_22_LOD0 door2 closes exactly
+PASS Composition_22_LOD0 door3 closed collider
+PASS Composition_22_LOD0 door3 frame has clear opening
+PASS Composition_22_LOD0 door3 opens passage
+PASS Composition_22_LOD0 door3 reaches open pose
+PASS Composition_22_LOD0 door3 closes exactly
+PASS Composition_23_LOD0 spawns all doors
+PASS Composition_23_LOD0 setup is idempotent
+PASS Composition_23_LOD0 replaces old collision
+PASS Composition_23_LOD0 preserves filtered submesh
+PASS Composition_23_LOD0 filtered collision uses door frame
+PASS Composition_23_LOD0 doors persist across LODs
+PASS Composition_23_LOD0 door0 closed collider
+PASS Composition_23_LOD0 door0 frame has clear opening
+PASS Composition_23_LOD0 door0 opens passage
+PASS Composition_23_LOD0 door0 reaches open pose
+PASS Composition_23_LOD0 door0 closes exactly
+PASS Composition_23_LOD0 door1 closed collider
+PASS Composition_23_LOD0 door1 frame has clear opening
+PASS Composition_23_LOD0 door1 opens passage
+PASS Composition_23_LOD0 door1 reaches open pose
+PASS Composition_23_LOD0 door1 closes exactly
+PASS Composition_24_LOD0 spawns all doors
+PASS Composition_24_LOD0 setup is idempotent
+PASS Composition_24_LOD0 replaces old collision
+PASS Composition_24_LOD0 preserves filtered submesh
+PASS Composition_24_LOD0 filtered collision uses door frame
+PASS Composition_24_LOD0 doors persist across LODs
+PASS Composition_24_LOD0 door0 closed collider
+PASS Composition_24_LOD0 door0 frame has clear opening
+PASS Composition_24_LOD0 door0 opens passage
+PASS Composition_24_LOD0 door0 reaches open pose
+PASS Composition_24_LOD0 door0 closes exactly
+PASS Composition_24_LOD0 door1 closed collider
+PASS Composition_24_LOD0 door1 frame has clear opening
+PASS Composition_24_LOD0 door1 opens passage
+PASS Composition_24_LOD0 door1 reaches open pose
+PASS Composition_24_LOD0 door1 closes exactly
+PASS Composition_25_LOD0 spawns all doors
+PASS Composition_25_LOD0 setup is idempotent
+PASS Composition_25_LOD0 replaces old collision
+PASS Composition_25_LOD0 preserves filtered submesh
+PASS Composition_25_LOD0 filtered collision uses door frame
+PASS Composition_25_LOD0 doors persist across LODs
+PASS Composition_25_LOD0 door0 closed collider
+PASS Composition_25_LOD0 door0 frame has clear opening
+PASS Composition_25_LOD0 door0 opens passage
+PASS Composition_25_LOD0 door0 reaches open pose
+PASS Composition_25_LOD0 door0 closes exactly
+PASS Composition_25_LOD0 door1 closed collider
+PASS Composition_25_LOD0 door1 frame has clear opening
+PASS Composition_25_LOD0 door1 opens passage
+PASS Composition_25_LOD0 door1 reaches open pose
+PASS Composition_25_LOD0 door1 closes exactly
+PASS Composition_25_LOD0 door2 closed collider
+PASS Composition_25_LOD0 door2 frame has clear opening
+PASS Composition_25_LOD0 door2 opens passage
+PASS Composition_25_LOD0 door2 reaches open pose
+PASS Composition_25_LOD0 door2 closes exactly
+PASS Composition_25_LOD0 door3 closed collider
+PASS Composition_25_LOD0 door3 frame has clear opening
+PASS Composition_25_LOD0 door3 opens passage
+PASS Composition_25_LOD0 door3 reaches open pose
+PASS Composition_25_LOD0 door3 closes exactly
+PASS Composition_26_LOD0 spawns all doors
+PASS Composition_26_LOD0 setup is idempotent
+PASS Composition_26_LOD0 replaces old collision
+PASS Composition_26_LOD0 preserves filtered submesh
+PASS Composition_26_LOD0 filtered collision uses door frame
+PASS Composition_26_LOD0 doors persist across LODs
+PASS Composition_26_LOD0 door0 closed collider
+PASS Composition_26_LOD0 door0 frame has clear opening
+PASS Composition_26_LOD0 door0 opens passage
+PASS Composition_26_LOD0 door0 reaches open pose
+PASS Composition_26_LOD0 door0 closes exactly
+PASS Composition_26_LOD0 door1 closed collider
+PASS Composition_26_LOD0 door1 frame has clear opening
+PASS Composition_26_LOD0 door1 opens passage
+PASS Composition_26_LOD0 door1 reaches open pose
+PASS Composition_26_LOD0 door1 closes exactly
+PASS Composition_28_LOD0 spawns all doors
+PASS Composition_28_LOD0 setup is idempotent
+PASS Composition_28_LOD0 replaces old collision
+PASS Composition_28_LOD0 preserves filtered submesh
+PASS Composition_28_LOD0 filtered collision uses door frame
+PASS Composition_28_LOD0 doors persist across LODs
+PASS Composition_28_LOD0 door0 closed collider
+PASS Composition_28_LOD0 door0 frame has clear opening
+PASS Composition_28_LOD0 door0 opens passage
+PASS Composition_28_LOD0 door0 reaches open pose
+PASS Composition_28_LOD0 door0 closes exactly
+PASS Composition_28_LOD0 door1 closed collider
+PASS Composition_28_LOD0 door1 frame has clear opening
+PASS Composition_28_LOD0 door1 opens passage
+PASS Composition_28_LOD0 door1 reaches open pose
+PASS Composition_28_LOD0 door1 closes exactly
+PASS Composition_28_LOD0 door2 closed collider
+PASS Composition_28_LOD0 door2 frame has clear opening
+PASS Composition_28_LOD0 door2 opens passage
+PASS Composition_28_LOD0 door2 reaches open pose
+PASS Composition_28_LOD0 door2 closes exactly
+PASS Composition_28_LOD0 door3 closed collider
+PASS Composition_28_LOD0 door3 frame has clear opening
+PASS Composition_28_LOD0 door3 opens passage
+PASS Composition_28_LOD0 door3 reaches open pose
+PASS Composition_28_LOD0 door3 closes exactly
+PASS Composition_29_LOD0 spawns all doors
+PASS Composition_29_LOD0 setup is idempotent
+PASS Composition_29_LOD0 replaces old collision
+PASS Composition_29_LOD0 preserves filtered submesh
+PASS Composition_29_LOD0 filtered collision uses door frame
+PASS Composition_29_LOD0 doors persist across LODs
+PASS Composition_29_LOD0 door0 closed collider
+PASS Composition_29_LOD0 door0 frame has clear opening
+PASS Composition_29_LOD0 door0 opens passage
+PASS Composition_29_LOD0 door0 reaches open pose
+PASS Composition_29_LOD0 door0 closes exactly
+PASS Composition_29_LOD0 door1 closed collider
+PASS Composition_29_LOD0 door1 frame has clear opening
+PASS Composition_29_LOD0 door1 opens passage
+PASS Composition_29_LOD0 door1 reaches open pose
+PASS Composition_29_LOD0 door1 closes exactly
+PASS Composition_29_LOD0 door2 closed collider
+PASS Composition_29_LOD0 door2 frame has clear opening
+PASS Composition_29_LOD0 door2 opens passage
+PASS Composition_29_LOD0 door2 reaches open pose
+PASS Composition_29_LOD0 door2 closes exactly
+PASS Composition_29_LOD0 door3 closed collider
+PASS Composition_29_LOD0 door3 frame has clear opening
+PASS Composition_29_LOD0 door3 opens passage
+PASS Composition_29_LOD0 door3 reaches open pose
+PASS Composition_29_LOD0 door3 closes exactly
+PASS Composition_82_LOD0 spawns all doors
+PASS Composition_82_LOD0 setup is idempotent
+PASS Composition_82_LOD0 replaces old collision
+PASS Composition_82_LOD0 preserves filtered submesh
+PASS Composition_82_LOD0 filtered collision uses door frame
+PASS Composition_82_LOD0 doors persist across LODs
+PASS Composition_82_LOD0 door0 closed collider
+PASS Composition_82_LOD0 door0 frame has clear opening
+PASS Composition_82_LOD0 door0 opens passage
+PASS Composition_82_LOD0 door0 reaches open pose
+PASS Composition_82_LOD0 door0 closes exactly
+PASS Composition_82_LOD0 door1 closed collider
+PASS Composition_82_LOD0 door1 frame has clear opening
+PASS Composition_82_LOD0 door1 opens passage
+PASS Composition_82_LOD0 door1 reaches open pose
+PASS Composition_82_LOD0 door1 closes exactly
+PASS Composition_83_LOD0 spawns all doors
+PASS Composition_83_LOD0 setup is idempotent
+PASS Composition_83_LOD0 replaces old collision
+PASS Composition_83_LOD0 preserves filtered submesh
+PASS Composition_83_LOD0 filtered collision uses door frame
+PASS Composition_83_LOD0 doors persist across LODs
+PASS Composition_83_LOD0 door0 closed collider
+PASS Composition_83_LOD0 door0 frame has clear opening
+PASS Composition_83_LOD0 door0 opens passage
+PASS Composition_83_LOD0 door0 reaches open pose
+PASS Composition_83_LOD0 door0 closes exactly
+PASS Composition_83_LOD0 door1 closed collider
+PASS Composition_83_LOD0 door1 frame has clear opening
+PASS Composition_83_LOD0 door1 opens passage
+PASS Composition_83_LOD0 door1 reaches open pose
+PASS Composition_83_LOD0 door1 closes exactly
+PASS Composition_92_LOD0 spawns all doors
+PASS Composition_92_LOD0 setup is idempotent
+PASS Composition_92_LOD0 replaces old collision
+PASS Composition_92_LOD0 preserves filtered submesh
+PASS Composition_92_LOD0 filtered collision uses door frame
+PASS Composition_92_LOD0 doors persist across LODs
+PASS Composition_92_LOD0 door0 closed collider
+PASS Composition_92_LOD0 door0 frame has clear opening
+PASS Composition_92_LOD0 door0 opens passage
+PASS Composition_92_LOD0 door0 reaches open pose
+PASS Composition_92_LOD0 door0 closes exactly
+PASS Composition_92_LOD0 door1 closed collider
+PASS Composition_92_LOD0 door1 frame has clear opening
+PASS Composition_92_LOD0 door1 opens passage
+PASS Composition_92_LOD0 door1 reaches open pose
+PASS Composition_92_LOD0 door1 closes exactly
+PASS Composition_92_LOD0 door2 closed collider
+PASS Composition_92_LOD0 door2 frame has clear opening
+PASS Composition_92_LOD0 door2 opens passage
+PASS Composition_92_LOD0 door2 reaches open pose
+PASS Composition_92_LOD0 door2 closes exactly
+PASS Composition_92_LOD0 door3 closed collider
+PASS Composition_92_LOD0 door3 frame has clear opening
+PASS Composition_92_LOD0 door3 opens passage
+PASS Composition_92_LOD0 door3 reaches open pose
+PASS Composition_92_LOD0 door3 closes exactly
+PASS Composition_94_LOD0 spawns all doors
+PASS Composition_94_LOD0 setup is idempotent
+PASS Composition_94_LOD0 replaces old collision
+PASS Composition_94_LOD0 preserves filtered submesh
+PASS Composition_94_LOD0 filtered collision uses door frame
+PASS Composition_94_LOD0 doors persist across LODs
+PASS Composition_94_LOD0 door0 closed collider
+PASS Composition_94_LOD0 door0 frame has clear opening
+PASS Composition_94_LOD0 door0 opens passage
+PASS Composition_94_LOD0 door0 reaches open pose
+PASS Composition_94_LOD0 door0 closes exactly
+PASS Composition_95_LOD0 spawns all doors
+PASS Composition_95_LOD0 setup is idempotent
+PASS Composition_95_LOD0 replaces old collision
+PASS Composition_95_LOD0 preserves filtered submesh
+PASS Composition_95_LOD0 filtered collision uses door frame
+PASS Composition_95_LOD0 doors persist across LODs
+PASS Composition_95_LOD0 door0 closed collider
+PASS Composition_95_LOD0 door0 frame has clear opening
+PASS Composition_95_LOD0 door0 opens passage
+PASS Composition_95_LOD0 door0 reaches open pose
+PASS Composition_95_LOD0 door0 closes exactly
+PASS Composition_95_LOD0 door1 closed collider
+PASS Composition_95_LOD0 door1 frame has clear opening
+PASS Composition_95_LOD0 door1 opens passage
+PASS Composition_95_LOD0 door1 reaches open pose
+PASS Composition_95_LOD0 door1 closes exactly
+PASS Composition_95_LOD0 door2 closed collider
+PASS Composition_95_LOD0 door2 frame has clear opening
+PASS Composition_95_LOD0 door2 opens passage
+PASS Composition_95_LOD0 door2 reaches open pose
+PASS Composition_95_LOD0 door2 closes exactly
+PASS Composition_96_LOD0 spawns all doors
+PASS Composition_96_LOD0 setup is idempotent
+PASS Composition_96_LOD0 replaces old collision
+PASS Composition_96_LOD0 preserves filtered submesh
+PASS Composition_96_LOD0 filtered collision uses door frame
+PASS Composition_96_LOD0 doors persist across LODs
+PASS Composition_96_LOD0 door0 closed collider
+PASS Composition_96_LOD0 door0 frame has clear opening
+PASS Composition_96_LOD0 door0 opens passage
+PASS Composition_96_LOD0 door0 reaches open pose
+PASS Composition_96_LOD0 door0 closes exactly
+PASS Preset_Blacksmith_01_LOD0 spawns all doors
+PASS Preset_Blacksmith_01_LOD0 setup is idempotent
+PASS Preset_Blacksmith_01_LOD0 replaces old collision
+PASS Preset_Blacksmith_01_LOD0 preserves filtered submesh
+PASS Preset_Blacksmith_01_LOD0 filtered collision uses door frame
+PASS Preset_Blacksmith_01_LOD0 doors persist across LODs
+PASS Preset_Blacksmith_01_LOD0 door0 closed collider
+PASS Preset_Blacksmith_01_LOD0 door0 frame has clear opening
+PASS Preset_Blacksmith_01_LOD0 door0 opens passage
+PASS Preset_Blacksmith_01_LOD0 door0 reaches open pose
+PASS Preset_Blacksmith_01_LOD0 door0 closes exactly
+PASS Preset_Church_01_A_LOD0 spawns all doors
+PASS Preset_Church_01_A_LOD0 setup is idempotent
+PASS Preset_Church_01_A_LOD0 replaces old collision
+PASS Preset_Church_01_A_LOD0 preserves filtered submesh
+PASS Preset_Church_01_A_LOD0 filtered collision uses door frame
+PASS Preset_Church_01_A_LOD0 doors persist across LODs
+PASS Preset_Church_01_A_LOD0 door0 closed collider
+PASS Preset_Church_01_A_LOD0 door0 frame has clear opening
+PASS Preset_Church_01_A_LOD0 door0 opens passage
+PASS Preset_Church_01_A_LOD0 door0 reaches open pose
+PASS Preset_Church_01_A_LOD0 door0 closes exactly
+PASS Preset_Church_01_B_LOD0 spawns all doors
+PASS Preset_Church_01_B_LOD0 setup is idempotent
+PASS Preset_Church_01_B_LOD0 replaces old collision
+PASS Preset_Church_01_B_LOD0 preserves filtered submesh
+PASS Preset_Church_01_B_LOD0 filtered collision uses door frame
+PASS Preset_Church_01_B_LOD0 doors persist across LODs
+PASS Preset_Church_01_B_LOD0 door0 closed collider
+PASS Preset_Church_01_B_LOD0 door0 frame has clear opening
+PASS Preset_Church_01_B_LOD0 door0 opens passage
+PASS Preset_Church_01_B_LOD0 door0 reaches open pose
+PASS Preset_Church_01_B_LOD0 door0 closes exactly
+PASS Preset_House_01_A_LOD0 spawns all doors
+PASS Preset_House_01_A_LOD0 setup is idempotent
+PASS Preset_House_01_A_LOD0 replaces old collision
+PASS Preset_House_01_A_LOD0 preserves filtered submesh
+PASS Preset_House_01_A_LOD0 filtered collision uses door frame
+PASS Preset_House_01_A_LOD0 doors persist across LODs
+PASS Preset_House_01_A_LOD0 door0 closed collider
+PASS Preset_House_01_A_LOD0 door0 frame has clear opening
+PASS Preset_House_01_A_LOD0 door0 opens passage
+PASS Preset_House_01_A_LOD0 door0 reaches open pose
+PASS Preset_House_01_A_LOD0 door0 closes exactly
+PASS Preset_House_01_B_LOD0 spawns all doors
+PASS Preset_House_01_B_LOD0 setup is idempotent
+PASS Preset_House_01_B_LOD0 replaces old collision
+PASS Preset_House_01_B_LOD0 preserves filtered submesh
+PASS Preset_House_01_B_LOD0 filtered collision uses door frame
+PASS Preset_House_01_B_LOD0 doors persist across LODs
+PASS Preset_House_01_B_LOD0 door0 closed collider
+PASS Preset_House_01_B_LOD0 door0 frame has clear opening
+PASS Preset_House_01_B_LOD0 door0 opens passage
+PASS Preset_House_01_B_LOD0 door0 reaches open pose
+PASS Preset_House_01_B_LOD0 door0 closes exactly
+PASS Preset_House_02_A_LOD0 spawns all doors
+PASS Preset_House_02_A_LOD0 setup is idempotent
+PASS Preset_House_02_A_LOD0 replaces old collision
+PASS Preset_House_02_A_LOD0 preserves filtered submesh
+PASS Preset_House_02_A_LOD0 filtered collision uses door frame
+PASS Preset_House_02_A_LOD0 doors persist across LODs
+PASS Preset_House_02_A_LOD0 door0 closed collider
+PASS Preset_House_02_A_LOD0 door0 frame has clear opening
+PASS Preset_House_02_A_LOD0 door0 opens passage
+PASS Preset_House_02_A_LOD0 door0 reaches open pose
+PASS Preset_House_02_A_LOD0 door0 closes exactly
+PASS Preset_House_02_B_LOD0 spawns all doors
+PASS Preset_House_02_B_LOD0 setup is idempotent
+PASS Preset_House_02_B_LOD0 replaces old collision
+PASS Preset_House_02_B_LOD0 preserves filtered submesh
+PASS Preset_House_02_B_LOD0 filtered collision uses door frame
+PASS Preset_House_02_B_LOD0 doors persist across LODs
+PASS Preset_House_02_B_LOD0 door0 closed collider
+PASS Preset_House_02_B_LOD0 door0 frame has clear opening
+PASS Preset_House_02_B_LOD0 door0 opens passage
+PASS Preset_House_02_B_LOD0 door0 reaches open pose
+PASS Preset_House_02_B_LOD0 door0 closes exactly
+PASS Preset_House_02_C_LOD0 spawns all doors
+PASS Preset_House_02_C_LOD0 setup is idempotent
+PASS Preset_House_02_C_LOD0 replaces old collision
+PASS Preset_House_02_C_LOD0 preserves filtered submesh
+PASS Preset_House_02_C_LOD0 filtered collision uses door frame
+PASS Preset_House_02_C_LOD0 doors persist across LODs
+PASS Preset_House_02_C_LOD0 door0 closed collider
+PASS Preset_House_02_C_LOD0 door0 frame has clear opening
+PASS Preset_House_02_C_LOD0 door0 opens passage
+PASS Preset_House_02_C_LOD0 door0 reaches open pose
+PASS Preset_House_02_C_LOD0 door0 closes exactly
+PASS Preset_House_03_LOD0 spawns all doors
+PASS Preset_House_03_LOD0 setup is idempotent
+PASS Preset_House_03_LOD0 replaces old collision
+PASS Preset_House_03_LOD0 preserves filtered submesh
+PASS Preset_House_03_LOD0 filtered collision uses door frame
+PASS Preset_House_03_LOD0 doors persist across LODs
+PASS Preset_House_03_LOD0 door0 closed collider
+PASS Preset_House_03_LOD0 door0 frame has clear opening
+PASS Preset_House_03_LOD0 door0 opens passage
+PASS Preset_House_03_LOD0 door0 reaches open pose
+PASS Preset_House_03_LOD0 door0 closes exactly
+PASS Preset_House_04_LOD0 spawns all doors
+PASS Preset_House_04_LOD0 setup is idempotent
+PASS Preset_House_04_LOD0 replaces old collision
+PASS Preset_House_04_LOD0 preserves filtered submesh
+PASS Preset_House_04_LOD0 filtered collision uses door frame
+PASS Preset_House_04_LOD0 doors persist across LODs
+PASS Preset_House_04_LOD0 door0 closed collider
+PASS Preset_House_04_LOD0 door0 frame has clear opening
+PASS Preset_House_04_LOD0 door0 opens passage
+PASS Preset_House_04_LOD0 door0 reaches open pose
+PASS Preset_House_04_LOD0 door0 closes exactly
+PASS Preset_House_04_LOD0 door1 closed collider
+PASS Preset_House_04_LOD0 door1 frame has clear opening
+PASS Preset_House_04_LOD0 door1 opens passage
+PASS Preset_House_04_LOD0 door1 reaches open pose
+PASS Preset_House_04_LOD0 door1 closes exactly
+PASS Preset_House_05_LOD0 spawns all doors
+PASS Preset_House_05_LOD0 setup is idempotent
+PASS Preset_House_05_LOD0 replaces old collision
+PASS Preset_House_05_LOD0 preserves filtered submesh
+PASS Preset_House_05_LOD0 filtered collision uses door frame
+PASS Preset_House_05_LOD0 doors persist across LODs
+PASS Preset_House_05_LOD0 door0 closed collider
+PASS Preset_House_05_LOD0 door0 frame has clear opening
+PASS Preset_House_05_LOD0 door0 opens passage
+PASS Preset_House_05_LOD0 door0 reaches open pose
+PASS Preset_House_05_LOD0 door0 closes exactly
+PASS Preset_House_06_LOD0 spawns all doors
+PASS Preset_House_06_LOD0 setup is idempotent
+PASS Preset_House_06_LOD0 replaces old collision
+PASS Preset_House_06_LOD0 preserves filtered submesh
+PASS Preset_House_06_LOD0 filtered collision uses door frame
+PASS Preset_House_06_LOD0 doors persist across LODs
+PASS Preset_House_06_LOD0 door0 closed collider
+PASS Preset_House_06_LOD0 door0 frame has clear opening
+PASS Preset_House_06_LOD0 door0 opens passage
+PASS Preset_House_06_LOD0 door0 reaches open pose
+PASS Preset_House_06_LOD0 door0 closes exactly
+PASS Preset_House_07_LOD0 spawns all doors
+PASS Preset_House_07_LOD0 setup is idempotent
+PASS Preset_House_07_LOD0 replaces old collision
+PASS Preset_House_07_LOD0 preserves filtered submesh
+PASS Preset_House_07_LOD0 filtered collision uses door frame
+PASS Preset_House_07_LOD0 doors persist across LODs
+PASS Preset_House_07_LOD0 door0 closed collider
+PASS Preset_House_07_LOD0 door0 frame has clear opening
+PASS Preset_House_07_LOD0 door0 opens passage
+PASS Preset_House_07_LOD0 door0 reaches open pose
+PASS Preset_House_07_LOD0 door0 closes exactly
+PASS Preset_House_08_LOD0 spawns all doors
+PASS Preset_House_08_LOD0 setup is idempotent
+PASS Preset_House_08_LOD0 replaces old collision
+PASS Preset_House_08_LOD0 preserves filtered submesh
+PASS Preset_House_08_LOD0 filtered collision uses door frame
+PASS Preset_House_08_LOD0 doors persist across LODs
+PASS Preset_House_08_LOD0 door0 closed collider
+PASS Preset_House_08_LOD0 door0 frame has clear opening
+PASS Preset_House_08_LOD0 door0 opens passage
+PASS Preset_House_08_LOD0 door0 reaches open pose
+PASS Preset_House_08_LOD0 door0 closes exactly
+PASS Preset_House_08_LOD0 door1 closed collider
+PASS Preset_House_08_LOD0 door1 frame has clear opening
+PASS Preset_House_08_LOD0 door1 opens passage
+PASS Preset_House_08_LOD0 door1 reaches open pose
+PASS Preset_House_08_LOD0 door1 closes exactly
+PASS Preset_House_08_LOD0 door2 closed collider
+PASS Preset_House_08_LOD0 door2 frame has clear opening
+PASS Preset_House_08_LOD0 door2 opens passage
+PASS Preset_House_08_LOD0 door2 reaches open pose
+PASS Preset_House_08_LOD0 door2 closes exactly
+PASS Preset_House_09_A_LOD0 spawns all doors
+PASS Preset_House_09_A_LOD0 setup is idempotent
+PASS Preset_House_09_A_LOD0 replaces old collision
+PASS Preset_House_09_A_LOD0 preserves filtered submesh
+PASS Preset_House_09_A_LOD0 filtered collision uses door frame
+PASS Preset_House_09_A_LOD0 doors persist across LODs
+PASS Preset_House_09_A_LOD0 door0 closed collider
+PASS Preset_House_09_A_LOD0 door0 frame has clear opening
+PASS Preset_House_09_A_LOD0 door0 opens passage
+PASS Preset_House_09_A_LOD0 door0 reaches open pose
+PASS Preset_House_09_A_LOD0 door0 closes exactly
+PASS Preset_House_09_B_LOD0 spawns all doors
+PASS Preset_House_09_B_LOD0 setup is idempotent
+PASS Preset_House_09_B_LOD0 replaces old collision
+PASS Preset_House_09_B_LOD0 preserves filtered submesh
+PASS Preset_House_09_B_LOD0 filtered collision uses door frame
+PASS Preset_House_09_B_LOD0 doors persist across LODs
+PASS Preset_House_09_B_LOD0 door0 closed collider
+PASS Preset_House_09_B_LOD0 door0 frame has clear opening
+PASS Preset_House_09_B_LOD0 door0 opens passage
+PASS Preset_House_09_B_LOD0 door0 reaches open pose
+PASS Preset_House_09_B_LOD0 door0 closes exactly
+PASS Preset_House_09_C_LOD0 spawns all doors
+PASS Preset_House_09_C_LOD0 setup is idempotent
+PASS Preset_House_09_C_LOD0 replaces old collision
+PASS Preset_House_09_C_LOD0 preserves filtered submesh
+PASS Preset_House_09_C_LOD0 filtered collision uses door frame
+PASS Preset_House_09_C_LOD0 doors persist across LODs
+PASS Preset_House_09_C_LOD0 door0 closed collider
+PASS Preset_House_09_C_LOD0 door0 frame has clear opening
+PASS Preset_House_09_C_LOD0 door0 opens passage
+PASS Preset_House_09_C_LOD0 door0 reaches open pose
+PASS Preset_House_09_C_LOD0 door0 closes exactly
+PASS Preset_House_09_D_LOD0 spawns all doors
+PASS Preset_House_09_D_LOD0 setup is idempotent
+PASS Preset_House_09_D_LOD0 replaces old collision
+PASS Preset_House_09_D_LOD0 preserves filtered submesh
+PASS Preset_House_09_D_LOD0 filtered collision uses door frame
+PASS Preset_House_09_D_LOD0 doors persist across LODs
+PASS Preset_House_09_D_LOD0 door0 closed collider
+PASS Preset_House_09_D_LOD0 door0 frame has clear opening
+PASS Preset_House_09_D_LOD0 door0 opens passage
+PASS Preset_House_09_D_LOD0 door0 reaches open pose
+PASS Preset_House_09_D_LOD0 door0 closes exactly
+PASS Preset_House_10_LOD0 spawns all doors
+PASS Preset_House_10_LOD0 setup is idempotent
+PASS Preset_House_10_LOD0 replaces old collision
+PASS Preset_House_10_LOD0 preserves filtered submesh
+PASS Preset_House_10_LOD0 filtered collision uses door frame
+PASS Preset_House_10_LOD0 doors persist across LODs
+PASS Preset_House_10_LOD0 door0 closed collider
+PASS Preset_House_10_LOD0 door0 frame has clear opening
+PASS Preset_House_10_LOD0 door0 opens passage
+PASS Preset_House_10_LOD0 door0 reaches open pose
+PASS Preset_House_10_LOD0 door0 closes exactly
+PASS Preset_House_10_LOD0 door1 closed collider
+PASS Preset_House_10_LOD0 door1 frame has clear opening
+PASS Preset_House_10_LOD0 door1 opens passage
+PASS Preset_House_10_LOD0 door1 reaches open pose
+PASS Preset_House_10_LOD0 door1 closes exactly
+PASS Preset_House_10_LOD0 door2 closed collider
+PASS Preset_House_10_LOD0 door2 frame has clear opening
+PASS Preset_House_10_LOD0 door2 opens passage
+PASS Preset_House_10_LOD0 door2 reaches open pose
+PASS Preset_House_10_LOD0 door2 closes exactly
+PASS Preset_House_10_LOD0 door3 closed collider
+PASS Preset_House_10_LOD0 door3 frame has clear opening
+PASS Preset_House_10_LOD0 door3 opens passage
+PASS Preset_House_10_LOD0 door3 reaches open pose
+PASS Preset_House_10_LOD0 door3 closes exactly
+PASS Preset_House_Archway_01_LOD0 spawns all doors
+PASS Preset_House_Archway_01_LOD0 setup is idempotent
+PASS Preset_House_Archway_01_LOD0 replaces old collision
+PASS Preset_House_Archway_01_LOD0 preserves filtered submesh
+PASS Preset_House_Archway_01_LOD0 filtered collision uses door frame
+PASS Preset_House_Archway_01_LOD0 doors persist across LODs
+PASS Preset_House_Archway_01_LOD0 door0 closed collider
+PASS Preset_House_Archway_01_LOD0 door0 frame has clear opening
+PASS Preset_House_Archway_01_LOD0 door0 opens passage
+PASS Preset_House_Archway_01_LOD0 door0 reaches open pose
+PASS Preset_House_Archway_01_LOD0 door0 closes exactly
+PASS Preset_House_Archway_01_LOD0 door1 closed collider
+PASS Preset_House_Archway_01_LOD0 door1 frame has clear opening
+PASS Preset_House_Archway_01_LOD0 door1 opens passage
+PASS Preset_House_Archway_01_LOD0 door1 reaches open pose
+PASS Preset_House_Archway_01_LOD0 door1 closes exactly
+PASS Preset_House_Archway_01_LOD0 door2 closed collider
+PASS Preset_House_Archway_01_LOD0 door2 frame has clear opening
+PASS Preset_House_Archway_01_LOD0 door2 opens passage
+PASS Preset_House_Archway_01_LOD0 door2 reaches open pose
+PASS Preset_House_Archway_01_LOD0 door2 closes exactly
+PASS Preset_House_Archway_01_LOD0 door3 closed collider
+PASS Preset_House_Archway_01_LOD0 door3 frame has clear opening
+PASS Preset_House_Archway_01_LOD0 door3 opens passage
+PASS Preset_House_Archway_01_LOD0 door3 reaches open pose
+PASS Preset_House_Archway_01_LOD0 door3 closes exactly
+PASS Preset_House_Archway_02_LOD0 spawns all doors
+PASS Preset_House_Archway_02_LOD0 setup is idempotent
+PASS Preset_House_Archway_02_LOD0 replaces old collision
+PASS Preset_House_Archway_02_LOD0 preserves filtered submesh
+PASS Preset_House_Archway_02_LOD0 filtered collision uses door frame
+PASS Preset_House_Archway_02_LOD0 doors persist across LODs
+PASS Preset_House_Archway_02_LOD0 door0 closed collider
+PASS Preset_House_Archway_02_LOD0 door0 frame has clear opening
+PASS Preset_House_Archway_02_LOD0 door0 opens passage
+PASS Preset_House_Archway_02_LOD0 door0 reaches open pose
+PASS Preset_House_Archway_02_LOD0 door0 closes exactly
+PASS Preset_House_Windmill_01_LOD0 spawns all doors
+PASS Preset_House_Windmill_01_LOD0 setup is idempotent
+PASS Preset_House_Windmill_01_LOD0 replaces old collision
+PASS Preset_House_Windmill_01_LOD0 preserves filtered submesh
+PASS Preset_House_Windmill_01_LOD0 filtered collision uses door frame
+PASS Preset_House_Windmill_01_LOD0 doors persist across LODs
+PASS Preset_House_Windmill_01_LOD0 door0 closed collider
+PASS Preset_House_Windmill_01_LOD0 door0 frame has clear opening
+PASS Preset_House_Windmill_01_LOD0 door0 opens passage
+PASS Preset_House_Windmill_01_LOD0 door0 reaches open pose
+PASS Preset_House_Windmill_01_LOD0 door0 closes exactly
+PASS Preset_House_Windmill_01_LOD0 door1 closed collider
+PASS Preset_House_Windmill_01_LOD0 door1 frame has clear opening
+PASS Preset_House_Windmill_01_LOD0 door1 opens passage
+PASS Preset_House_Windmill_01_LOD0 door1 reaches open pose
+PASS Preset_House_Windmill_01_LOD0 door1 closes exactly
+PASS Preset_Hut_01_LOD0 spawns all doors
+PASS Preset_Hut_01_LOD0 setup is idempotent
+PASS Preset_Hut_01_LOD0 replaces old collision
+PASS Preset_Hut_01_LOD0 preserves filtered submesh
+PASS Preset_Hut_01_LOD0 filtered collision uses door frame
+PASS Preset_Hut_01_LOD0 doors persist across LODs
+PASS Preset_Hut_01_LOD0 door0 closed collider
+PASS Preset_Hut_01_LOD0 door0 frame has clear opening
+PASS Preset_Hut_01_LOD0 door0 opens passage
+PASS Preset_Hut_01_LOD0 door0 reaches open pose
+PASS Preset_Hut_01_LOD0 door0 closes exactly
+PASS Preset_Hut_02_LOD0 spawns all doors
+PASS Preset_Hut_02_LOD0 setup is idempotent
+PASS Preset_Hut_02_LOD0 replaces old collision
+PASS Preset_Hut_02_LOD0 preserves filtered submesh
+PASS Preset_Hut_02_LOD0 filtered collision uses door frame
+PASS Preset_Hut_02_LOD0 doors persist across LODs
+PASS Preset_Hut_02_LOD0 door0 closed collider
+PASS Preset_Hut_02_LOD0 door0 frame has clear opening
+PASS Preset_Hut_02_LOD0 door0 opens passage
+PASS Preset_Hut_02_LOD0 door0 reaches open pose
+PASS Preset_Hut_02_LOD0 door0 closes exactly
+PASS Preset_Outhouse_01_LOD0 spawns all doors
+PASS Preset_Outhouse_01_LOD0 setup is idempotent
+PASS Preset_Outhouse_01_LOD0 replaces old collision
+PASS Preset_Outhouse_01_LOD0 preserves filtered submesh
+PASS Preset_Outhouse_01_LOD0 filtered collision uses door frame
+PASS Preset_Outhouse_01_LOD0 doors persist across LODs
+PASS Preset_Outhouse_01_LOD0 door0 closed collider
+PASS Preset_Outhouse_01_LOD0 door0 frame has clear opening
+PASS Preset_Outhouse_01_LOD0 door0 opens passage
+PASS Preset_Outhouse_01_LOD0 door0 reaches open pose
+PASS Preset_Outhouse_01_LOD0 door0 closes exactly
+PASS Preset_Shelter_01_LOD0 spawns all doors
+PASS Preset_Shelter_01_LOD0 setup is idempotent
+PASS Preset_Shelter_01_LOD0 replaces old collision
+PASS Preset_Shelter_01_LOD0 preserves filtered submesh
+PASS Preset_Shelter_01_LOD0 filtered collision uses door frame
+PASS Preset_Shelter_01_LOD0 doors persist across LODs
+PASS Preset_Shelter_01_LOD0 door0 closed collider
+PASS Preset_Shelter_01_LOD0 door0 frame has clear opening
+PASS Preset_Shelter_01_LOD0 door0 opens passage
+PASS Preset_Shelter_01_LOD0 door0 reaches open pose
+PASS Preset_Shelter_01_LOD0 door0 closes exactly
+PASS Preset_Stables_01_LOD0 spawns all doors
+PASS Preset_Stables_01_LOD0 setup is idempotent
+PASS Preset_Stables_01_LOD0 replaces old collision
+PASS Preset_Stables_01_LOD0 preserves filtered submesh
+PASS Preset_Stables_01_LOD0 filtered collision uses door frame
+PASS Preset_Stables_01_LOD0 doors persist across LODs
+PASS Preset_Stables_01_LOD0 door0 closed collider
+PASS Preset_Stables_01_LOD0 door0 frame has clear opening
+PASS Preset_Stables_01_LOD0 door0 opens passage
+PASS Preset_Stables_01_LOD0 door0 reaches open pose
+PASS Preset_Stables_01_LOD0 door0 closes exactly
+PASS Preset_Stables_01_LOD0 door1 closed collider
+PASS Preset_Stables_01_LOD0 door1 frame has clear opening
+PASS Preset_Stables_01_LOD0 door1 opens passage
+PASS Preset_Stables_01_LOD0 door1 reaches open pose
+PASS Preset_Stables_01_LOD0 door1 closes exactly
+PASS Preset_Tavern_01_LOD0 spawns all doors
+PASS Preset_Tavern_01_LOD0 setup is idempotent
+PASS Preset_Tavern_01_LOD0 replaces old collision
+PASS Preset_Tavern_01_LOD0 preserves filtered submesh
+PASS Preset_Tavern_01_LOD0 filtered collision uses door frame
+PASS Preset_Tavern_01_LOD0 doors persist across LODs
+PASS Preset_Tavern_01_LOD0 door0 closed collider
+PASS Preset_Tavern_01_LOD0 door0 frame has clear opening
+PASS Preset_Tavern_01_LOD0 door0 opens passage
+PASS Preset_Tavern_01_LOD0 door0 reaches open pose
+PASS Preset_Tavern_01_LOD0 door0 closes exactly
+PASS Preset_Tavern_01_LOD0 door1 closed collider
+PASS Preset_Tavern_01_LOD0 door1 frame has clear opening
+PASS Preset_Tavern_01_LOD0 door1 opens passage
+PASS Preset_Tavern_01_LOD0 door1 reaches open pose
+PASS Preset_Tavern_01_LOD0 door1 closes exactly
+PASS Preset_Tavern_01_LOD0 door2 closed collider
+PASS Preset_Tavern_01_LOD0 door2 frame has clear opening
+PASS Preset_Tavern_01_LOD0 door2 opens passage
+PASS Preset_Tavern_01_LOD0 door2 reaches open pose
+PASS Preset_Tavern_01_LOD0 door2 closes exactly
+PASS Preset_Tavern_01_LOD0 door3 closed collider
+PASS Preset_Tavern_01_LOD0 door3 frame has clear opening
+PASS Preset_Tavern_01_LOD0 door3 opens passage
+PASS Preset_Tavern_01_LOD0 door3 reaches open pose
+PASS Preset_Tavern_01_LOD0 door3 closes exactly
+PASS Preset_Tower_01_LOD0 spawns all doors
+PASS Preset_Tower_01_LOD0 setup is idempotent
+PASS Preset_Tower_01_LOD0 replaces old collision
+PASS Preset_Tower_01_LOD0 preserves filtered submesh
+PASS Preset_Tower_01_LOD0 filtered collision uses door frame
+PASS Preset_Tower_01_LOD0 doors persist across LODs
+PASS Preset_Tower_01_LOD0 door0 closed collider
+PASS Preset_Tower_01_LOD0 door0 frame has clear opening
+PASS Preset_Tower_01_LOD0 door0 opens passage
+PASS Preset_Tower_01_LOD0 door0 reaches open pose
+PASS Preset_Tower_01_LOD0 door0 closes exactly
+PASS Preset_Tower_01_LOD0 door1 closed collider
+PASS Preset_Tower_01_LOD0 door1 frame has clear opening
+PASS Preset_Tower_01_LOD0 door1 opens passage
+PASS Preset_Tower_01_LOD0 door1 reaches open pose
+PASS Preset_Tower_01_LOD0 door1 closes exactly
+GEOMETRY Composition_107_LOD0 source=20304 frame=20178
+PASS Composition_107_LOD0 retains doorway opening
+GEOMETRY Composition_107_LOD1 source=17055 frame=17235
+PASS Composition_107_LOD1 retains doorway opening
+GEOMETRY Composition_107_LOD2 source=5673 frame=5895
+PASS Composition_107_LOD2 retains doorway opening
+GEOMETRY Composition_107_SP source=429 frame=459
+PASS Composition_107_SP retains doorway opening
+GEOMETRY Composition_108_LOD0 source=4977 frame=4146
+PASS Composition_108_LOD0 retains doorway opening
+GEOMETRY Composition_108_LOD1 source=3030 frame=2883
+PASS Composition_108_LOD1 retains doorway opening
+GEOMETRY Composition_108_LOD2 source=804 frame=804
+PASS Composition_108_LOD2 retains doorway opening
+GEOMETRY Composition_108_SP source=18 frame=48
+PASS Composition_108_SP retains doorway opening
+GEOMETRY Composition_17_LOD0 source=9450 frame=8619
+PASS Composition_17_LOD0 retains doorway opening
+GEOMETRY Composition_17_LOD1 source=5412 frame=5331
+PASS Composition_17_LOD1 retains doorway opening
+GEOMETRY Composition_17_LOD2 source=4302 frame=4374
+PASS Composition_17_LOD2 retains doorway opening
+GEOMETRY Composition_17A_SP source=312 frame=372
+PASS Composition_17A_SP retains doorway opening
+GEOMETRY Composition_18_LOD0 source=18723 frame=17061
+PASS Composition_18_LOD0 retains doorway opening
+PASS Composition_18_LOD0 retains doorway opening
+GEOMETRY Composition_18_LOD1 source=9942 frame=9756
+PASS Composition_18_LOD1 retains doorway opening
+PASS Composition_18_LOD1 retains doorway opening
+GEOMETRY Composition_18_LOD2 source=6240 frame=6348
+PASS Composition_18_LOD2 retains doorway opening
+PASS Composition_18_LOD2 retains doorway opening
+GEOMETRY Composition_18_SP source=174 frame=234
+PASS Composition_18_SP retains doorway opening
+PASS Composition_18_SP retains doorway opening
+GEOMETRY Composition_19_LOD0 source=17757 frame=16095
+PASS Composition_19_LOD0 retains doorway opening
+PASS Composition_19_LOD0 retains doorway opening
+GEOMETRY Composition_19_LOD1 source=9486 frame=9300
+PASS Composition_19_LOD1 retains doorway opening
+PASS Composition_19_LOD1 retains doorway opening
+GEOMETRY Composition_19_LOD2 source=5784 frame=5892
+PASS Composition_19_LOD2 retains doorway opening
+PASS Composition_19_LOD2 retains doorway opening
+GEOMETRY Composition_19_SP source=174 frame=234
+PASS Composition_19_SP retains doorway opening
+PASS Composition_19_SP retains doorway opening
+GEOMETRY Composition_20_LOD0 source=21906 frame=20244
+PASS Composition_20_LOD0 retains doorway opening
+PASS Composition_20_LOD0 retains doorway opening
+GEOMETRY Composition_20_LOD1 source=8796 frame=8664
+PASS Composition_20_LOD1 retains doorway opening
+PASS Composition_20_LOD1 retains doorway opening
+GEOMETRY Composition_20_LOD2 source=6855 frame=6999
+PASS Composition_20_LOD2 retains doorway opening
+PASS Composition_20_LOD2 retains doorway opening
+GEOMETRY Composition_20_SP source=630 frame=714
+PASS Composition_20_SP retains doorway opening
+PASS Composition_20_SP retains doorway opening
+GEOMETRY Composition_21_LOD0 source=16782 frame=15120
+PASS Composition_21_LOD0 retains doorway opening
+PASS Composition_21_LOD0 retains doorway opening
+GEOMETRY Composition_21_LOD1 source=8760 frame=8592
+PASS Composition_21_LOD1 retains doorway opening
+PASS Composition_21_LOD1 retains doorway opening
+GEOMETRY Composition_21_LOD2 source=7662 frame=7776
+PASS Composition_21_LOD2 retains doorway opening
+PASS Composition_21_LOD2 retains doorway opening
+GEOMETRY Composition_21_SP source=354 frame=498
+PASS Composition_21_SP retains doorway opening
+PASS Composition_21_SP retains doorway opening
+GEOMETRY Composition_22_LOD0 source=25392 frame=23706
+PASS Composition_22_LOD0 retains doorway opening
+PASS Composition_22_LOD0 retains doorway opening
+PASS Composition_22_LOD0 retains doorway opening
+PASS Composition_22_LOD0 retains doorway opening
+GEOMETRY Composition_22_LOD1 source=11199 frame=11169
+PASS Composition_22_LOD1 retains doorway opening
+PASS Composition_22_LOD1 retains doorway opening
+PASS Composition_22_LOD1 retains doorway opening
+PASS Composition_22_LOD1 retains doorway opening
+GEOMETRY Composition_22_LOD2 source=7335 frame=7581
+PASS Composition_22_LOD2 retains doorway opening
+PASS Composition_22_LOD2 retains doorway opening
+PASS Composition_22_LOD2 retains doorway opening
+PASS Composition_22_LOD2 retains doorway opening
+GEOMETRY Composition_22_SP source=210 frame=456
+PASS Composition_22_SP retains doorway opening
+PASS Composition_22_SP retains doorway opening
+PASS Composition_22_SP retains doorway opening
+PASS Composition_22_SP retains doorway opening
+GEOMETRY Composition_23_LOD0 source=21195 frame=19533
+PASS Composition_23_LOD0 retains doorway opening
+PASS Composition_23_LOD0 retains doorway opening
+GEOMETRY Composition_23_LOD1 source=11124 frame=10938
+PASS Composition_23_LOD1 retains doorway opening
+PASS Composition_23_LOD1 retains doorway opening
+GEOMETRY Composition_23_LOD2 source=7422 frame=7530
+PASS Composition_23_LOD2 retains doorway opening
+PASS Composition_23_LOD2 retains doorway opening
+GEOMETRY Composition_23_SP source=174 frame=252
+PASS Composition_23_SP retains doorway opening
+PASS Composition_23_SP retains doorway opening
+GEOMETRY Composition_24_LOD0 source=30549 frame=28887
+PASS Composition_24_LOD0 retains doorway opening
+PASS Composition_24_LOD0 retains doorway opening
+GEOMETRY Composition_24_LOD1 source=16989 frame=16884
+PASS Composition_24_LOD1 retains doorway opening
+PASS Composition_24_LOD1 retains doorway opening
+GEOMETRY Composition_24_LOD2 source=11949 frame=12045
+PASS Composition_24_LOD2 retains doorway opening
+PASS Composition_24_LOD2 retains doorway opening
+GEOMETRY Composition_24_SP source=303 frame=495
+PASS Composition_24_SP retains doorway opening
+PASS Composition_24_SP retains doorway opening
+GEOMETRY Composition_25_LOD0 source=29499 frame=27813
+PASS Composition_25_LOD0 retains doorway opening
+PASS Composition_25_LOD0 retains doorway opening
+PASS Composition_25_LOD0 retains doorway opening
+PASS Composition_25_LOD0 retains doorway opening
+GEOMETRY Composition_25_LOD1 source=16578 frame=17148
+PASS Composition_25_LOD1 retains doorway opening
+PASS Composition_25_LOD1 retains doorway opening
+PASS Composition_25_LOD1 retains doorway opening
+PASS Composition_25_LOD1 retains doorway opening
+GEOMETRY Composition_25_LOD2 source=9279 frame=9786
+PASS Composition_25_LOD2 retains doorway opening
+PASS Composition_25_LOD2 retains doorway opening
+PASS Composition_25_LOD2 retains doorway opening
+PASS Composition_25_LOD2 retains doorway opening
+GEOMETRY Composition_25_SP source=210 frame=426
+PASS Composition_25_SP retains doorway opening
+PASS Composition_25_SP retains doorway opening
+PASS Composition_25_SP retains doorway opening
+PASS Composition_25_SP retains doorway opening
+GEOMETRY Composition_26_LOD0 source=37821 frame=36159
+PASS Composition_26_LOD0 retains doorway opening
+PASS Composition_26_LOD0 retains doorway opening
+GEOMETRY Composition_26_LOD1 source=16980 frame=15996
+PASS Composition_26_LOD1 retains doorway opening
+PASS Composition_26_LOD1 retains doorway opening
+GEOMETRY Composition_26_LOD2 source=9042 frame=9144
+PASS Composition_26_LOD2 retains doorway opening
+PASS Composition_26_LOD2 retains doorway opening
+GEOMETRY Composition_26_SP source=690 frame=786
+PASS Composition_26_SP retains doorway opening
+PASS Composition_26_SP retains doorway opening
+GEOMETRY Composition_28_LOD0 source=42204 frame=37146
+PASS Composition_28_LOD0 retains doorway opening
+PASS Composition_28_LOD0 retains doorway opening
+PASS Composition_28_LOD0 retains doorway opening
+PASS Composition_28_LOD0 retains doorway opening
+GEOMETRY Composition_28_LOD1 source=21294 frame=19515
+PASS Composition_28_LOD1 retains doorway opening
+PASS Composition_28_LOD1 retains doorway opening
+PASS Composition_28_LOD1 retains doorway opening
+PASS Composition_28_LOD1 retains doorway opening
+GEOMETRY Composition_28_LOD2 source=12951 frame=13101
+PASS Composition_28_LOD2 retains doorway opening
+PASS Composition_28_LOD2 retains doorway opening
+PASS Composition_28_LOD2 retains doorway opening
+PASS Composition_28_LOD2 retains doorway opening
+GEOMETRY Composition_28_SP source=1158 frame=1344
+PASS Composition_28_SP retains doorway opening
+PASS Composition_28_SP retains doorway opening
+PASS Composition_28_SP retains doorway opening
+PASS Composition_28_SP retains doorway opening
+GEOMETRY Composition_29_LOD0 source=36894 frame=33570
+PASS Composition_29_LOD0 retains doorway opening
+PASS Composition_29_LOD0 retains doorway opening
+PASS Composition_29_LOD0 retains doorway opening
+PASS Composition_29_LOD0 retains doorway opening
+GEOMETRY Composition_29_LOD1 source=22296 frame=22596
+PASS Composition_29_LOD1 retains doorway opening
+PASS Composition_29_LOD1 retains doorway opening
+PASS Composition_29_LOD1 retains doorway opening
+PASS Composition_29_LOD1 retains doorway opening
+GEOMETRY Composition_29_LOD2 source=22296 frame=22596
+PASS Composition_29_LOD2 retains doorway opening
+PASS Composition_29_LOD2 retains doorway opening
+PASS Composition_29_LOD2 retains doorway opening
+PASS Composition_29_LOD2 retains doorway opening
+GEOMETRY Composition_29_SP source=3969 frame=4161
+PASS Composition_29_SP retains doorway opening
+PASS Composition_29_SP retains doorway opening
+PASS Composition_29_SP retains doorway opening
+PASS Composition_29_SP retains doorway opening
+GEOMETRY Composition_82_LOD0 source=17265 frame=15603
+PASS Composition_82_LOD0 retains doorway opening
+PASS Composition_82_LOD0 retains doorway opening
+GEOMETRY Composition_82_LOD1 source=11760 frame=11529
+PASS Composition_82_LOD1 retains doorway opening
+PASS Composition_82_LOD1 retains doorway opening
+GEOMETRY Composition_82_LOD2 source=10251 frame=10404
+PASS Composition_82_LOD2 retains doorway opening
+PASS Composition_82_LOD2 retains doorway opening
+GEOMETRY Composition_82_SP source=1239 frame=1305
+PASS Composition_82_SP retains doorway opening
+PASS Composition_82_SP retains doorway opening
+GEOMETRY Composition_83_LOD0 source=37506 frame=35331
+PASS Composition_83_LOD0 retains doorway opening
+PASS Composition_83_LOD0 retains doorway opening
+GEOMETRY Composition_83_LOD1 source=24834 frame=24267
+PASS Composition_83_LOD1 retains doorway opening
+PASS Composition_83_LOD1 retains doorway opening
+GEOMETRY Composition_83_LOD2 source=19095 frame=18933
+PASS Composition_83_LOD2 retains doorway opening
+PASS Composition_83_LOD2 retains doorway opening
+GEOMETRY Composition_83_SP source=288 frame=348
+PASS Composition_83_SP retains doorway opening
+PASS Composition_83_SP retains doorway opening
+GEOMETRY Composition_92_LOD0 source=73311 frame=69405
+PASS Composition_92_LOD0 retains doorway opening
+PASS Composition_92_LOD0 retains doorway opening
+PASS Composition_92_LOD0 retains doorway opening
+PASS Composition_92_LOD0 retains doorway opening
+GEOMETRY Composition_92_LOD1 source=39057 frame=39060
+PASS Composition_92_LOD1 retains doorway opening
+PASS Composition_92_LOD1 retains doorway opening
+PASS Composition_92_LOD1 retains doorway opening
+PASS Composition_92_LOD1 retains doorway opening
+GEOMETRY Composition_92_LOD2 source=39057 frame=39060
+PASS Composition_92_LOD2 retains doorway opening
+PASS Composition_92_LOD2 retains doorway opening
+PASS Composition_92_LOD2 retains doorway opening
+PASS Composition_92_LOD2 retains doorway opening
+GEOMETRY Composition_92_SP source=681 frame=813
+PASS Composition_92_SP retains doorway opening
+PASS Composition_92_SP retains doorway opening
+PASS Composition_92_SP retains doorway opening
+PASS Composition_92_SP retains doorway opening
+GEOMETRY Composition_94_LOD0 source=10536 frame=9705
+PASS Composition_94_LOD0 retains doorway opening
+GEOMETRY Composition_94_LOD1 source=6069 frame=5952
+PASS Composition_94_LOD1 retains doorway opening
+GEOMETRY Composition_94_LOD2 source=2748 frame=2775
+PASS Composition_94_LOD2 retains doorway opening
+GEOMETRY Composition_94_SP source=117 frame=117
+PASS Composition_94_SP retains doorway opening
+GEOMETRY Composition_95_LOD0 source=16209 frame=12831
+PASS Composition_95_LOD0 retains doorway opening
+PASS Composition_95_LOD0 retains doorway opening
+PASS Composition_95_LOD0 retains doorway opening
+GEOMETRY Composition_95_LOD1 source=8295 frame=7374
+PASS Composition_95_LOD1 retains doorway opening
+PASS Composition_95_LOD1 retains doorway opening
+PASS Composition_95_LOD1 retains doorway opening
+GEOMETRY Composition_95_LOD2 source=5562 frame=5640
+PASS Composition_95_LOD2 retains doorway opening
+PASS Composition_95_LOD2 retains doorway opening
+PASS Composition_95_LOD2 retains doorway opening
+GEOMETRY Composition_95_SP source=198 frame=294
+PASS Composition_95_SP retains doorway opening
+PASS Composition_95_SP retains doorway opening
+PASS Composition_95_SP retains doorway opening
+GEOMETRY Composition_96_LOD0 source=30654 frame=29487
+PASS Composition_96_LOD0 retains doorway opening
+GEOMETRY Composition_96_LOD1 source=11646 frame=11286
+PASS Composition_96_LOD1 retains doorway opening
+GEOMETRY Composition_96_LOD2 source=7731 frame=7710
+PASS Composition_96_LOD2 retains doorway opening
+GEOMETRY Composition_96_SP source=1152 frame=1176
+PASS Composition_96_SP retains doorway opening
+GEOMETRY Preset_Blacksmith_01_LOD0 source=54123 frame=53382
+PASS Preset_Blacksmith_01_LOD0 retains doorway opening
+GEOMETRY Preset_Blacksmith_01_LOD1 source=26202 frame=26010
+PASS Preset_Blacksmith_01_LOD1 retains doorway opening
+GEOMETRY Preset_Blacksmith_01_LOD2 source=2928 frame=3030
+PASS Preset_Blacksmith_01_LOD2 retains doorway opening
+GEOMETRY Preset_Blacksmith_01_SP source=705 frame=783
+PASS Preset_Blacksmith_01_SP retains doorway opening
+GEOMETRY Preset_Church_01_A_LOD0 source=51801 frame=50664
+PASS Preset_Church_01_A_LOD0 retains doorway opening
+GEOMETRY Preset_Church_01_A_LOD1 source=26265 frame=26007
+PASS Preset_Church_01_A_LOD1 retains doorway opening
+GEOMETRY Preset_Church_01_A_LOD2 source=3570 frame=3627
+PASS Preset_Church_01_A_LOD2 retains doorway opening
+GEOMETRY Preset_Church_01_A_SP source=333 frame=333
+PASS Preset_Church_01_A_SP retains doorway opening
+GEOMETRY Preset_Church_01_B_LOD0 source=56970 frame=55833
+PASS Preset_Church_01_B_LOD0 retains doorway opening
+GEOMETRY Preset_Church_01_B_LOD1 source=26904 frame=26661
+PASS Preset_Church_01_B_LOD1 retains doorway opening
+GEOMETRY Preset_Church_01_B_LOD2 source=3477 frame=3534
+PASS Preset_Church_01_B_LOD2 retains doorway opening
+GEOMETRY Preset_Church_01_B_SP source=513 frame=513
+PASS Preset_Church_01_B_SP retains doorway opening
+GEOMETRY Preset_House_01_A_LOD0 source=59949 frame=58812
+PASS Preset_House_01_A_LOD0 retains doorway opening
+GEOMETRY Preset_House_01_A_LOD1 source=33975 frame=33765
+PASS Preset_House_01_A_LOD1 retains doorway opening
+GEOMETRY Preset_House_01_A_LOD2 source=4827 frame=4950
+PASS Preset_House_01_A_LOD2 retains doorway opening
+GEOMETRY Preset_House_01_A_SP source=396 frame=444
+PASS Preset_House_01_A_SP retains doorway opening
+GEOMETRY Preset_House_01_B_LOD0 source=59913 frame=58776
+PASS Preset_House_01_B_LOD0 retains doorway opening
+GEOMETRY Preset_House_01_B_LOD1 source=33927 frame=33717
+PASS Preset_House_01_B_LOD1 retains doorway opening
+GEOMETRY Preset_House_01_B_LOD2 source=4830 frame=4953
+PASS Preset_House_01_B_LOD2 retains doorway opening
+GEOMETRY Preset_House_01_B_SP source=396 frame=444
+PASS Preset_House_01_B_SP retains doorway opening
+GEOMETRY Preset_House_02_A_LOD0 source=27816 frame=26727
+PASS Preset_House_02_A_LOD0 retains doorway opening
+GEOMETRY Preset_House_02_A_LOD1 source=13338 frame=13116
+PASS Preset_House_02_A_LOD1 retains doorway opening
+GEOMETRY Preset_House_02_A_LOD2 source=1854 frame=1965
+PASS Preset_House_02_A_LOD2 retains doorway opening
+GEOMETRY Preset_House_02_A_SP source=315 frame=375
+PASS Preset_House_02_A_SP retains doorway opening
+GEOMETRY Preset_House_02_B_LOD0 source=30210 frame=29121
+PASS Preset_House_02_B_LOD0 retains doorway opening
+GEOMETRY Preset_House_02_B_LOD1 source=13344 frame=13122
+PASS Preset_House_02_B_LOD1 retains doorway opening
+GEOMETRY Preset_House_02_B_LOD2 source=1806 frame=1917
+PASS Preset_House_02_B_LOD2 retains doorway opening
+GEOMETRY Preset_House_02_B_SP source=315 frame=375
+PASS Preset_House_02_B_SP retains doorway opening
+GEOMETRY Preset_House_02_C_LOD0 source=27972 frame=26883
+PASS Preset_House_02_C_LOD0 retains doorway opening
+GEOMETRY Preset_House_02_C_LOD1 source=13308 frame=13089
+PASS Preset_House_02_C_LOD1 retains doorway opening
+GEOMETRY Preset_House_02_C_LOD2 source=1806 frame=1917
+PASS Preset_House_02_C_LOD2 retains doorway opening
+GEOMETRY Preset_House_02_C_SP source=315 frame=375
+PASS Preset_House_02_C_SP retains doorway opening
+GEOMETRY Preset_House_03_LOD0 source=26034 frame=24903
+PASS Preset_House_03_LOD0 retains doorway opening
+GEOMETRY Preset_House_03_LOD1 source=15726 frame=15387
+PASS Preset_House_03_LOD1 retains doorway opening
+GEOMETRY Preset_House_03_LOD2 source=2016 frame=2103
+PASS Preset_House_03_LOD2 retains doorway opening
+GEOMETRY Preset_House_03_SP source=132 frame=132
+PASS Preset_House_03_SP retains doorway opening
+GEOMETRY Preset_House_04_LOD0 source=60837 frame=59355
+PASS Preset_House_04_LOD0 retains doorway opening
+PASS Preset_House_04_LOD0 retains doorway opening
+GEOMETRY Preset_House_04_LOD1 source=31827 frame=31467
+PASS Preset_House_04_LOD1 retains doorway opening
+PASS Preset_House_04_LOD1 retains doorway opening
+GEOMETRY Preset_House_04_LOD2 source=3927 frame=4101
+PASS Preset_House_04_LOD2 retains doorway opening
+PASS Preset_House_04_LOD2 retains doorway opening
+GEOMETRY Preset_House_04_SP source=252 frame=324
+PASS Preset_House_04_SP retains doorway opening
+PASS Preset_House_04_SP retains doorway opening
+GEOMETRY Preset_House_05_LOD0 source=97824 frame=97083
+PASS Preset_House_05_LOD0 retains doorway opening
+GEOMETRY Preset_House_05_LOD1 source=41358 frame=41190
+PASS Preset_House_05_LOD1 retains doorway opening
+GEOMETRY Preset_House_05_LOD2 source=4041 frame=4152
+PASS Preset_House_05_LOD2 retains doorway opening
+GEOMETRY Preset_House_05_SP source=432 frame=462
+PASS Preset_House_05_SP retains doorway opening
+GEOMETRY Preset_House_06_LOD0 source=45450 frame=44709
+PASS Preset_House_06_LOD0 retains doorway opening
+GEOMETRY Preset_House_06_LOD1 source=27642 frame=27468
+PASS Preset_House_06_LOD1 retains doorway opening
+GEOMETRY Preset_House_06_LOD2 source=3618 frame=3687
+PASS Preset_House_06_LOD2 retains doorway opening
+GEOMETRY Preset_House_06_SP source=681 frame=765
+PASS Preset_House_06_SP retains doorway opening
+GEOMETRY Preset_House_07_LOD0 source=49326 frame=48189
+PASS Preset_House_07_LOD0 retains doorway opening
+GEOMETRY Preset_House_07_LOD1 source=22725 frame=22488
+PASS Preset_House_07_LOD1 retains doorway opening
+GEOMETRY Preset_House_07_LOD2 source=3207 frame=3315
+PASS Preset_House_07_LOD2 retains doorway opening
+GEOMETRY Preset_House_07_SP source=210 frame=234
+PASS Preset_House_07_SP retains doorway opening
+GEOMETRY Preset_House_08_LOD0 source=50775 frame=48174
+PASS Preset_House_08_LOD0 retains doorway opening
+PASS Preset_House_08_LOD0 retains doorway opening
+PASS Preset_House_08_LOD0 retains doorway opening
+GEOMETRY Preset_House_08_LOD1 source=20316 frame=19821
+PASS Preset_House_08_LOD1 retains doorway opening
+PASS Preset_House_08_LOD1 retains doorway opening
+PASS Preset_House_08_LOD1 retains doorway opening
+GEOMETRY Preset_House_08_LOD2 source=2157 frame=2442
+PASS Preset_House_08_LOD2 retains doorway opening
+PASS Preset_House_08_LOD2 retains doorway opening
+PASS Preset_House_08_LOD2 retains doorway opening
+GEOMETRY Preset_House_08_SP source=336 frame=450
+PASS Preset_House_08_SP retains doorway opening
+PASS Preset_House_08_SP retains doorway opening
+PASS Preset_House_08_SP retains doorway opening
+GEOMETRY Preset_House_09_A_LOD0 source=45177 frame=44088
+PASS Preset_House_09_A_LOD0 retains doorway opening
+GEOMETRY Preset_House_09_A_LOD1 source=22320 frame=22092
+PASS Preset_House_09_A_LOD1 retains doorway opening
+GEOMETRY Preset_House_09_A_LOD2 source=2787 frame=2877
+PASS Preset_House_09_A_LOD2 retains doorway opening
+GEOMETRY Preset_House_09_A_SP source=399 frame=399
+PASS Preset_House_09_A_SP retains doorway opening
+GEOMETRY Preset_House_09_B_LOD0 source=34692 frame=33603
+PASS Preset_House_09_B_LOD0 retains doorway opening
+GEOMETRY Preset_House_09_B_LOD1 source=20322 frame=20088
+PASS Preset_House_09_B_LOD1 retains doorway opening
+GEOMETRY Preset_House_09_B_LOD2 source=2796 frame=2886
+PASS Preset_House_09_B_LOD2 retains doorway opening
+GEOMETRY Preset_House_09_B_SP source=498 frame=498
+PASS Preset_House_09_B_SP retains doorway opening
+GEOMETRY Preset_House_09_C_LOD0 source=51270 frame=50181
+PASS Preset_House_09_C_LOD0 retains doorway opening
+GEOMETRY Preset_House_09_C_LOD1 source=25695 frame=25467
+PASS Preset_House_09_C_LOD1 retains doorway opening
+GEOMETRY Preset_House_09_C_LOD2 source=3243 frame=3333
+PASS Preset_House_09_C_LOD2 retains doorway opening
+GEOMETRY Preset_House_09_C_SP source=489 frame=489
+PASS Preset_House_09_C_SP retains doorway opening
+GEOMETRY Preset_House_09_D_LOD0 source=51270 frame=50181
+PASS Preset_House_09_D_LOD0 retains doorway opening
+GEOMETRY Preset_House_09_D_LOD1 source=25698 frame=25461
+PASS Preset_House_09_D_LOD1 retains doorway opening
+GEOMETRY Preset_House_09_D_LOD2 source=3243 frame=3333
+PASS Preset_House_09_D_LOD2 retains doorway opening
+GEOMETRY Preset_House_09_D_SP source=489 frame=489
+PASS Preset_House_09_D_SP retains doorway opening
+GEOMETRY Preset_House_10_LOD0 source=88806 frame=84663
+PASS Preset_House_10_LOD0 retains doorway opening
+PASS Preset_House_10_LOD0 retains doorway opening
+PASS Preset_House_10_LOD0 retains doorway opening
+PASS Preset_House_10_LOD0 retains doorway opening
+GEOMETRY Preset_House_10_LOD1 source=39396 frame=38514
+PASS Preset_House_10_LOD1 retains doorway opening
+PASS Preset_House_10_LOD1 retains doorway opening
+PASS Preset_House_10_LOD1 retains doorway opening
+PASS Preset_House_10_LOD1 retains doorway opening
+GEOMETRY Preset_House_10_LOD2 source=4656 frame=4995
+PASS Preset_House_10_LOD2 retains doorway opening
+PASS Preset_House_10_LOD2 retains doorway opening
+PASS Preset_House_10_LOD2 retains doorway opening
+PASS Preset_House_10_LOD2 retains doorway opening
+GEOMETRY Preset_House_10_SP source=1356 frame=1608
+PASS Preset_House_10_SP retains doorway opening
+PASS Preset_House_10_SP retains doorway opening
+PASS Preset_House_10_SP retains doorway opening
+PASS Preset_House_10_SP retains doorway opening
+GEOMETRY Preset_House_Archway_01_LOD0 source=135942 frame=131406
+PASS Preset_House_Archway_01_LOD0 retains doorway opening
+PASS Preset_House_Archway_01_LOD0 retains doorway opening
+PASS Preset_House_Archway_01_LOD0 retains doorway opening
+PASS Preset_House_Archway_01_LOD0 retains doorway opening
+GEOMETRY Preset_House_Archway_01_LOD1 source=68478 frame=67656
+PASS Preset_House_Archway_01_LOD1 retains doorway opening
+PASS Preset_House_Archway_01_LOD1 retains doorway opening
+PASS Preset_House_Archway_01_LOD1 retains doorway opening
+PASS Preset_House_Archway_01_LOD1 retains doorway opening
+GEOMETRY Preset_House_Archway_01_LOD2 source=6672 frame=7155
+PASS Preset_House_Archway_01_LOD2 retains doorway opening
+PASS Preset_House_Archway_01_LOD2 retains doorway opening
+PASS Preset_House_Archway_01_LOD2 retains doorway opening
+PASS Preset_House_Archway_01_LOD2 retains doorway opening
+GEOMETRY Preset_House_Archway_01_SP source=1212 frame=1212
+PASS Preset_House_Archway_01_SP retains doorway opening
+PASS Preset_House_Archway_01_SP retains doorway opening
+PASS Preset_House_Archway_01_SP retains doorway opening
+PASS Preset_House_Archway_01_SP retains doorway opening
+GEOMETRY Preset_House_Archway_02_LOD0 source=60987 frame=60264
+PASS Preset_House_Archway_02_LOD0 retains doorway opening
+GEOMETRY Preset_House_Archway_02_LOD1 source=29064 frame=28851
+PASS Preset_House_Archway_02_LOD1 retains doorway opening
+GEOMETRY Preset_House_Archway_02_LOD2 source=2904 frame=2991
+PASS Preset_House_Archway_02_LOD2 retains doorway opening
+GEOMETRY Preset_House_Archway_02_SP source=852 frame=852
+PASS Preset_House_Archway_02_SP retains doorway opening
+GEOMETRY Preset_House_Windmill_01_LOD0 source=80376 frame=78330
+PASS Preset_House_Windmill_01_LOD0 retains doorway opening
+PASS Preset_House_Windmill_01_LOD0 retains doorway opening
+GEOMETRY Preset_House_Windmill_01_LOD1 source=45792 frame=45156
+PASS Preset_House_Windmill_01_LOD1 retains doorway opening
+PASS Preset_House_Windmill_01_LOD1 retains doorway opening
+GEOMETRY Preset_House_Windmill_01_LOD2 source=4383 frame=4614
+PASS Preset_House_Windmill_01_LOD2 retains doorway opening
+PASS Preset_House_Windmill_01_LOD2 retains doorway opening
+GEOMETRY Preset_House_Windmill_01_SP source=738 frame=780
+PASS Preset_House_Windmill_01_SP retains doorway opening
+PASS Preset_House_Windmill_01_SP retains doorway opening
+GEOMETRY Preset_Hut_01_LOD0 source=22605 frame=21864
+PASS Preset_Hut_01_LOD0 retains doorway opening
+GEOMETRY Preset_Hut_01_LOD1 source=11436 frame=11298
+PASS Preset_Hut_01_LOD1 retains doorway opening
+GEOMETRY Preset_Hut_01_LOD2 source=1200 frame=1230
+PASS Preset_Hut_01_LOD2 retains doorway opening
+GEOMETRY Preset_Hut_01_SP source=306 frame=366
+PASS Preset_Hut_01_SP retains doorway opening
+GEOMETRY Preset_Hut_02_LOD0 source=12363 frame=11622
+PASS Preset_Hut_02_LOD0 retains doorway opening
+GEOMETRY Preset_Hut_02_LOD1 source=5382 frame=5265
+PASS Preset_Hut_02_LOD1 retains doorway opening
+GEOMETRY Preset_Hut_02_LOD2 source=894 frame=912
+PASS Preset_Hut_02_LOD2 retains doorway opening
+GEOMETRY Preset_Hut_02_SP source=138 frame=138
+PASS Preset_Hut_02_SP retains doorway opening
+GEOMETRY Preset_Outhouse_01_LOD0 source=8598 frame=7464
+PASS Preset_Outhouse_01_LOD0 retains doorway opening
+GEOMETRY Preset_Outhouse_01_LOD1 source=3639 frame=3366
+PASS Preset_Outhouse_01_LOD1 retains doorway opening
+GEOMETRY Preset_Outhouse_01_LOD2 source=546 frame=606
+PASS Preset_Outhouse_01_LOD2 retains doorway opening
+GEOMETRY Preset_Outhouse_01_SP source=120 frame=162
+PASS Preset_Outhouse_01_SP retains doorway opening
+GEOMETRY Preset_Shelter_01_LOD0 source=32106 frame=31347
+PASS Preset_Shelter_01_LOD0 retains doorway opening
+GEOMETRY Preset_Shelter_01_LOD1 source=14811 frame=14679
+PASS Preset_Shelter_01_LOD1 retains doorway opening
+GEOMETRY Preset_Shelter_01_LOD2 source=1542 frame=1590
+PASS Preset_Shelter_01_LOD2 retains doorway opening
+GEOMETRY Preset_Shelter_01_SP source=237 frame=279
+PASS Preset_Shelter_01_SP retains doorway opening
+GEOMETRY Preset_Stables_01_LOD0 source=99222 frame=96543
+PASS Preset_Stables_01_LOD0 retains doorway opening
+PASS Preset_Stables_01_LOD0 retains doorway opening
+GEOMETRY Preset_Stables_01_LOD1 source=42441 frame=41955
+PASS Preset_Stables_01_LOD1 retains doorway opening
+PASS Preset_Stables_01_LOD1 retains doorway opening
+GEOMETRY Preset_Stables_01_LOD2 source=3366 frame=3510
+PASS Preset_Stables_01_LOD2 retains doorway opening
+PASS Preset_Stables_01_LOD2 retains doorway opening
+GEOMETRY Preset_Stables_01_SP source=729 frame=771
+PASS Preset_Stables_01_SP retains doorway opening
+PASS Preset_Stables_01_SP retains doorway opening
+GEOMETRY Preset_Tavern_01_LOD0 source=104283 frame=100560
+PASS Preset_Tavern_01_LOD0 retains doorway opening
+PASS Preset_Tavern_01_LOD0 retains doorway opening
+PASS Preset_Tavern_01_LOD0 retains doorway opening
+PASS Preset_Tavern_01_LOD0 retains doorway opening
+GEOMETRY Preset_Tavern_01_LOD1 source=51594 frame=50907
+PASS Preset_Tavern_01_LOD1 retains doorway opening
+PASS Preset_Tavern_01_LOD1 retains doorway opening
+PASS Preset_Tavern_01_LOD1 retains doorway opening
+PASS Preset_Tavern_01_LOD1 retains doorway opening
+GEOMETRY Preset_Tavern_01_LOD2 source=4575 frame=4926
+PASS Preset_Tavern_01_LOD2 retains doorway opening
+PASS Preset_Tavern_01_LOD2 retains doorway opening
+PASS Preset_Tavern_01_LOD2 retains doorway opening
+PASS Preset_Tavern_01_LOD2 retains doorway opening
+GEOMETRY Preset_Tavern_01_SP source=651 frame=675
+PASS Preset_Tavern_01_SP retains doorway opening
+PASS Preset_Tavern_01_SP retains doorway opening
+PASS Preset_Tavern_01_SP retains doorway opening
+PASS Preset_Tavern_01_SP retains doorway opening
+GEOMETRY Preset_Tower_01_LOD0 source=81354 frame=79872
+PASS Preset_Tower_01_LOD0 retains doorway opening
+PASS Preset_Tower_01_LOD0 retains doorway opening
+GEOMETRY Preset_Tower_01_LOD1 source=41565 frame=41235
+PASS Preset_Tower_01_LOD1 retains doorway opening
+PASS Preset_Tower_01_LOD1 retains doorway opening
+GEOMETRY Preset_Tower_01_LOD2 source=3690 frame=3870
+PASS Preset_Tower_01_LOD2 retains doorway opening
+PASS Preset_Tower_01_LOD2 retains doorway opening
+GEOMETRY Preset_Tower_01_SP source=576 frame=576
+PASS Preset_Tower_01_SP retains doorway opening
+PASS Preset_Tower_01_SP retains doorway opening
+TOTAL PASS=1301 FAIL=0

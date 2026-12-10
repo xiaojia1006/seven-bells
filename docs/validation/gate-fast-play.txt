@@ -1,0 +1,18 @@
+Fast Play Mode test: domain and scene reload disabled
+PASS cycle 0 automatic door installation
+PASS cycle 0 active player input
+PASS cycle 0 real castle gate selected from player position
+STATE open=True moving=False key=False pos=(83.75, 53.21, -80.99) time=2.666133
+PASS cycle 0 F opens door through actual Update
+PASSAGE start=(83.75, 53.21, -80.99) end=(83.75, 53.24, -82.49) bounds=Center: (83.75, 54.14, -82.49), Extents: (0.25, 0.90, 0.25) gate=(0.00, 4.39, 0.00)
+PASS cycle 0 CharacterController passes through opened real doorway
+PASS cycle 0 F closes door through actual Update
+PASS cycle 1 automatic door installation
+PASS cycle 1 active player input
+PASS cycle 1 real castle gate selected from player position
+STATE open=True moving=False key=False pos=(83.75, 53.21, -80.99) time=2.98278
+PASS cycle 1 F opens door through actual Update
+PASSAGE start=(83.75, 53.21, -80.99) end=(83.75, 53.24, -82.49) bounds=Center: (83.75, 54.14, -82.49), Extents: (0.25, 0.90, 0.25) gate=(0.00, 4.39, 0.00)
+PASS cycle 1 CharacterController passes through opened real doorway
+PASS cycle 1 F closes door through actual Update
+PASS repeated fast Play startup and keyboard interaction

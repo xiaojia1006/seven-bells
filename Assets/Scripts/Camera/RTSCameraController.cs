@@ -139,6 +139,7 @@ namespace Unity.FantasyKingdom
 
         void Update()
         {
+            if (global::FantasyKingdom.Quests.QuestJournal.IsAnyModalOpen) return;
             _currentMousePosition = _inputProvider.MousePosition;
 
             if (Application.isMobilePlatform)
@@ -474,3 +475,4 @@ namespace Unity.FantasyKingdom
 
     }
 }
+

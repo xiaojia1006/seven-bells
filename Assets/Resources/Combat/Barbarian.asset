@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 58dfacefc98ee3441bf907b1e5f60320, type: 3}
+  m_Name: Barbarian
+  m_EditorClassIdentifier: Assembly-CSharp::FantasyKingdom.Combat.EnemyDefinition
+  displayName: "\u86EE\u65CF\u5B88\u536B"
+  maxHealth: 120
+  defense: 4
+  moveSpeed: 3.2
+  sightRange: 12
+  sightAngle: 60
+  hearingRange: 6
+  runningHearingRange: 10
+  alertTime: 0.6
+  forgetDistance: 18
+  forgetTime: 6
+  attackDistance: 2
+  stoppingDistance: 1.8
+  staggerTime: 0.25
+  heavyStaggerTime: 1.2
+  knockback: 0.8
+  aggroRadius: 10
+  patrolRadius: 3
+  tokenCost: 1
+  goldMin: 8
+  goldMax: 12
+  attackList:
+  - animationState: Attack
+    damage: 18
+    windup: 0.5
+    duration: 0.75
+    hitWindow: {x: 0.35, y: 0.55}
+    range: 2.2
+    angle: 100
+    knockback: 0.6
+    recovery: 0.8
+  drops:
+  - itemName: Healing Potion
+    chance: 0.15
+    amount: 1
+  - itemName: Iron Sword
+    chance: 0.02
+    amount: 1
+  animatorController: {fileID: 9100000, guid: bdba88d10047dc143b88e9daa291e055, type: 2}
+  canGuard: 1
+  guardAngle: 120
+  guardedDamageMultiplier: 0.2
+  guardRaiseTime: 0.25
+  guardDuration: 1.8
+  guardCooldown: 4
+  guardDistance: 3.2
+  guardBlockLimit: 3
+  guardBreakStun: 1.2
+  guardBrokenDamageMultiplier: 1.5

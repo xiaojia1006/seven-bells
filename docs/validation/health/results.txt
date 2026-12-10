@@ -1,0 +1,28 @@
+PASS existing player controller automatically installs health and HUD
+PASS full health never consumes potion
+PASS invalid damage is ignored
+PASS damage updates persisted shared health
+PASS hit invulnerability suppresses repeated hits
+PASS quick heal clamps health and consumes exactly one potion
+PASS potion cooldown prevents another consume
+PASS locked potion cannot be used
+PASS modal inventory blocks world damage
+PASS legacy inventory damage API respects player invulnerability
+PASS healing clamps without integer overflow
+PASS negative healing ignored
+PASS low health threshold uses actual player health
+PASS damage ghost retains previous health immediately after damage
+PASS ghost never drops below current health
+PASS lethal damage enters dead state and blocks gameplay
+PASS dead players cannot revive by consuming or healing
+PASS dead screen cannot be replaced by another modal
+PASS death releases pointer for respawn button
+PASS respawn restores health and starting position
+PASS respawn restores gameplay without corrupting time scale
+PASS respawn grants temporary invulnerability
+PASS checkpoint replaces original respawn position
+PASS living player cannot use respawn as a free heal
+PASS reload preserves health and potion count
+PASS loading zero health still enters recoverable death state
+PASS zero health save can respawn
+ALL CHECKS PASSED

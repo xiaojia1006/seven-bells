@@ -1,0 +1,962 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 2368)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 20240)
+VBCSCompiler prewarm took 28.43 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Channel LicenseClient-Lenovo doesn't exist
+Built from '6000.6/staging' branch; Version is '6000.6.7f1 (b22767f04f04) revision 11675495'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26100) Professional' Language: 'zh' Physical Memory: 16091 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-10T05:53:45Z
+[Licensing::Module] Successfully launched the LicensingClient (PId: 28128)
+Starting IPC server.
+
+COMMAND LINE ARGUMENTS:
+D:\unity\6000.6.7f1\Editor\Unity.exe
+-batchmode
+-projectPath
+D:/unity/FantasyKingdom/Unity/Validation/InventoryProbe
+-executeMethod
+InventoryProbe.Run
+-logFile
+D:/unity/FantasyKingdom/Unity/docs/validation/inventory-unity.log
+Successfully changed project path to: D:/unity/FantasyKingdom/Unity/Validation/InventoryProbe
+D:/unity/FantasyKingdom/Unity/Validation/InventoryProbe
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Waiting for clients to connect on \\.\pipe\Unity-LicenseClient-Lenovo, press Ctrl-C to exit.
+Player connection [8796]  Target information:
+
+Player connection [8796]  * "[IP] 10.245.107.233 [Port] 55506 [Flags] 2 [Guid] 999753491 [EditorId] 999753491 [Version] 1048832 [Id] WindowsEditor(7,LAPTOP-OLSHE03K) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [8796] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [8796] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Lenovo" at "2026-12-10T05:53:46.0904654Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 28128, path: "D:/unity/6000.6.7f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Package Manager] Connected to IPC stream "Upm-69288" after 0.2 seconds.
+[Licensing::Module] Licensing is not yet initialized.
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              0d718b309cec4bc7ab1df1cca01bfd21
+  Correlation Id:          fd2f9d3a47d3507152615e5dae15a903
+  External correlation Id: 3091477914351978037
+  Machine Id:              vPqdItiVaknDW8ocZ2pawjh5S00=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Lenovo" (connect: 0.37s, validation: 0.26s, handshake: 0.07s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Lenovo-notifications" at "2026-12-10T05:53:46.4159775Z"
+[Licensing::Module] Connected to LicensingClient (PId: 28128, launch time: 0.01, total connection time: 0.70s)
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-3524-M2WA-SK7J-MH2X-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: 2026-12-21T06:41:51Z
+[Licensing::Module] License group:
+  Id: ewogICJzdWJzR3JvdXAiIDogInVuaXR5IGVkaXRvciIsCiAgIm5hbWVzcGFjZSIgOiAidW5pdHlfZWRpdG9yIiwKICAidHlwZSIgOiAiRURJVE9SIiwKICAidGFnIiA6ICJVbml0eVBlcnNvbmFsXXXX
+  Product: Unity Personal Version
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.01
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-3524-M2WA-SK7J-MH2X-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: 2026-12-21T06:41:51Z
+[Licensing::Module] License group:
+  Id: ewogICJzdWJzR3JvdXAiIDogInVuaXR5IGVkaXRvciIsCiAgIm5hbWVzcGFjZSIgOiAidW5pdHlfZWRpdG9yIiwKICAidHlwZSIgOiAiRURJVE9SIiwKICAidGFnIiA6ICJVbml0eVBlcnNvbmFsXXXX
+  Product: Unity Personal Version
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Module] Licensing Background thread has ended after 0.75s
+[Licensing::Module] Licensing is initialized (took 0.19s).
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-3524-M2WA-SK7J-MH2X-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: 2026-12-21T06:41:51Z
+[Licensing::Module] License group:
+  Id: ewogICJzdWJzR3JvdXAiIDogInVuaXR5IGVkaXRvciIsCiAgIm5hbWVzcGFjZSIgOiAidW5pdHlfZWRpdG9yIiwKICAidHlwZSIgOiAiRURJVE9SIiwKICAidGFnIiA6ICJVbml0eVBlcnNvbmFsXXXX
+  Product: Unity Personal Version
+  Type: Assigned
+  Expiration: Unlimited
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: dbb7247bb8f309253f8fae76c43b40c9
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: false
+Launching Unity Data Store - D:/unity/6000.6.7f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = D:/unity/FantasyKingdom/Unity/Validation/InventoryProbeUnity Data Store running and initialised
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.7f1 (b22767f04f04)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path D:/unity/6000.6.7f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/unity/FantasyKingdom/Unity/Validation/InventoryProbe/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 4060 Laptop GPU (ID=0x28e0)
+    Vendor:          NVIDIA
+    VRAM:            7957 MB
+    App VRAM Budget: 7189 MB
+    Driver:          32.0.15.6624
+Initialize mono
+Mono path[0] = 'D:/unity/6000.6.7f1/Editor/Data/Managed'
+Mono path[1] = 'D:/unity/6000.6.7f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'D:/unity/6000.6.7f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'D:/unity/6000.6.7f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56288
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: D:/unity/6000.6.7f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-3524-M2WA-SK7J-MH2X-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: 2026-12-21T06:41:51Z
+[Licensing::Module] License group:
+  Id: ewogICJzdWJzR3JvdXAiIDogInVuaXR5IGVkaXRvciIsCiAgIm5hbWVzcGFjZSIgOiAidW5pdHlfZWRpdG9yIiwKICAidHlwZSIgOiAiRURJVE9SIiwKICAidGFnIiA6ICJVbml0eVBlcnNvbmFsXXXX
+  Product: Unity Personal Version
+  Type: Assigned
+  Expiration: Unlimited
+Register platform support module: D:/unity/6000.6.7f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.005488 seconds.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:False
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.641 seconds
+Domain Reload Profiling: 1156ms
+	BeginReloadAssembly (152ms)
+		CreateAndSetChildDomain (19ms)
+	RebuildCommonClasses (4ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (62ms)
+	LoadAllAssembliesAndSetupDomain (283ms)
+		LoadAssemblies (134ms)
+		TypeCache.Refresh (193ms)
+			TypeCache.ScanAssembly (180ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (642ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (9ms)
+			BeforeProcessingInitializeOnLoad (91ms)
+			ProcessInitializeOnLoadAttributes (115ms)
+			ProcessInitializeOnLoadMethodAttributes (223ms)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-3524-M2WA-SK7J-MH2X-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: 2026-12-21T06:41:51Z
+[Licensing::Module] License group:
+  Id: ewogICJzdWJzR3JvdXAiIDogInVuaXR5IGVkaXRvciIsCiAgIm5hbWVzcGFjZSIgOiAidW5pdHlfZWRpdG9yIiwKICAidHlwZSIgOiAiRURJVE9SIiwKICAidGFnIiA6ICJVbml0eVBlcnNvbmFsXXXX
+  Product: Unity Personal Version
+  Type: Assigned
+  Expiration: Unlimited
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 4 packages:
+  Built-in packages:
+    com.unity.modules.imgui@1.0.0 (location: D:\unity\FantasyKingdom\Unity\Validation\InventoryProbe\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: D:\unity\FantasyKingdom\Unity\Validation\InventoryProbe\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.imageconversion@1.0.0 (location: D:\unity\FantasyKingdom\Unity\Validation\InventoryProbe\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.screencapture@1.0.0 (location: D:\unity\FantasyKingdom\Unity\Validation\InventoryProbe\Library\PackageCache\com.unity.modules.screencapture)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.01 seconds
+[Package Manager] Done resolving packages in 2.35 seconds
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Lock file was modified
+[Package Manager] Registered 11 packages:
+  Built-in packages:
+    com.unity.ugui@2.6.0 (location: D:\unity\FantasyKingdom\Unity\Validation\InventoryProbe\Library\PackageCache\com.unity.ugui@eb824e41fbc7)
+    com.unity.modules.physics@1.0.0 (location: D:\unity\FantasyKingdom\Unity\Validation\InventoryProbe\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.animation@1.0.0 (location: D:\unity\FantasyKingdom\Unity\Validation\InventoryProbe\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.imgui@1.0.0 (location: D:\unity\FantasyKingdom\Unity\Validation\InventoryProbe\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: D:\unity\FantasyKingdom\Unity\Validation\InventoryProbe\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.imageconversion@1.0.0 (location: D:\unity\FantasyKingdom\Unity\Validation\InventoryProbe\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.screencapture@1.0.0 (location: D:\unity\FantasyKingdom\Unity\Validation\InventoryProbe\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.ui@1.0.0 (location: D:\unity\FantasyKingdom\Unity\Validation\InventoryProbe\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.audio@1.0.0 (location: D:\unity\FantasyKingdom\Unity\Validation\InventoryProbe\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.physics2d@1.0.0 (location: D:\unity\FantasyKingdom\Unity\Validation\InventoryProbe\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: D:\unity\FantasyKingdom\Unity\Validation\InventoryProbe\Library\PackageCache\com.unity.modules.physicscore2d)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.00 seconds
+[ScriptCompilation] Requested script compilation because: Assembly Definition File(s) changed
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Starting: D:\unity\6000.6.7f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: D:/unity/FantasyKingdom/Unity/Validation/InventoryProbe
+DisplayProgressbar: Compiling Scripts
+ExitCode: 4 Duration: 0s396ms
+Rebuilding DAG because FileSignature timestamp changed: Library/Bee/1900b0aE-inputdata.json
+[175/184    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra requires additional run (0.34 seconds), 2 items updated, 174 evaluated
+Starting: D:\unity\6000.6.7f1\Editor\Data\DotNetSdk\dotnet.exe "D:\unity\6000.6.7f1\Editor\Data\Tools\BuildPipeline\ScriptCompilationBuildProgram.exe" "Library/Bee/1900b0aE.dag.json" "Library/Bee/1900b0aE-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: D:/unity/FantasyKingdom/Unity/Validation/InventoryProbe
+ExitCode: 0 Duration: 0s286ms
+Starting: D:\unity\6000.6.7f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --dagfilejson="Library\Bee\1900b0aE.dag.json" --profile="Library/Bee/backend2.traceevents" ScriptAssemblies
+WorkingDir: D:/unity/FantasyKingdom/Unity/Validation/InventoryProbe
+ExitCode: 0 Duration: 6s286ms
+Finished compiling graph: 253 nodes, 1905 flattened edges (1773 ToBuild, 16 ToUse), maximum node priority 135
+[163/250    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/UnityEngine.UI.UnityAdditionalFile.txt
+[166/250    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/UnityEngine.UI.rsp2
+[167/250    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/UnityEditor.UI.rsp2
+[168/250    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/UnityEditor.UI.UnityAdditionalFile.txt
+[169/250    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/UnityEngine.UI.dll.mvfrm.rsp
+[170/250    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/UnityEngine.UI.rsp
+[173/250    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/UnityEditor.UI.Analytics.rsp2
+[174/250    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.InternalAPIEngineBridge.004.UnityAdditionalFile.txt
+[175/250    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.InternalAPIEngineBridge.004.rsp2
+[176/250    0s] WriteResponseFile Library/Bee/artifacts/rsp/13686715218353603589.rsp
+[177/250    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/UnityEditor.UI.dll.mvfrm.rsp
+[178/250    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.TextMeshPro.Editor.UnityAdditionalFile.txt
+[179/250    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/UnityEditor.UI.rsp
+[180/250    0s] WriteResponseFile Library/Bee/artifacts/rsp/7606483801609891643.rsp
+[181/250    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.InternalAPIEngineBridge.004.dll.mvfrm.rsp
+[182/250    0s] WriteResponseFile Library/Bee/artifacts/rsp/5546506141355401238.rsp
+[183/250    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.TextMeshPro.Editor.rsp
+[184/250    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.TextMeshPro.Editor.rsp2
+[185/250    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.TextMeshPro.Editor.dll.mvfrm.rsp
+[186/250    0s] WriteResponseFile Library/Bee/artifacts/rsp/10292501669419677951.rsp
+[187/250    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.TextMeshPro.rsp2
+[188/250    0s] WriteResponseFile Library/Bee/artifacts/rsp/12812556936427222528.rsp
+[189/250    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/UnityEditor.UI.Analytics.UnityAdditionalFile.txt
+[190/250    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.TextMeshPro.UnityAdditionalFile.txt
+[191/250    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/UnityEditor.UI.Analytics.dll.mvfrm.rsp
+[192/250    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/UnityEditor.UI.Analytics.rsp
+[193/250    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.InternalAPIEngineBridge.004.rsp
+[194/250    0s] WriteResponseFile Library/Bee/artifacts/rsp/2781082588993088484.rsp
+[195/250    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.TextMeshPro.dll.mvfrm.rsp
+[196/250    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.TextMeshPro.rsp
+[197/250    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll.mvfrm.rsp
+[198/250    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.rsp
+[199/250    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.rsp
+[200/250    0s] WriteResponseFile Library/Bee/artifacts/rsp/10678863128556690338.rsp
+[201/250    0s] WriteResponseFile Library/Bee/artifacts/rsp/14566447020836459352.rsp
+[202/250    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll.mvfrm.rsp
+[203/250    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[204/250    0s] MovedFromExtractor-Combine Library/Bee/artifacts/1900b0aE.dag/UnityEngine.UI.dll.mvfrm
+[           0s] Csc Library/Bee/artifacts/1900b0aE.dag/UnityEngine.UI.dll (+2 others) [CacheMiss ab1dd73dcca3bbff7e11512d915987e300000000000000000000000000000006]
+[205/250    0s] Csc Library/Bee/artifacts/1900b0aE.dag/UnityEngine.UI.dll (+2 others)
+[           0s] Csc Library/Bee/artifacts/1900b0aE.dag/UnityEngine.UI.dll (+2 others) [CacheWrite ab1dd73dcca3bbff7e11512d915987e300000000000000000000000000000006]
+[206/250    0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UI.ref.dll_08FEAA520A2EFD60.mvfrm
+[207/250    0s] MovedFromExtractor-Combine Library/Bee/artifacts/1900b0aE.dag/UnityEditor.UI.dll.mvfrm
+[           0s] Csc Library/Bee/artifacts/1900b0aE.dag/UnityEditor.UI.dll (+2 others) [CacheMiss c2a8329d082b57847d43b63290f1945600000000000000000000000000000006]
+[208/250    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/UnityEngine.UI.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/UnityEngine.UI.dll, with 151 defines and 263 references
+
+processors: zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+[209/250    0s] CopyFiles Library/ScriptAssemblies/UnityEngine.UI.pdb
+[210/250    0s] CopyFiles Library/ScriptAssemblies/UnityEngine.UI.dll
+[211/250    0s] Csc Library/Bee/artifacts/1900b0aE.dag/UnityEditor.UI.dll (+2 others)
+[           0s] Csc Library/Bee/artifacts/1900b0aE.dag/UnityEditor.UI.dll (+2 others) [CacheWrite c2a8329d082b57847d43b63290f1945600000000000000000000000000000006]
+[212/250    0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.UI.ref.dll_4C98D3F7040CD4F5.mvfrm
+[213/250    0s] MovedFromExtractor-Combine Library/Bee/artifacts/1900b0aE.dag/Unity.InternalAPIEngineBridge.004.dll.mvfrm
+[           0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.InternalAPIEngineBridge.004.dll (+2 others) [CacheMiss c104e9c4dfcf88fbf42f6fc723e0115e00000000000000000000000000000006]
+[214/250    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.InternalAPIEngineBridge.004.dll (+2 others)
+[           0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.InternalAPIEngineBridge.004.dll (+2 others) [CacheWrite c104e9c4dfcf88fbf42f6fc723e0115e00000000000000000000000000000006]
+[215/250    0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/Unity.InternalAPIEngineBridge.004.ref.dll_9F91F1CFF2D20E26.mvfrm
+[216/250    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.InternalAPIEngineBridge.004.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.InternalAPIEngineBridge.004.dll, with 148 defines and 265 references
+
+processors: zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+[217/250    0s] CopyFiles Library/ScriptAssemblies/Unity.InternalAPIEngineBridge.004.pdb
+[218/250    0s] CopyFiles Library/ScriptAssemblies/Unity.InternalAPIEngineBridge.004.dll
+[219/250    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/UnityEditor.UI.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/UnityEditor.UI.dll, with 149 defines and 298 references
+
+processors: zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+[220/250    0s] CopyFiles Library/ScriptAssemblies/UnityEditor.UI.pdb
+[221/250    0s] MovedFromExtractor-Combine Library/Bee/artifacts/1900b0aE.dag/Unity.TextMeshPro.dll.mvfrm
+[           0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.TextMeshPro.dll (+2 others) [CacheMiss bcba737d7e405cd0d2d1b2c192b6459a00000000000000000000000000000006]
+[222/250    0s] CopyFiles Library/ScriptAssemblies/UnityEditor.UI.dll
+[223/250    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.TextMeshPro.dll (+2 others)
+[           0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.TextMeshPro.dll (+2 others) [CacheWrite bcba737d7e405cd0d2d1b2c192b6459a00000000000000000000000000000006]
+[224/250    0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/Unity.TextMeshPro.ref.dll_84A4293DBDD182DB.mvfrm
+[225/250    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.TextMeshPro.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.TextMeshPro.dll, with 149 defines and 266 references
+
+processors: zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+[226/250    0s] CopyFiles Library/ScriptAssemblies/Unity.TextMeshPro.pdb
+[227/250    0s] MovedFromExtractor-Combine Library/Bee/artifacts/1900b0aE.dag/Unity.TextMeshPro.Editor.dll.mvfrm
+[228/250    0s] MovedFromExtractor-Combine Library/Bee/artifacts/1900b0aE.dag/UnityEditor.UI.Analytics.dll.mvfrm
+[           0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.TextMeshPro.Editor.dll (+2 others) [CacheMiss e0e8cb73d0d298d7cdf87cdba6ade1a400000000000000000000000000000006]
+[           0s] Csc Library/Bee/artifacts/1900b0aE.dag/UnityEditor.UI.Analytics.dll (+2 others) [CacheMiss 5d3d6ce8b6460ae6b0da7c5878cf847a00000000000000000000000000000006]
+[229/250    0s] CopyFiles Library/ScriptAssemblies/Unity.TextMeshPro.dll
+[230/250    0s] Csc Library/Bee/artifacts/1900b0aE.dag/UnityEditor.UI.Analytics.dll (+2 others)
+[           0s] Csc Library/Bee/artifacts/1900b0aE.dag/UnityEditor.UI.Analytics.dll (+2 others) [CacheWrite 5d3d6ce8b6460ae6b0da7c5878cf847a00000000000000000000000000000006]
+[231/250    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/UnityEditor.UI.Analytics.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/UnityEditor.UI.Analytics.dll, with 146 defines and 300 references
+
+processors: zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+[232/250    0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.UI.Analytics.ref.dll_3B64A5A3A726AD5D.mvfrm
+[233/250    0s] CopyFiles Library/ScriptAssemblies/UnityEditor.UI.Analytics.dll
+[234/250    0s] CopyFiles Library/ScriptAssemblies/UnityEditor.UI.Analytics.pdb
+[235/250    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.TextMeshPro.Editor.dll (+2 others)
+[           0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.TextMeshPro.Editor.dll (+2 others) [CacheWrite e0e8cb73d0d298d7cdf87cdba6ade1a400000000000000000000000000000006]
+[236/250    0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/Unity.TextMeshPro.Editor.ref.dll_159E061D77A10B86.mvfrm
+[237/250    0s] MovedFromExtractor-Combine Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll.mvfrm
+[238/250    0s] MovedFromExtractor-Combine Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll.mvfrm
+[239/250    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\InteractiveDoor.cs(24,101): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Scripts\InteractiveDoor.cs(24,30): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Scripts\PlayerHealthBootstrap.cs(19,114): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Scripts\PlayerHealthBootstrap.cs(19,36): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+[240/250    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+[241/250    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 146 defines and 304 references
+
+processors: zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+[242/250    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.TextMeshPro.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.TextMeshPro.Editor.dll, with 146 defines and 300 references
+
+processors: zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+[243/250    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 148 defines and 266 references
+
+processors: zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+[244/250    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[245/250    0s] CopyFiles Library/ScriptAssemblies/Unity.TextMeshPro.Editor.pdb
+[246/250    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[247/250    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+[248/250    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+[249/250    0s] CopyFiles Library/ScriptAssemblies/Unity.TextMeshPro.Editor.dll
+*** Tundra build success (6.25 seconds), 83 items updated, 250 evaluated
+Assets\Scripts\InteractiveDoor.cs(24,101): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Scripts\InteractiveDoor.cs(24,30): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Scripts\PlayerHealthBootstrap.cs(19,114): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Scripts\PlayerHealthBootstrap.cs(19,36): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Total cache size 270432580
+Total cache size after purge 268085080, took 00:00:00.3909980
+AssetDatabase: script compilation time: 10.237364s
+Begin MonoManager ReloadAssembly
+Importing 'GUID: 1158e311a3101950348dcecb1bebc42d - Path: Packages/com.unity.modules.animation' with importer (DefaultImporter)
+Imported 'GUID: 1158e311a3101950348dcecb1bebc42d' -> (Import Result ID: '1cb0286f7bb4c7d360b6caf15ede32b0') in 0.031 seconds [static dependencies only]. Details - ImportResultOutputID=97d562cce453a32c309d667bce4112d1 DependenciesID=52f4022a640f0eac7e51a897036d8e8d StaticDependenciesID=e943035d232a48aff280a6118f5ffaef 
+Importing 'GUID: d6a0184055823b8f9a9b4c05a255ab7b - Path: Packages/com.unity.ugui' with importer (DefaultImporter)
+Imported 'GUID: d6a0184055823b8f9a9b4c05a255ab7b' -> (Import Result ID: '943230d64cfa6daea8d3347460343c39') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=da76c0f70a1af568393f7cb321137e82 DependenciesID=bba39801046ad2a1161339055db8058e StaticDependenciesID=ea03bfa2cf534e54be7ccd81b4759fe8 
+Importing 'GUID: d6db7caf2e852b75ebb9c6098418179c - Path: Packages/com.unity.modules.physics' with importer (DefaultImporter)
+Imported 'GUID: d6db7caf2e852b75ebb9c6098418179c' -> (Import Result ID: '9421eab3ec98d72e486581695fe386a6') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=d99447c570abb9a9d540ac85d945527e DependenciesID=1576c1ebbc2e43cb8cd783a66da88e02 StaticDependenciesID=439d4caa592175ac26fb77639f400716 
+Importing 'GUID: 376c84ea405e0f2b80562c23bb977216 - Path: Packages/com.unity.modules.physics2d' with importer (DefaultImporter)
+Imported 'GUID: 376c84ea405e0f2b80562c23bb977216' -> (Import Result ID: '46fcc1a3300c8fe45a973eefc3817c4d') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=76abd9b5f9d9723c46af1bb476315b64 DependenciesID=c7cdb6995e1fd6f8bb262dc47a15263a StaticDependenciesID=9eb03461e036054c251ca5627068ed0b 
+Importing 'GUID: 39728903e57c60021f80449a8bbc0096 - Path: Packages/com.unity.modules.ui' with importer (DefaultImporter)
+Imported 'GUID: 39728903e57c60021f80449a8bbc0096' -> (Import Result ID: 'e4a206413ae403e264c1310773f95923') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=b3a99ae549e12123977db11a77fa6dc8 DependenciesID=29c98a9193e31f636bb291b540413632 StaticDependenciesID=64b148cd46a70c82ade3f7e7b5c1a3d8 
+Importing 'GUID: 2d6ba5cbe47e6ad3c87474c56174d4e0 - Path: Packages/com.unity.modules.audio' with importer (DefaultImporter)
+Imported 'GUID: 2d6ba5cbe47e6ad3c87474c56174d4e0' -> (Import Result ID: 'b5aa5d11b09542a046a40d1b9836ff98') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=e6811b686232d75db22bc2980b93bbaf DependenciesID=6751c7af021b92ac82702bc31f5cbdd7 StaticDependenciesID=c2d0f4358e023c44cf92941866870ca5 
+Importing 'GUID: 5e22a8d6e557a1b3cae09054b0b5f9d8 - Path: Packages/com.unity.modules.physicscore2d' with importer (DefaultImporter)
+Imported 'GUID: 5e22a8d6e557a1b3cae09054b0b5f9d8' -> (Import Result ID: '07edaf449a0a9b117acb9569ab2afb59') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=e63105581d85229110be56a07ce9b194 DependenciesID=e74a20b9f862d58818230d53b786679c StaticDependenciesID=1a6acdd98d030a9eaa3796880b97de04 
+Importing 'GUID: d1a0a27327b54c3bac52a08929c33f81 - Path: Packages/com.unity.ugui/Editor Resources' with importer (DefaultImporter)
+Imported 'GUID: d1a0a27327b54c3bac52a08929c33f81' -> (Import Result ID: 'ec55dcc419ded51d28ae0a99aa205c97') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=f1f0263b99f7113da7a3d99551a16ff8 DependenciesID=fe53430d6bdc0951dc480a83062293b6 StaticDependenciesID=a4836ef5fff7300b94aab4372d89c5fd 
+Importing 'GUID: d850db319a63d2546932ff76fe55a498 - Path: Packages/com.unity.ugui/Tests' with importer (DefaultImporter)
+Imported 'GUID: d850db319a63d2546932ff76fe55a498' -> (Import Result ID: 'f7b29b916ad8dacf79347779596592af') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=afe8a3e3be711a616ae011e8dc80e85e DependenciesID=02e2302c72c0af43f6504cc6cee9b334 StaticDependenciesID=342d01c1c59c1481d269928e2d1f3ee4 
+Importing 'GUID: aa14b70e6a58c5b4fa6663623e3dca91 - Path: Packages/com.unity.ugui/Runtime' with importer (DefaultImporter)
+Imported 'GUID: aa14b70e6a58c5b4fa6663623e3dca91' -> (Import Result ID: '991e686a4c86372c8a2aae8638ea4208') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=b4a8e4947743ed325c523ab5353898eb DependenciesID=26cbaacde89f82161dd9cefad7f02579 StaticDependenciesID=61249acfaefe73eb858339717067ee99 
+Importing 'GUID: 5ec95f4d5b2d1f14e9ff8682562553f9 - Path: Packages/com.unity.ugui/Package Resources' with importer (DefaultImporter)
+Imported 'GUID: 5ec95f4d5b2d1f14e9ff8682562553f9' -> (Import Result ID: '88662b6b3983d8bf7037f6bd62766dc2') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=11c256cab0caecb35df8271557cec644 DependenciesID=6e644dc4c3fdef9b6716bdc789ba1f32 StaticDependenciesID=699112060df6ad49f8b22de2e09685cd 
+Importing 'GUID: bee384ad5b4d1a843a018082e7db53cd - Path: Packages/com.unity.ugui/Editor' with importer (DefaultImporter)
+Imported 'GUID: bee384ad5b4d1a843a018082e7db53cd' -> (Import Result ID: 'a845868bf9acf2749f852d4314b74912') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=a0fd560b98a41f82a474a4017d1b5719 DependenciesID=6e786a153a6ad753d721be32b5b9071c StaticDependenciesID=79c334d152f5471a8b04745b673dd376 
+Importing 'GUID: 10d1425d9e87841d9a9deafe9e93a6f2 - Path: Packages/com.unity.ugui/Editor/TMP' with importer (DefaultImporter)
+Imported 'GUID: 10d1425d9e87841d9a9deafe9e93a6f2' -> (Import Result ID: '27e9a06f425c7da588f5cf9fc23b5a9c') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=2731610303d1e923ce3d8a98b0b79e45 DependenciesID=c4d2c26a21c1ef1bac5f717852eebc72 StaticDependenciesID=6ffccc06619ac6ae06fea1f09c096194 
+Importing 'GUID: 619aadd8f276341ca84d7ad5a9c6db21 - Path: Packages/com.unity.ugui/Runtime/TMP' with importer (DefaultImporter)
+Imported 'GUID: 619aadd8f276341ca84d7ad5a9c6db21' -> (Import Result ID: '7a7fa9cacfef57b8d9a51d43a588b6a1') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=dd676c53e7bbae2a614be5f81a3feeb6 DependenciesID=f0e56af0f635fd2ed7695f7a0e0097d8 StaticDependenciesID=23902ad2a6056154a8a28f2f0063d7d4 
+Importing 'GUID: 936bea4b2545c4a4fad2e623b0f6371f - Path: Packages/com.unity.ugui/Tests/Editor' with importer (DefaultImporter)
+Imported 'GUID: 936bea4b2545c4a4fad2e623b0f6371f' -> (Import Result ID: '486491fcb0ba74336d1bf76fcc02b685') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=5e2f9f05513aba926879e97ca8e205cd DependenciesID=8f99883bce6b6fd0ffe65519cc1bb154 StaticDependenciesID=a42b50904223cea4eaa7035b6f2aaf65 
+Importing 'GUID: c545241cf2e56ec4997d7677f01ef43d - Path: Packages/com.unity.ugui/Tests/Runtime' with importer (DefaultImporter)
+Imported 'GUID: c545241cf2e56ec4997d7677f01ef43d' -> (Import Result ID: '6a889a8ebadd1d1bf8f5d6b1b524c512') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=b49dc4bddfefa834d76a8f1255a3c59e DependenciesID=9d5b0ed881b9bacb25cd05e7a471479b StaticDependenciesID=30dfe8bd27135fa7f5878ecdcbfb3237 
+Importing 'GUID: c52726d811a9f66459355df6b0c3977b - Path: Packages/com.unity.ugui/Editor/Analytics' with importer (DefaultImporter)
+Imported 'GUID: c52726d811a9f66459355df6b0c3977b' -> (Import Result ID: '19310e2e377ef8d11d75bfef3780e200') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=ca7654a605c7595a3cdce6fde48bc1a5 DependenciesID=d872071f5c6951352ab64c363957029d StaticDependenciesID=f462490dc6592ce0a35842bd4ce49f35 
+Importing 'GUID: 278b6073a5bdd4362acd72ca43ff9e0d - Path: Packages/com.unity.ugui/Editor/UGUI' with importer (DefaultImporter)
+Imported 'GUID: 278b6073a5bdd4362acd72ca43ff9e0d' -> (Import Result ID: '78a4e600c7d8999258a7661c55f414b6') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=0c0b7f407af1c8ddce990e89762eb9d5 DependenciesID=e200aedbe10f6fb017044d65590e6795 StaticDependenciesID=73f68cd242529858ce463dd414355b54 
+Importing 'GUID: 1817d28a5343b4ec19b4ec7903730e2c - Path: Packages/com.unity.ugui/Runtime/UGUI' with importer (DefaultImporter)
+Imported 'GUID: 1817d28a5343b4ec19b4ec7903730e2c' -> (Import Result ID: 'cc764e91961d19610fd58928ffc4de2f') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=2242d9e8581fb186ee13246710700a0e DependenciesID=e6e212427c798649af377cde95efcd0d StaticDependenciesID=362d97d531b0dfffeddfb1760220dccc 
+Importing 'GUID: f8e6a2d47aba4c6c9b3c5a72d9f48da5 - Path: Packages/com.unity.ugui/Editor Resources/Textures' with importer (DefaultImporter)
+Imported 'GUID: f8e6a2d47aba4c6c9b3c5a72d9f48da5' -> (Import Result ID: '1875a6474b71f6012836d4d48ade4fcc') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=f88c4563ff7662206400513842bd9f9d DependenciesID=58043838a058422eff9e3a6134f60200 StaticDependenciesID=7acc30137901a4bcc76947650281f9a0 
+Importing 'GUID: e93ec7eb6de342aabd156833e253f838 - Path: Packages/com.unity.ugui/Editor Resources/Gizmos' with importer (DefaultImporter)
+Imported 'GUID: e93ec7eb6de342aabd156833e253f838' -> (Import Result ID: 'fc4ec806e0f074d4f620a56c0919b3c0') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=ae5f0ef54f94d1b6c546fb129c32be52 DependenciesID=6c236f7df37341637028eabfc03a5200 StaticDependenciesID=7c79b5bb8120bed1160335beb17c6781 
+Importing 'GUID: bab3a29ab4f214742a44add41efffb7d - Path: Packages/com.unity.ugui/Runtime/InternalBridge' with importer (DefaultImporter)
+Imported 'GUID: bab3a29ab4f214742a44add41efffb7d' -> (Import Result ID: '1e01c0f04ea29a3de8af7e1630137b0d') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=82f819036902970c4bf2dacc5a54981e DependenciesID=bce7273942bc608bee79a3d298b9025c StaticDependenciesID=7e8ec80b443fad6f8eaf557de28f50ea 
+Importing 'GUID: 2da27f5fe80a3a549ac7331d9f52f5f0 - Path: Packages/com.unity.ugui/Editor Resources/Shaders' with importer (DefaultImporter)
+Imported 'GUID: 2da27f5fe80a3a549ac7331d9f52f5f0' -> (Import Result ID: '94c81cb9217b6effd0b0ae1ac192a73e') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=37a17ead154b74d4f8ead15f52efe66c DependenciesID=7e7183a231840b4a00078c592255dd1e StaticDependenciesID=afbed0dccfb5932643da0f09c951a74a 
+Importing 'GUID: 914613548ded44a43a59eb9852503f18 - Path: Packages/com.unity.ugui/Tests/Runtime/TMP' with importer (DefaultImporter)
+Imported 'GUID: 914613548ded44a43a59eb9852503f18' -> (Import Result ID: 'bde54ce642facce8219f1e37581918f9') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=17912888fbb260642c12c578d9419330 DependenciesID=6845671a1a2fc74e9047394ab2503c88 StaticDependenciesID=43db8f13931fd3860f3fe601cd3dcc64 
+Importing 'GUID: 32e2186f4598cff489784aae586f2215 - Path: Packages/com.unity.ugui/Runtime/UGUI/Properties' with importer (DefaultImporter)
+Imported 'GUID: 32e2186f4598cff489784aae586f2215' -> (Import Result ID: '785b4eced538b7d1b667ee2e9597d313') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=810454d304565ea7df8469e782230661 DependenciesID=cb98bb667a88f115ab7601e7914ff6cf StaticDependenciesID=a1abb3c65b9017fac5f1b4a6502b1b67 
+Importing 'GUID: 53caebc5909234b4ebe1fcaf3dc913a5 - Path: Packages/com.unity.ugui/Tests/Runtime/UGUI' with importer (DefaultImporter)
+Imported 'GUID: 53caebc5909234b4ebe1fcaf3dc913a5' -> (Import Result ID: '54c046a9492f18eb83f86163153e1943') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=7c3cbbd41f066d186013bf438cd4f32a DependenciesID=3c8d254de51827b9c3b7f9a17d488c79 StaticDependenciesID=720b1de9c60d57f52a3e48ad915c1b9e 
+Importing 'GUID: 742654cad2425334696ba6ed4495cfef - Path: Packages/com.unity.ugui/Runtime/UGUI/UI' with importer (DefaultImporter)
+Imported 'GUID: 742654cad2425334696ba6ed4495cfef' -> (Import Result ID: '57e25d84a66306ee7483e2a86e90a5b1') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=f55297ef0667c4e984b77c90987bfd9d DependenciesID=f8f027bb6e0605f22cb3fa2317d132a4 StaticDependenciesID=d3754da713ab707aaeaa3ba2351aba6f 
+Importing 'GUID: 853edc343b78a7c4c81cbb3851d48c0a - Path: Packages/com.unity.ugui/Editor/UGUI/UI' with importer (DefaultImporter)
+Imported 'GUID: 853edc343b78a7c4c81cbb3851d48c0a' -> (Import Result ID: '20a8d64d521f4d09f89187eb4b209cba') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=84ca5f75f96d69114bbd62c15da8c046 DependenciesID=4a6d160abfb51c1b7cf1165d4f6ac12f StaticDependenciesID=d804bbb843b17b765a5ca30f9f17c4e9 
+Importing 'GUID: f525580684527b147b70cf94aaa70dbc - Path: Packages/com.unity.ugui/Editor/UGUI/EventSystem' with importer (DefaultImporter)
+Imported 'GUID: f525580684527b147b70cf94aaa70dbc' -> (Import Result ID: '8627b56743e8632edb6f5c032fd15bf2') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=add6993ea7599701cf577e99c4d0f7c6 DependenciesID=2cca847503ce9493a46795925ba34bed StaticDependenciesID=d51fd195e8c16a1b8e334ad3cc08d48c 
+Importing 'GUID: 77417b0f4cf6d334f916c64448d24133 - Path: Packages/com.unity.ugui/Editor/Analytics/IAnalytic' with importer (DefaultImporter)
+Imported 'GUID: 77417b0f4cf6d334f916c64448d24133' -> (Import Result ID: 'ea8e1288ea40dd3f8110485989045062') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=060d8b247920e2c692d1e525995a7476 DependenciesID=d18c4a59d4fe5d2b98ee6c99fbe1a0c6 StaticDependenciesID=89e3244abd31a42e77c204559f2b9502 
+Importing 'GUID: ea7c31b5b377c314db28ad3fabbbd38d - Path: Packages/com.unity.ugui/Editor/TMP/PropertyDrawers' with importer (DefaultImporter)
+Imported 'GUID: ea7c31b5b377c314db28ad3fabbbd38d' -> (Import Result ID: '1d73406710ec3b5ec0abbbb4442db133') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=148273df495a37fdbbbfff423449f9d0 DependenciesID=3232b899f628bfc4a4cdd79145f41f05 StaticDependenciesID=23e4143de022d8be7a51883687722c8d 
+Importing 'GUID: fae3ac1997e164d1eba5fa5c417cbefd - Path: Packages/com.unity.ugui/Tests/Editor/UGUI' with importer (DefaultImporter)
+Imported 'GUID: fae3ac1997e164d1eba5fa5c417cbefd' -> (Import Result ID: '23c64172a1fcf751ad23eee891c3f37e') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=f7713b5d5cf33a8c204b2a2b1a28939a DependenciesID=2c2d18819535a7db81a970984bedec7a StaticDependenciesID=40e233ba846e4b51c6a5b3241291f7ea 
+Importing 'GUID: 3ddaad49a7bcb4087b403f2225d54840 - Path: Packages/com.unity.ugui/Tests/Editor/TMP' with importer (DefaultImporter)
+Imported 'GUID: 3ddaad49a7bcb4087b403f2225d54840' -> (Import Result ID: '86f998f82984b95d03c06167ff2b4ca5') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=09f3672032e2b756467bd1b8888c220c DependenciesID=40ec637a46a47a9c605d0d663c9ec62b StaticDependenciesID=8783cbfd387883268781d3731efb8a7f 
+Importing 'GUID: cd9c8fc1c8d64d54ab1e22aae9678d84 - Path: Packages/com.unity.ugui/Tests/Editor/Common' with importer (DefaultImporter)
+Imported 'GUID: cd9c8fc1c8d64d54ab1e22aae9678d84' -> (Import Result ID: '20948fb9776fae3c9b467683d942bb49') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=0d0e7404c505268944fbca5095487151 DependenciesID=7e74166c67256b50b90aa4ef99711fbe StaticDependenciesID=d78b6ba1d9967af4f20ad4ed719fb7b7 
+Importing 'GUID: eecc124dc0b994047aac97ccf8c8ed0a - Path: Packages/com.unity.ugui/Editor/TMP/HDRP' with importer (DefaultImporter)
+Imported 'GUID: eecc124dc0b994047aac97ccf8c8ed0a' -> (Import Result ID: '4eaa04270042ae16538281706fa374e2') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=14d3a5f20adbc7445c4525f8fcb73ab4 DependenciesID=577c658a00e1ac9494af49baab489961 StaticDependenciesID=fdc3c3b6fc6511db2e1bc4554a5b9e76 
+Importing 'GUID: 7f27709c942d91541be1fd6aa5cb3d78 - Path: Packages/com.unity.ugui/Runtime/UGUI/EventSystem' with importer (DefaultImporter)
+Imported 'GUID: 7f27709c942d91541be1fd6aa5cb3d78' -> (Import Result ID: '5fa458fd0836459d088658e31ab65d21') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=acac830162be810f328023d2d62ddad8 DependenciesID=0027d2c8fa337e4dde0148ef08e460a7 StaticDependenciesID=dc702dab303b1e3c2e4188dd9189fd18 
+Importing 'GUID: cf97e54bcd5479a46bdbade48da047cc - Path: Packages/com.unity.ugui/Editor/UGUI/Properties' with importer (DefaultImporter)
+Imported 'GUID: cf97e54bcd5479a46bdbade48da047cc' -> (Import Result ID: '1e693794e18852b14ae51e44222a82f5') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=5d3f77239bff121229cf5c31b986881a DependenciesID=02e0b64e257f36d84bb922db5b0d8454 StaticDependenciesID=60860d85e63f35f9423f38c19e973902 
+Importing 'GUID: 1091bc2ad06e3234aac2b2fa2841c09d - Path: Packages/com.unity.ugui/Tests/Runtime/UGUI/Image' with importer (DefaultImporter)
+Imported 'GUID: 1091bc2ad06e3234aac2b2fa2841c09d' -> (Import Result ID: 'ca86c05bd3360ab5d936ff062633359c') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=772529048520a7440e4ad37180880f1c DependenciesID=6fe48ce7f7d09a749926244b4a367aa2 StaticDependenciesID=d79be942104491cee4d671fbd627d480 
+Importing 'GUID: 305ca32be1aa5504aa182f583895dfe4 - Path: Packages/com.unity.ugui/Tests/Editor/UGUI/RectMask2D' with importer (DefaultImporter)
+Imported 'GUID: 305ca32be1aa5504aa182f583895dfe4' -> (Import Result ID: '8f5c0538332136079575ead9209977b6') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=d73035c86cc096d7ad810645123c403d DependenciesID=89d21b75232b89ee68543420782c9821 StaticDependenciesID=073cae0e5496d229e1ba9c098d149cb1 
+Importing 'GUID: c16c54fe03afb5740bcc0a2a295cb79d - Path: Packages/com.unity.ugui/Tests/Editor/UGUI/InputField' with importer (DefaultImporter)
+Imported 'GUID: c16c54fe03afb5740bcc0a2a295cb79d' -> (Import Result ID: 'e39889565896ffef157df0d6adc3dfd7') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=2e87704a5e94d7751c53551396781cdf DependenciesID=3c6260de6bc2ce90dc7f7324674ecd4d StaticDependenciesID=c92b86f3cb84d04ad526f6a26d768bcc 
+Importing 'GUID: 12c42068351bb084abde965d725b9887 - Path: Packages/com.unity.ugui/Runtime/UGUI/UI/Core' with importer (DefaultImporter)
+Imported 'GUID: 12c42068351bb084abde965d725b9887' -> (Import Result ID: '92822374587055c9470dee411fdd3e39') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=50100107e26413729ea0e64b9dd732a9 DependenciesID=9999f1385018a08756297382b543bd1e StaticDependenciesID=b481be13bc84068e451f858521153e1c 
+Importing 'GUID: e210c8bf2e9c6514d90a1bd77586af1f - Path: Packages/com.unity.ugui/Tests/Runtime/UGUI/Toggle' with importer (DefaultImporter)
+Imported 'GUID: e210c8bf2e9c6514d90a1bd77586af1f' -> (Import Result ID: 'd0cbb6b0e7e51639dd09e3f6f28003b5') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=f9f478d966208acda369517e237f1a8b DependenciesID=e7b9973d5b0813ff4df38c7efc009139 StaticDependenciesID=bb261c516012507ddf17a83c82b571e6 
+Importing 'GUID: 239dd6edc8e5cd14585c03e09e86a747 - Path: Packages/com.unity.ugui/Tests/Runtime/UGUI/Button' with importer (DefaultImporter)
+Imported 'GUID: 239dd6edc8e5cd14585c03e09e86a747' -> (Import Result ID: '2feb40cbff3fd7078fcd86b6a8e3c618') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=e3c9f1acd4dc825265c979f9da230f6a DependenciesID=9e41ebd42669266f475263224ffe1902 StaticDependenciesID=4465d33724e97338b49e057daff06bc2 
+Importing 'GUID: 43b1467da3d29ae4597a733828cdd84a - Path: Packages/com.unity.ugui/Tests/Runtime/UGUI/ScrollBar' with importer (DefaultImporter)
+Imported 'GUID: 43b1467da3d29ae4597a733828cdd84a' -> (Import Result ID: '94776161eaa9d8cdc20ad1146055e509') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=e182f296e19bb90282900452b159ae44 DependenciesID=01c10a7e78726cf17f951744664182f1 StaticDependenciesID=48ba65521b208bc3d4201a8c3a02bd54 
+Importing 'GUID: 8313ea704470a264295ec9e09aec6ebc - Path: Packages/com.unity.ugui/Tests/Runtime/UGUI/Graphic' with importer (DefaultImporter)
+Imported 'GUID: 8313ea704470a264295ec9e09aec6ebc' -> (Import Result ID: '935f40a83ee0a7cc0c2c0bb5aa352e3e') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=b2d40ba865db2bc96b98695d8c711298 DependenciesID=b5e7bed34d92fc1fa4a6ce9c843d13e4 StaticDependenciesID=a963257744c8e9fa25d72d40da4eacaf 
+Importing 'GUID: b3cdabf2f1e76854d8aab5930305d70d - Path: Packages/com.unity.ugui/Runtime/UGUI/EventSystem/EventData' with importer (DefaultImporter)
+Imported 'GUID: b3cdabf2f1e76854d8aab5930305d70d' -> (Import Result ID: '908888980f12c637b077f782924aaaff') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=33eb15a390817b7004db62ed163e0597 DependenciesID=c9a41e4d8b595b630a419c86433b0e50 StaticDependenciesID=6f831293fdc51fd64e90c3a038e68362 
+Importing 'GUID: 5472815444de2ce45bf2053a4af04b9d - Path: Packages/com.unity.ugui/Runtime/UGUI/UI/Animation' with importer (DefaultImporter)
+Imported 'GUID: 5472815444de2ce45bf2053a4af04b9d' -> (Import Result ID: '394703ad3db363849cf3974bbb5870b4') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=e0662241a083201a8870e88195309fda DependenciesID=51643b4391bbdce170b62e238a286cf1 StaticDependenciesID=0d15d66c53e3f46500d8496a3c8f6d62 
+Importing 'GUID: 850af9f3bf6d14143baf2ecfbf25db52 - Path: Packages/com.unity.ugui/Tests/Runtime/UGUI/Slider' with importer (DefaultImporter)
+Imported 'GUID: 850af9f3bf6d14143baf2ecfbf25db52' -> (Import Result ID: '3c18d7a360062324a17773a6acaf08d4') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=57d22b82fb590c7f764877a8db9c0aa4 DependenciesID=d1a27546923d6c6039b8f000c22d8d2e StaticDependenciesID=ab8a4d23a2949721142fa7ba3705105c 
+Importing 'GUID: 16c7d1f4783e4042b974149dd463f76e - Path: Packages/com.unity.ugui/Tests/Editor/UGUI/SafeArea' with importer (DefaultImporter)
+Imported 'GUID: 16c7d1f4783e4042b974149dd463f76e' -> (Import Result ID: 'b5281d301c559671263d01cfff990cc4') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=ae5dab9956bbc504ef73f12ef8acabef DependenciesID=b84461d2918855ef2794f7c3726e44e1 StaticDependenciesID=4577e25787b3f228c8dfe4a5b00b87eb 
+Importing 'GUID: 46646a5562f14984690c85ee7b946bc9 - Path: Packages/com.unity.ugui/Runtime/UGUI/EventSystem/Raycasters' with importer (DefaultImporter)
+Imported 'GUID: 46646a5562f14984690c85ee7b946bc9' -> (Import Result ID: '5d861ee4b7ca4b92812eb166461ff025') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=cb6f60a394751122fe93a214008948bc DependenciesID=410b72eafbb161f4da14307539a0f1ee StaticDependenciesID=e1a78fd2d4d9b1bd3dcb1e9303416a93 
+Importing 'GUID: a69b08936f9f74179ae333a4bebe7c54 - Path: Packages/com.unity.ugui/Tests/Runtime/UGUI/CanvasRenderer' with importer (DefaultImporter)
+Imported 'GUID: a69b08936f9f74179ae333a4bebe7c54' -> (Import Result ID: 'c3b0ce546252fef6fb04f95abef63b62') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=4212dc1b5a997e7bc55cba7220df8278 DependenciesID=bb88134582a6c8950ba1d5202a62ba04 StaticDependenciesID=8f75547e61888669a49036740386131b 
+Importing 'GUID: e7689eda3a8b1a847a8b197dbe90d9a6 - Path: Packages/com.unity.ugui/Tests/Editor/UGUI/UI' with importer (DefaultImporter)
+Imported 'GUID: e7689eda3a8b1a847a8b197dbe90d9a6' -> (Import Result ID: '145bacba0608864562ccf092d5dc8274') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=1ca42600950ef13293b74483fdc072c8 DependenciesID=34771cbf859e8545a3fcd72cefd96fe1 StaticDependenciesID=d1d28d881a27169556f9595f053abcb7 
+Importing 'GUID: 98d14ab1acf42df4f88a0561822ac807 - Path: Packages/com.unity.ugui/Tests/Editor/UGUI/EventSystem' with importer (DefaultImporter)
+Imported 'GUID: 98d14ab1acf42df4f88a0561822ac807' -> (Import Result ID: '28b3c9c2af9c273b80e18a73bb905773') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=7608701975efb5ecedc2d368f2ca3c02 DependenciesID=8bd370bda62b75adda125b4092311f14 StaticDependenciesID=b688eaa829d23d954f9e7d7fedfc1c6a 
+Importing 'GUID: b86b117346968ac4d9cc63e4385becb7 - Path: Packages/com.unity.ugui/Tests/Editor/UGUI/Canvas' with importer (DefaultImporter)
+Imported 'GUID: b86b117346968ac4d9cc63e4385becb7' -> (Import Result ID: '5d0edd691f418e0aa25ffaf737652b1f') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=47c2bd6bc3289b802c2d93ad439600ef DependenciesID=b04388fb0c4edcb5befd1683eb5054bd StaticDependenciesID=d2f60cdf3ce72a44f46ccc8764e2c2af 
+Importing 'GUID: e90cc37a5ccf4a44dbecc5b7172ec512 - Path: Packages/com.unity.ugui/Tests/Editor/UGUI/UnityEvent' with importer (DefaultImporter)
+Imported 'GUID: e90cc37a5ccf4a44dbecc5b7172ec512' -> (Import Result ID: '2a1dddf8c5218350d63d0c2a5556932c') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=293ea98754001b9fa56a6248a75c45fa DependenciesID=53e48aff53990ec9394ca258bce8e6b8 StaticDependenciesID=893095c86d20ed19fce6780c865e3baf 
+Importing 'GUID: 2a28c2fab6b1bb745a844ef6b908e7ee - Path: Packages/com.unity.ugui/Tests/Runtime/UGUI/InputField' with importer (DefaultImporter)
+Imported 'GUID: 2a28c2fab6b1bb745a844ef6b908e7ee' -> (Import Result ID: '302d44132da9c0d220b06660b9b94468') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=8ea7332793032bb5dfb9fd2c26cfbded DependenciesID=d0544483ce7d5b861984e100b83b3084 StaticDependenciesID=56063d9124d4d50c9a9e9bfbf4f0b34a 
+Importing 'GUID: 9a3557da07c729b4eb774b8e30e157a4 - Path: Packages/com.unity.ugui/Tests/Runtime/UGUI/Canvas' with importer (DefaultImporter)
+Imported 'GUID: 9a3557da07c729b4eb774b8e30e157a4' -> (Import Result ID: 'd95f3983fee562214c66d7c793af78f1') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=0ab99d96296b64bf2229c22a9bdc1eb7 DependenciesID=bfca3084f73fc9453d13aaff95fdff75 StaticDependenciesID=055cb8e108b1a184ab8a94ca846e0ea9 
+Importing 'GUID: bae197be297529d4fa735fbe7c91828d - Path: Packages/com.unity.ugui/Tests/Runtime/UGUI/Dropdown' with importer (DefaultImporter)
+Imported 'GUID: bae197be297529d4fa735fbe7c91828d' -> (Import Result ID: '042a7e8258c157d7c3856db5fa853f5f') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=36a0935bf8759e757450e1558245f79c DependenciesID=3964d5a4f5cfdbdb0dab890285e454c0 StaticDependenciesID=c40caf89477f63454e9c99de58de998c 
+Importing 'GUID: 2bc8a181dfd9de24388de89bb8db7713 - Path: Packages/com.unity.ugui/Tests/Runtime/UGUI/MaskClipping' with importer (DefaultImporter)
+Imported 'GUID: 2bc8a181dfd9de24388de89bb8db7713' -> (Import Result ID: 'd12c22933fd1e3b0ebca7f32870c6836') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=824dbfacf42486762ae0e8e47478d568 DependenciesID=60cd9a319b11cc4c3f66bef5ca26326c StaticDependenciesID=c57a88fe06875f024836c21aa1a93a25 
+Importing 'GUID: 9bedab6f9886aee42b33e424bffdb640 - Path: Packages/com.unity.ugui/Tests/Runtime/UGUI/ScrollRect' with importer (DefaultImporter)
+Imported 'GUID: 9bedab6f9886aee42b33e424bffdb640' -> (Import Result ID: '50ee513cd99a5651e78e255acef93b5d') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=452ef99a32d1d475ebd965e4c1416b60 DependenciesID=2056e36380cb5ceb3855b590a2d212e1 StaticDependenciesID=36d01f46f1546e9aa86e71fac20816b8 
+Importing 'GUID: ab93e1a81defc3243a6e9cd0df3cb443 - Path: Packages/com.unity.ugui/Tests/Runtime/UGUI/EventSystem' with importer (DefaultImporter)
+Imported 'GUID: ab93e1a81defc3243a6e9cd0df3cb443' -> (Import Result ID: '19b986781f9205277ba2d47d16a57048') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=60f18c998610bdbb79a7a0c99e9c00bd DependenciesID=ce90cd145b3edd35a5bd1682ed42fa7b StaticDependenciesID=4b3eb4d2c1b77c818bb0e9182536b267 
+Importing 'GUID: eb7e44c5cec24463ab95d52834898a3b - Path: Packages/com.unity.ugui/Tests/Runtime/UGUI/RawImage' with importer (DefaultImporter)
+Imported 'GUID: eb7e44c5cec24463ab95d52834898a3b' -> (Import Result ID: 'e2fb30e59f7cca9a4316a7ff217f4bca') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=cfacd570a4cfd393330c0e243a249afc DependenciesID=2f18145f0c39e4ac81b76cd5b5ffca63 StaticDependenciesID=44d83e43968a92f6abc9d42c1f8585cb 
+Importing 'GUID: 4cfe5ade9a1375e40aed87618b92bd12 - Path: Packages/com.unity.ugui/Tests/Editor/UGUI/Slider' with importer (DefaultImporter)
+Imported 'GUID: 4cfe5ade9a1375e40aed87618b92bd12' -> (Import Result ID: '0f49070f7278d21779aafab8015f7a7b') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=4a7ea0a159e4fd397fefbacef85013ef DependenciesID=37ac6972afa7d808eb779abd4af591f4 StaticDependenciesID=7b56a3c35148d580dd9b66c79fcdf1e6 
+Importing 'GUID: bc9aa6d5a7945f34882c442e9e201537 - Path: Packages/com.unity.ugui/Editor/UGUI/UI/PropertyDrawers' with importer (DefaultImporter)
+Imported 'GUID: bc9aa6d5a7945f34882c442e9e201537' -> (Import Result ID: '2d59c9793db1e17a095bff6053c7b9ee') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=2dbd28b25139c53de1a5a6689d352f9d DependenciesID=3e2d74ea471196c6e03f8f7427221228 StaticDependenciesID=b8579957c8393b2a1ab0245f958ced1f 
+Importing 'GUID: cc313cc004395df4a9884390556690a5 - Path: Packages/com.unity.ugui/Tests/Runtime/UGUI/Layout' with importer (DefaultImporter)
+Imported 'GUID: cc313cc004395df4a9884390556690a5' -> (Import Result ID: '35dc7a7cc828b0d8b43bfd4cd6e4107f') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=e587d5ef0094c1723640f0732d54e892 DependenciesID=5f7e5ff21a661f06456937cdb7ffe3f9 StaticDependenciesID=f42ef25fdfd15c3f3e0b3febe30604a0 
+Importing 'GUID: cce7e34ecb3cc43ebabe7154ebe11414 - Path: Packages/com.unity.ugui/Tests/Runtime/UGUI/RaycastReceiver' with importer (DefaultImporter)
+Imported 'GUID: cce7e34ecb3cc43ebabe7154ebe11414' -> (Import Result ID: '26c30248a3ebdd5d620d442309b4a1d0') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=2a1509ac23bafeeab8a428cbb02d7c40 DependenciesID=a882636677cfe8d300a9ad16ad993ad9 StaticDependenciesID=159f82b04c5e2c23f833ecac4545b0e5 
+Importing 'GUID: 2d9b6ff056b6f484ba6500aa8e06bcf3 - Path: Packages/com.unity.ugui/Tests/Runtime/UGUI/LayoutGroup' with importer (DefaultImporter)
+Imported 'GUID: 2d9b6ff056b6f484ba6500aa8e06bcf3' -> (Import Result ID: 'fefe44ce622ede36592a451f18acd1cd') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=eaec6d77cf9cfcfd3a23adc1b00eddd6 DependenciesID=9f995fefc7684cd05cb5955653e46705 StaticDependenciesID=e9e94f60338bb0d65b914deb3e02aafa 
+Importing 'GUID: 5dc64c943466a44498be3b620c743b45 - Path: Packages/com.unity.ugui/Runtime/UGUI/EventSystem/UIElements' with importer (DefaultImporter)
+Imported 'GUID: 5dc64c943466a44498be3b620c743b45' -> (Import Result ID: '84811c232c2b5f5f8bbcb096972c8c70') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=afd37a5cb0ef70f108eddfcf5f148e4e DependenciesID=26043c3255c0134648f5d3f578b6e8ef StaticDependenciesID=72529b910054f65a55d22628bb63cc2e 
+Importing 'GUID: dda9947aba73a46d29f6277ca33c8e59 - Path: Packages/com.unity.ugui/Tests/Runtime/UGUI/SafeArea' with importer (DefaultImporter)
+Imported 'GUID: dda9947aba73a46d29f6277ca33c8e59' -> (Import Result ID: 'd0c260bf4756a245a348de9b3064fe0f') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=889c3d73fce55638312b38a469fec510 DependenciesID=d4d15d5222f72c027a7d5e64a953444a StaticDependenciesID=c484ccdac2b0c2634d4dcb2ba252aefd 
+Importing 'GUID: 8e78f8a8575e4a04f8337a54e241cdc5 - Path: Packages/com.unity.ugui/Runtime/UGUI/EventSystem/InputModules' with importer (DefaultImporter)
+Imported 'GUID: 8e78f8a8575e4a04f8337a54e241cdc5' -> (Import Result ID: '3928ebf58761b69f67c71dcf75294319') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=5e415cd400973f02197d806c23bf56c5 DependenciesID=a8ed44e856941457ff5fabf06aba58d6 StaticDependenciesID=19e18f6dce055be922dcb00ad5c82a5d 
+Importing 'GUID: ae242449e9279d44789513b922d3178a - Path: Packages/com.unity.ugui/Tests/Editor/UGUI/CanvasRenderer' with importer (DefaultImporter)
+Imported 'GUID: ae242449e9279d44789513b922d3178a' -> (Import Result ID: 'fb76cb946fd1b0c1a5ed8306651d86c2') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=4729e3cfa92e89c00cb33b0f98eab0f4 DependenciesID=1d34c5108fbfe76360fe772e52e8937b StaticDependenciesID=fc0b727607e54e1f3d2bd7cc9d72394f 
+Importing 'GUID: 1f71aeacc4a9f1a40b22a1a590331f6b - Path: Packages/com.unity.ugui/Tests/Editor/UGUI/Dropdown' with importer (DefaultImporter)
+Imported 'GUID: 1f71aeacc4a9f1a40b22a1a590331f6b' -> (Import Result ID: 'c4739443c58138f17e348fe7a6a5034e') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=c0c6e1a2574eaa70b48d39fbb04e22f6 DependenciesID=31b56f23dc53b1c1f74e477dbc85a981 StaticDependenciesID=3257b287a4638d966c02c6696f3ddaac 
+Importing 'GUID: 4f9ac6e545d53f94b9f09c85b9576f36 - Path: Packages/com.unity.ugui/Tests/Editor/UGUI/Text' with importer (DefaultImporter)
+Imported 'GUID: 4f9ac6e545d53f94b9f09c85b9576f36' -> (Import Result ID: 'b86ed74f043d4ed54b54998e75830cbf') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=bf63f04a230ad219e2c75d059670908c DependenciesID=6fe09032437761d84e537650f8194724 StaticDependenciesID=2e212248eca01ab9e3f67b2e7a387ceb 
+Importing 'GUID: af30a361ab68260438b6ec3fb7e64500 - Path: Packages/com.unity.ugui/Tests/Runtime/UGUI/Util' with importer (DefaultImporter)
+Imported 'GUID: af30a361ab68260438b6ec3fb7e64500' -> (Import Result ID: '7c85b0c1a47d04785fcc0e5841dcc0bb') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=dd25680f94364bcd4c86cb7289667537 DependenciesID=6437e800d195c6d99458bc8695c4f832 StaticDependenciesID=7024316f14e6e5c5d0d2ed78ed0f60a4 
+Importing 'GUID: efad3ddb7270ac241b9b1357ec5ee2f2 - Path: Packages/com.unity.ugui/Tests/Runtime/UGUI/NestedLayout' with importer (DefaultImporter)
+Imported 'GUID: efad3ddb7270ac241b9b1357ec5ee2f2' -> (Import Result ID: '068d6aa4c9a19068a27f8cc30d7da5ed') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=13326018adb8f86d8fa28589653c849a DependenciesID=46be99377494b2c22ac81f6be8e246f1 StaticDependenciesID=01b5c9fede6dd92ae63f8a722690b8ef 
+Importing 'GUID: 24333a116497b144f9782b1160984b57 - Path: Packages/com.unity.ugui/Tests/Editor/UGUI/UI/PropertyDrawers' with importer (DefaultImporter)
+Imported 'GUID: 24333a116497b144f9782b1160984b57' -> (Import Result ID: '9a943630faba94e5d2f61f49e14cd421') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=e64191c42bfa43d7fd12c02fb233877e DependenciesID=5c86888164aa8578f24b43b188f24f25 StaticDependenciesID=61809fb59bb969a83a1306a07105e35a 
+Importing 'GUID: d63dd1a776d383248a21ec2a8a6e7868 - Path: Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Utility' with importer (DefaultImporter)
+Imported 'GUID: d63dd1a776d383248a21ec2a8a6e7868' -> (Import Result ID: '3cd8a1177c84d2872282c35cdfdaad85') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=6ef7fdd1a7c57de9896ba70f91b923c7 DependenciesID=4f42ef208ff835c28d116e0ee1288617 StaticDependenciesID=1d9aea670b4ab5b657520458cd74a301 
+Importing 'GUID: 27ed3e221887b3544bd9d6505d4a789f - Path: Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Culling' with importer (DefaultImporter)
+Imported 'GUID: 27ed3e221887b3544bd9d6505d4a789f' -> (Import Result ID: 'def692be90e7360af79437444c8104bf') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=4910a1f9e2b0a2c2573c44a0dfeb0ec0 DependenciesID=8a11ad52293d449e9fc23f7a666b22f9 StaticDependenciesID=295ea28bf589ed62858fa4823091583b 
+Importing 'GUID: f8ed4321a98682942b9980996131cf26 - Path: Packages/com.unity.ugui/Runtime/UGUI/UI/Core/SpecializedCollections' with importer (DefaultImporter)
+Imported 'GUID: f8ed4321a98682942b9980996131cf26' -> (Import Result ID: '0e95374c0410ff46cffb9ff52685f5f2') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=11c4d9adfde97b19088a09894a7e2152 DependenciesID=219cedd181c0b48b52887e64ab8ca19f StaticDependenciesID=aa358c1e79b9c389789b407db0af821d 
+Importing 'GUID: 1999349e7f492c947bb6eb70f624382e - Path: Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Layout' with importer (DefaultImporter)
+Imported 'GUID: 1999349e7f492c947bb6eb70f624382e' -> (Import Result ID: '2686f7bf4902320bf36b1d5bb5c82a9e') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=1fa92f18cdbf18fcab4740fd4f9a5048 DependenciesID=0e1bb44145491ef671286affe631bf2e StaticDependenciesID=8f5165c2e1325f4095d13685ec256437 
+Importing 'GUID: 7a892c920c8ad2848b469ec9579c5219 - Path: Packages/com.unity.ugui/Tests/Runtime/UGUI/EventSystem/InputModuleTests' with importer (DefaultImporter)
+Imported 'GUID: 7a892c920c8ad2848b469ec9579c5219' -> (Import Result ID: '0cc254c516cd0c2f1865de3e12ca1fcf') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=59fce8a9e6fa5cd49ac52afb2dce82c6 DependenciesID=7b19cc820fd0682fe473ea2802eb28de StaticDependenciesID=574aac1ef430026b27344ad980d224a9 
+Importing 'GUID: 7c6295db74da28645bf49db58b7c9c65 - Path: Packages/com.unity.ugui/Runtime/UGUI/UI/Core/MaterialModifiers' with importer (DefaultImporter)
+Imported 'GUID: 7c6295db74da28645bf49db58b7c9c65' -> (Import Result ID: 'd427522706129b4c38bf7ff834747a7a') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=03c64029d0207b6d88bbcba31c0ffa8e DependenciesID=b4586e08dff7b1319cd2b04bf948a1b1 StaticDependenciesID=0e740b6c645a77f1b07d3375c7d371d0 
+Importing 'GUID: cfa73a847eeff06448bb50a8ac6a94e0 - Path: Packages/com.unity.ugui/Runtime/UGUI/UI/Core/VertexModifiers' with importer (DefaultImporter)
+Imported 'GUID: cfa73a847eeff06448bb50a8ac6a94e0' -> (Import Result ID: '7e6ac506367e44a8606a7e9041bc2148') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=74ee8f7f8b817c009fe4f8cfa24eb36f DependenciesID=6613420f54a77a696f1d63e42e337d9d StaticDependenciesID=f2fd517fce7de3558b1a90a27ebb6f5c 
+Importing 'GUID: 6055be8ebefd69e48b49212b09b47b2f - Path: Packages/com.unity.ugui/Runtime/TMP/Unity.TextMeshPro.asmdef' with importer (AssemblyDefinitionImporter)
+Imported 'GUID: 6055be8ebefd69e48b49212b09b47b2f' -> (Import Result ID: 'ede73ff750109d17ade2935fcc00e5db') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=e9d70bac4e0e99cbb53f6b32bf0013a9 DependenciesID=59f07bdf9a862ad126bf2b0f8cf3facc StaticDependenciesID=5a167f258830afb4c85d61e3c8fb7370 
+Importing 'GUID: 43b111c4a445f446abd2c02e77750ff5 - Path: Packages/com.unity.ugui/Runtime/InternalBridge/Unity.InternalAPIEngineBridge.004.asmdef' with importer (AssemblyDefinitionImporter)
+Imported 'GUID: 43b111c4a445f446abd2c02e77750ff5' -> (Import Result ID: '41e252e744fa754bfd5f48832bb3af65') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=b27fc2c96395d0cacfff2a5df34979c4 DependenciesID=4909b570a9c8d8555b1963885585d8ab StaticDependenciesID=4317c3e1a919feb5a32169cbd31178a0 
+Importing 'GUID: 8394c018a82352f41ae354f7bdad54e3 - Path: Packages/com.unity.ugui/Editor/Analytics/UnityEditor.UI.Analytics.asmdef' with importer (AssemblyDefinitionImporter)
+Imported 'GUID: 8394c018a82352f41ae354f7bdad54e3' -> (Import Result ID: 'ed04ed224e8e1c7fa355fc3421df813d') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=ae155d0921fdd59b4d323be3ad677ce4 DependenciesID=e4bd127d15119207f7697d9668922819 StaticDependenciesID=9fd6f0cd92b2f0bad2826b97262fdf8d 
+Importing 'GUID: 343deaaf83e0cee4ca978e7df0b80d21 - Path: Packages/com.unity.ugui/Editor/UGUI/UnityEditor.UI.asmdef' with importer (AssemblyDefinitionImporter)
+Imported 'GUID: 343deaaf83e0cee4ca978e7df0b80d21' -> (Import Result ID: '2ef2cd6fff6585e7f043c792b2e08b34') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=c27129fe4b82e033cc3a190d24016fa8 DependenciesID=40fcb70d6b73ddc9ee7a1081b298c717 StaticDependenciesID=6ddb784037740f21e3325dec2770e8cc 
+Importing 'GUID: 05242c3d99f24a74f99cc20369fcb344 - Path: Packages/com.unity.ugui/Tests/Editor/Common/UnityEditor.UI.Common.Tests.asmdef' with importer (AssemblyDefinitionImporter)
+Imported 'GUID: 05242c3d99f24a74f99cc20369fcb344' -> (Import Result ID: '204fb8ab226f8f55d8e2b96d0f43d217') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=85f42511b1eb5e70fb4f71139713c089 DependenciesID=c8e00a12d28dcd7ea316e02e5612fa67 StaticDependenciesID=de6ed06bdb30aa02e0de1a8d8606c7c5 
+Importing 'GUID: 6546d7765b4165b40850b3667f981c26 - Path: Packages/com.unity.ugui/Editor/TMP/Unity.TextMeshPro.Editor.asmdef' with importer (AssemblyDefinitionImporter)
+Imported 'GUID: 6546d7765b4165b40850b3667f981c26' -> (Import Result ID: '297952751b05dd10456ce7e2744d7a5d') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=5e147f307b4e699a62e1f18935a82f11 DependenciesID=76156a7b206ddc389a44f3184d657452 StaticDependenciesID=eb8b072277bf55e6c3c286b6d43a3d6f 
+Importing 'GUID: 656e461844099ae43a609ff6109b0877 - Path: Packages/com.unity.ugui/Tests/Editor/TMP/Unity.TextMeshPro.Editor.Tests.asmdef' with importer (AssemblyDefinitionImporter)
+Imported 'GUID: 656e461844099ae43a609ff6109b0877' -> (Import Result ID: 'fb2e08e25140daac46d9eb76d67838dd') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=35925024d4bb90701b3b3f28bccb7ec6 DependenciesID=ab0baf7fec1cbbc97bbd271fa13aa09d StaticDependenciesID=76281dc8ab203af695ee54164cf8df97 
+Importing 'GUID: e9745f6a32442194c8dc5a43e9ab86f9 - Path: Packages/com.unity.ugui/Tests/Runtime/UGUI/UnityEngine.UI.Tests.asmdef' with importer (AssemblyDefinitionImporter)
+Imported 'GUID: e9745f6a32442194c8dc5a43e9ab86f9' -> (Import Result ID: '84524e126e25038bdfd26b3ec59a92a5') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=2b3c3626c54c595d218b84b23f8d2c38 DependenciesID=d4bfbe4c825e23a654634933c2033f66 StaticDependenciesID=6e8881aa18fbd1abf2a7aabb73941c36 
+Importing 'GUID: 2bafac87e7f4b9b418d9448d219b01ab - Path: Packages/com.unity.ugui/Runtime/UGUI/UnityEngine.UI.asmdef' with importer (AssemblyDefinitionImporter)
+Imported 'GUID: 2bafac87e7f4b9b418d9448d219b01ab' -> (Import Result ID: '26062c1a543744ff266aafe43af489de') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=e456a6133a592065fdaa29a6e752040b DependenciesID=7c6adf815f8b14a5c97a54f8e23f8b92 StaticDependenciesID=7c4d96875a0877dd7a0af4cb45a4695f 
+Importing 'GUID: bb05cab7d802aa5468f8f2f86840d984 - Path: Packages/com.unity.ugui/Tests/Runtime/TMP/Unity.TextMeshPro.Tests.asmdef' with importer (AssemblyDefinitionImporter)
+Imported 'GUID: bb05cab7d802aa5468f8f2f86840d984' -> (Import Result ID: '5e68e27354c939fe603eb4eb77469ca3') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=49b5000aa348ae6e6f0b4d067303a4a8 DependenciesID=12b17a826b956da1c2390d415dadc826 StaticDependenciesID=8a41bad9b68ba21b4ebf17eac42c46ab 
+Importing 'GUID: 7c04f0dfa9243c04681a55d90d3ff3fc - Path: Packages/com.unity.ugui/Tests/Editor/UGUI/UnityEditor.UI.EditorTests.asmdef' with importer (AssemblyDefinitionImporter)
+Imported 'GUID: 7c04f0dfa9243c04681a55d90d3ff3fc' -> (Import Result ID: 'cc1fad722f14c8955f39430bb979b25d') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=7509f794d9d725c9f24bb507014f8d05 DependenciesID=b03623885704673aae6552704d6e6bc1 StaticDependenciesID=437231d2d3e72834c69d52cbff73ba64 
+Importing 'GUID: 51fa60bb2bd1e5bc74e8cc95a7bfd5b7 - Path: Packages/com.unity.modules.ui/package.ModuleCompilationTrigger' with importer (DefaultImporter)
+Imported 'GUID: 51fa60bb2bd1e5bc74e8cc95a7bfd5b7' -> (Import Result ID: '0e6c19f382af6f75a9394f69adf788bd') in 0.045 seconds [static dependencies only]. Details - ImportResultOutputID=6e559821e528ff0e1a68c3b7765614d2 DependenciesID=89d09727dde36d60bf3bc38270dcfe28 StaticDependenciesID=3c1226af24afdaaba5f6812b32e68603 
+Importing 'GUID: 042dc296246916648e55a43d0eeb2036 - Path: Packages/com.unity.modules.audio/package.ModuleCompilationTrigger' with importer (DefaultImporter)
+Imported 'GUID: 042dc296246916648e55a43d0eeb2036' -> (Import Result ID: 'eb5c5d20fc9656beee57de382516913d') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=db7c8acc5ec18f8d94381a817bd4639b DependenciesID=f2e5ad5e1d5d153fc84b7341a3ca872f StaticDependenciesID=987edeb86285dfb2f2b949491eb5ed6c 
+Importing 'GUID: 14e86f88e9a8c9c448d7e7df92f2aeec - Path: Packages/com.unity.modules.physicscore2d/package.ModuleCompilationTrigger' with importer (DefaultImporter)
+Imported 'GUID: 14e86f88e9a8c9c448d7e7df92f2aeec' -> (Import Result ID: '2c973c246328c75cfbee9b147c533aec') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=4f921d24b7de923e48844f6cc629c5fc DependenciesID=5c2b2ed5b2c80f68f171a4ee31fd57d0 StaticDependenciesID=b0c4b38fa6509f6aac786da76715b668 
+Importing 'GUID: db8e609a39b9b231fccc54e5fa4cbd1b - Path: Packages/com.unity.modules.animation/package.ModuleCompilationTrigger' with importer (DefaultImporter)
+Imported 'GUID: db8e609a39b9b231fccc54e5fa4cbd1b' -> (Import Result ID: '64bdd471f684b7215418c8ebb98646e6') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=bd54157e641a087b027334797ac1bb4e DependenciesID=63ee899a18461a3d707a245c13219acd StaticDependenciesID=45113d4b06d87e4212ca0fd971c6f675 
+Importing 'GUID: 5c1ee4056d0ac7ad3c5a16597fcaa38a - Path: Packages/com.unity.modules.physics/package.ModuleCompilationTrigger' with importer (DefaultImporter)
+Imported 'GUID: 5c1ee4056d0ac7ad3c5a16597fcaa38a' -> (Import Result ID: '0f78740e1b0faf652d13359c837630fa') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=0711ed6008a670c121290dcbcce4e191 DependenciesID=1deaa0db5f99f0028b0739739357e86b StaticDependenciesID=93b97e97dbe87d17a699457ed0c8bfdb 
+Importing 'GUID: fe6a6957b37b61417b457a1e0541791d - Path: Packages/com.unity.modules.physics2d/package.ModuleCompilationTrigger' with importer (DefaultImporter)
+Imported 'GUID: fe6a6957b37b61417b457a1e0541791d' -> (Import Result ID: '277c9d9c9443fa4d20de51563b0d83a5') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=0029339c38fd9ee58145f1e3cabdd15e DependenciesID=adeb826391ab9c6ccdea71424fa76aa4 StaticDependenciesID=a2616f4ea2d94c01ce1fa3af66244439 
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.372 seconds
+Domain Reload Profiling: 810ms
+	BeginReloadAssembly (243ms)
+		DisableScriptedObjects (50ms)
+		CreateAndSetChildDomain (45ms)
+	RebuildCommonClasses (8ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (37ms)
+	LoadAllAssembliesAndSetupDomain (136ms)
+		LoadAssemblies (101ms)
+		TypeCache.Refresh (18ms)
+			TypeCache.ScanAssembly (10ms)
+		AnalyzeDomain (7ms)
+			BuildScriptInfoCaches (5ms)
+	FinalizeReload (374ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (6ms)
+			BeforeProcessingInitializeOnLoad (88ms)
+			ProcessInitializeOnLoadAttributes (53ms)
+			ProcessInitializeOnLoadMethodAttributes (31ms)
+		AwakeInstancesAfterBackupRestoration (29ms)
+Starting new worker id: 0 with log in D:/unity/FantasyKingdom/Unity/Validation/InventoryProbe/Logs/AssetImportWorkerHW0.log
+Importing 'GUID: bc00e25696e4132499f56528d3fed2e3 - Path: Packages/com.unity.ugui/Package Resources/TMP Examples & Extras.unitypackage' with importer (DefaultImporter)
+Imported 'GUID: bc00e25696e4132499f56528d3fed2e3' -> (Import Result ID: 'c5e7f57db9c62a4237bcbbb1c24bfed6') in 0.010 seconds [static dependencies only]. Details - ImportResultOutputID=4934728e630e4eaf0513a68f351db45e DependenciesID=db5599a118418ccb61f2192f65f7bcda StaticDependenciesID=111f539ceaa261e303fadc16a5ac0a0f 
+Importing 'GUID: ce4ff17ca867d2b48b5c8a4181611901 - Path: Packages/com.unity.ugui/Package Resources/TMP Essential Resources.unitypackage' with importer (DefaultImporter)
+Imported 'GUID: ce4ff17ca867d2b48b5c8a4181611901' -> (Import Result ID: '1bb9e55ea75d96f584f7b8bd3e500282') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=f07f1189a2b24fcec03c20307fac9422 DependenciesID=fd543598736870891c20fa9f0e12c9f0 StaticDependenciesID=fecb0aeeba98c7ae894241f803e12c34 
+Importing 'GUID: e05ace3bd15740cda0bad60d89092a5b - Path: Packages/com.unity.ugui/Editor Resources/Textures/btn_AlignRight_Light.psd' with importer (TextureImporter)
+Imported 'GUID: e05ace3bd15740cda0bad60d89092a5b' -> (Import Result ID: '3875cc1ade2a2bb5bbb1b1ddce32427a') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4973ffde16bc3c765765821b0d19dae8 DependenciesID=979817b89427ebc0b2a0b7260b5fe07c StaticDependenciesID=d9f94ae87f2f802f9a04ff18904e6456 
+Importing 'GUID: 41b96614b2e6494ba995ddcd252d11ae - Path: Packages/com.unity.ugui/Editor Resources/Textures/btn_AlignMiddle.psd' with importer (TextureImporter)
+Imported 'GUID: 41b96614b2e6494ba995ddcd252d11ae' -> (Import Result ID: 'fe7982dedd00a83075356be7d3f37255') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4c469d29d68ea9e6f16cf2b18edb0ad6 DependenciesID=2efbd5fbf23a7228af01d08db1fdf002 StaticDependenciesID=5a5c15e298bb8ec4d74b26c00546f68c 
+Importing 'GUID: 81ed8c76d2bc4a4c95d092c98af4e58f - Path: Packages/com.unity.ugui/Editor Resources/Textures/btn_AlignCenter.psd' with importer (TextureImporter)
+Imported 'GUID: 81ed8c76d2bc4a4c95d092c98af4e58f' -> (Import Result ID: 'cca708843370e0c54c9024b4f4e55043') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e009edf444ac6d4ed74faa0a045da99a DependenciesID=b4f24b20bbae29d802fc828442eaca4d StaticDependenciesID=fcb888a83e430d43975a864d6ba072ce 
+Importing 'GUID: 12736c98af174f91827a26b66d2b01b9 - Path: Packages/com.unity.ugui/Editor Resources/Textures/btn_AlignLeft_Light.psd' with importer (TextureImporter)
+Imported 'GUID: 12736c98af174f91827a26b66d2b01b9' -> (Import Result ID: '0584dcc438f369a403a079f481b05bb9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=61dfbf1bde99fd6b684a345320cea42a DependenciesID=8bcd2a27063190bb84f4a050f4faf897 StaticDependenciesID=00b839894418c56ec93b02124e8ba609 
+Importing 'GUID: 92027f7f8cfc4feaa477da0dc38d3d46 - Path: Packages/com.unity.ugui/Editor Resources/Textures/btn_AlignJustified.psd' with importer (TextureImporter)
+Imported 'GUID: 92027f7f8cfc4feaa477da0dc38d3d46' -> (Import Result ID: '97ec719636ea30a74ec78650c5027736') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=34efdbd4a0374ba2a5fbb97af06d8e18 DependenciesID=b32926c6173fa9bd98fb92d0b6e4eb92 StaticDependenciesID=01480926a7ece50ae2a420b76bf5a23e 
+Importing 'GUID: 9288066c33474b94b6ee5465f4df1cc0 - Path: Packages/com.unity.ugui/Editor Resources/Textures/btn_AlignLeft.psd' with importer (TextureImporter)
+Imported 'GUID: 9288066c33474b94b6ee5465f4df1cc0' -> (Import Result ID: 'be3fe718f46e4bfc6c8cda4e7d2b310f') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e213eda0a4adb99593ae9c6cbd9300fc DependenciesID=8749358092ab4ab503de4ee0b17edf24 StaticDependenciesID=fb8d7436814d919fb53c628f0d6c097c 
+Importing 'GUID: c2f7f6a88b4c4f20a53deb72f3d9144c - Path: Packages/com.unity.ugui/Editor Resources/Textures/btn_AlignMidLine.psd' with importer (TextureImporter)
+Imported 'GUID: c2f7f6a88b4c4f20a53deb72f3d9144c' -> (Import Result ID: 'ba16f2788b57dd7bea2f2ddcaad6358f') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ab602a22ea365823d9c5ea7bd7a1317 DependenciesID=0dbaee00389ae104e8179002a4fbee1d StaticDependenciesID=0939e1f48ad590596677e97b50221222 
+Importing 'GUID: e3b0f810fdea84e40ab4ba20f256f7e8 - Path: Packages/com.unity.ugui/Editor Resources/Textures/SectionHeader_Light.psd' with importer (TextureImporter)
+Imported 'GUID: e3b0f810fdea84e40ab4ba20f256f7e8' -> (Import Result ID: '812ef82a35ff7195e3c6b1de71594857') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=086eef12995aaa3a1c3aefa85434efb8 DependenciesID=27ea3418ff627a79e89063cf20bbcd36 StaticDependenciesID=2765a6e599eb943fa0344b5be432be3a 
+Importing 'GUID: 342a0f8aca7f4f0691338912faec0494 - Path: Packages/com.unity.ugui/Editor Resources/Textures/btn_AlignRight.psd' with importer (TextureImporter)
+Imported 'GUID: 342a0f8aca7f4f0691338912faec0494' -> (Import Result ID: '7e5ec4c48864cb173ba9799e8e562293') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a9d6f0a8ca9349e7df9d9195041e8195 DependenciesID=701a481ac7544f94e01cc224e6439058 StaticDependenciesID=65930132794480b7fc3056e2c3917602 
+Importing 'GUID: 64b9fad609434c489c32b1cdf2004a1c - Path: Packages/com.unity.ugui/Editor Resources/Textures/btn_AlignFlush_Light.psd' with importer (TextureImporter)
+Imported 'GUID: 64b9fad609434c489c32b1cdf2004a1c' -> (Import Result ID: '597d699c5b3e1a4ed67095e3474b85aa') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=78ea7cc107be1e8c9e644992f39a9b3d DependenciesID=f4d1852df88f6b8dad99ef8489222028 StaticDependenciesID=96d26e87e93b3e5d2e9f1cc9e8bf642a 
+Importing 'GUID: 35ff0937876540d3bd4b6a941df62a92 - Path: Packages/com.unity.ugui/Editor Resources/Textures/btn_AlignCenterGeo_Light.psd' with importer (TextureImporter)
+Imported 'GUID: 35ff0937876540d3bd4b6a941df62a92' -> (Import Result ID: '0ee98ff8bb3e77e4961da97d6ebb41b2') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=778c03659525c3bb723cf0ab21274ae3 DependenciesID=e3fb2a06e0ead31f6cfc7120b6b6ac68 StaticDependenciesID=c20f806c71815a69a5f2a30c0cc219ed 
+Importing 'GUID: 066619c9c9c84f89acb1b48c11a7efe2 - Path: Packages/com.unity.ugui/Editor Resources/Textures/btn_AlignMiddle_Light.psd' with importer (TextureImporter)
+Imported 'GUID: 066619c9c9c84f89acb1b48c11a7efe2' -> (Import Result ID: 'a76ae0730430c48bd69b3b24e6687e74') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=593c116e0c9930ef54e8c7e0ba5813f9 DependenciesID=f590f791b567ba569caba75078135fe8 StaticDependenciesID=ebcb6f41f121963585b6800ca60774ba 
+Importing 'GUID: a7ec9e7ad8b847b7ae4510af83c5d868 - Path: Packages/com.unity.ugui/Editor Resources/Gizmos/TMP - Dropdown Icon.psd' with importer (TextureImporter)
+Imported 'GUID: a7ec9e7ad8b847b7ae4510af83c5d868' -> (Import Result ID: '8ecd523bdc9a88b12cd3923f95a13eb5') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1d092266e479a9389aa88f9e8c354cc3 DependenciesID=2cb844105627d057fa0c4a7ba8637425 StaticDependenciesID=d25cf6ffe4de545aadba23a2f6cf5bef 
+Importing 'GUID: c76700ea0062413d9f69409b4e9e151b - Path: Packages/com.unity.ugui/Editor Resources/Textures/btn_AlignCenterGeo.psd' with importer (TextureImporter)
+Imported 'GUID: c76700ea0062413d9f69409b4e9e151b' -> (Import Result ID: 'b1578b6e679957dff7f9051c3063a9e8') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=551b6c6a1f8fb74a993ae63fd522f76e DependenciesID=e92e33bbb65eeab36826fb08ad743777 StaticDependenciesID=512342258a9094da98cf6d47a54e2f89 
+Importing 'GUID: 18775b51e3bd42299fd30bd036ea982f - Path: Packages/com.unity.ugui/Editor Resources/Textures/btn_AlignBaseLine_Light.psd' with importer (TextureImporter)
+Imported 'GUID: 18775b51e3bd42299fd30bd036ea982f' -> (Import Result ID: 'b1c27b6c429b316cef71400661d993e2') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f6e8f49cf8d94c721f3f402fb9b527a4 DependenciesID=b4ef3a77fe4eadd52e2a4847701eae35 StaticDependenciesID=be23cbe8287b5be74c6e89b19ec95c1e 
+Importing 'GUID: 48d034c499ee4697af9dd6e327110249 - Path: Packages/com.unity.ugui/Editor Resources/Textures/btn_AlignTop.psd' with importer (TextureImporter)
+Imported 'GUID: 48d034c499ee4697af9dd6e327110249' -> (Import Result ID: '9eaab61a729a67c45f0419af2954ed21') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e402445ecb5546e716f83c6868a2cf53 DependenciesID=2f8f04feca89d08de7b0c2a97f29ba22 StaticDependenciesID=6aeaa971d658fb6be4d5c017d0e783cf 
+Importing 'GUID: 585b70cb75dd43efbfead809c30a1731 - Path: Packages/com.unity.ugui/Editor Resources/Textures/btn_AlignBottom_Light.psd' with importer (TextureImporter)
+Imported 'GUID: 585b70cb75dd43efbfead809c30a1731' -> (Import Result ID: 'c5ef39eda310c1a1e2d9d05c999f336a') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e1e558c1a56e06bd267f31432b9d3c78 DependenciesID=58fa524ee20e9b5a4de79174d01affe5 StaticDependenciesID=9d0cd4591fe50e628a54133bb729e315 
+Importing 'GUID: 49679f302ac6408697f6b9314a38985c - Path: Packages/com.unity.ugui/Editor Resources/Textures/btn_AlignCapLine_Light.psd' with importer (TextureImporter)
+Imported 'GUID: 49679f302ac6408697f6b9314a38985c' -> (Import Result ID: '3de534f201c4152d1d2fdbd606aa78b2') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9cc496fe7bf5f669bc85d61eeacb5589 DependenciesID=99af14b2c649e43576d0c0fcee47ab2c StaticDependenciesID=7d107c7a3b98713080b4cebcc25406a3 
+Importing 'GUID: 691475c57a824010be0c6f474caeb7e1 - Path: Packages/com.unity.ugui/Editor Resources/Textures/btn_AlignFlush.psd' with importer (TextureImporter)
+Imported 'GUID: 691475c57a824010be0c6f474caeb7e1' -> (Import Result ID: '5530d5cd5a01f4a59251da44fcccf6a3') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5afd75bc7a920208148f416979f0736b DependenciesID=f47ad224c1e2f4ac4039b1fbcfd5bce4 StaticDependenciesID=44bdc218b09594db6c32e1acf2f801ae 
+Importing 'GUID: 6ace62d30f494c948b71d5594afce11d - Path: Packages/com.unity.ugui/Editor Resources/Textures/btn_AlignCenter_Light.psd' with importer (TextureImporter)
+Imported 'GUID: 6ace62d30f494c948b71d5594afce11d' -> (Import Result ID: 'b7643a56a1c75b47b1119f221fd25be6') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1f51faee1a13a6eb15c9c59d502cf395 DependenciesID=f0e0598aba3dd2b04541dc5dc7654fdb StaticDependenciesID=6ce039aade2d172e1c333e1bf386b43e 
+Importing 'GUID: ca51b19024094d1b87f3e07edb0a75fb - Path: Packages/com.unity.ugui/Editor Resources/Textures/btn_AlignBottom.psd' with importer (TextureImporter)
+Imported 'GUID: ca51b19024094d1b87f3e07edb0a75fb' -> (Import Result ID: 'a18430da1c0e0d4466724a35178e37f9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2a8a94e4522c5ae4a87018c32ea80841 DependenciesID=d106226d912c9205fb33ddc4a6965645 StaticDependenciesID=7a62c9f3749049c4c872ef42bb344c0f 
+Importing 'GUID: fa6bd40a216346b783a4cce741d277a5 - Path: Packages/com.unity.ugui/Editor Resources/Textures/btn_AlignJustified_Light.psd' with importer (TextureImporter)
+Imported 'GUID: fa6bd40a216346b783a4cce741d277a5' -> (Import Result ID: 'cb24f2d77aa8df9bacc1290c60a4194d') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e16884121b43b42f3197b34409cb6613 DependenciesID=608dd6daf157e9f56b290b2487088d17 StaticDependenciesID=d57b575d93ec8dcf432dceb2dd80643e 
+Importing 'GUID: 8bc445bb79654bf496c92d0407840a92 - Path: Packages/com.unity.ugui/Editor Resources/Textures/btn_AlignBaseLine.psd' with importer (TextureImporter)
+Imported 'GUID: 8bc445bb79654bf496c92d0407840a92' -> (Import Result ID: 'ae0ed8edd814035efa03fd4d0b0e337c') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=411fa1709135f51bd1ec62448f3e1636 DependenciesID=b28203e3e41c0187e8c85bdd52aac5df StaticDependenciesID=9e77ebaf615f0af468340136b971e6fd 
+Importing 'GUID: bb42b2d967d6427983c901a4ffc8ecd9 - Path: Packages/com.unity.ugui/Editor Resources/Textures/btn_AlignMidline_Light.psd' with importer (TextureImporter)
+Imported 'GUID: bb42b2d967d6427983c901a4ffc8ecd9' -> (Import Result ID: '8b8786a69383840c5e56e5b007d1753f') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=53d405f2966708abd10393c0a8b796ad DependenciesID=3bc32e68c79eb2cdfc2cf73660ca9af3 StaticDependenciesID=793c8764f168dd2924c82463e6ac067a 
+Importing 'GUID: fb5730e24283d0c489e5c7d0bee023d9 - Path: Packages/com.unity.ugui/Editor Resources/Textures/SectionHeader_Dark.psd' with importer (TextureImporter)
+Imported 'GUID: fb5730e24283d0c489e5c7d0bee023d9' -> (Import Result ID: 'e68b55fd37408607104864788520a058') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f3138615d0dc36d72cce25e0d4a262e9 DependenciesID=8f546b62fcdece29150724ac67cc10f6 StaticDependenciesID=99bc241f7e2a94c70be8fb85441f2221 
+Importing 'GUID: ec7c645d93308c04d8840982af12101e - Path: Packages/com.unity.ugui/Editor Resources/Gizmos/TMP - Sprite Asset Icon.psd' with importer (TextureImporter)
+Imported 'GUID: ec7c645d93308c04d8840982af12101e' -> (Import Result ID: '7f1059d7ac29d3cc101b85033799460d') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c05f45e6cd38e0bcfcf31c81751c6073 DependenciesID=e67716c0aac56dd723c97dcd452bae60 StaticDependenciesID=da6dc773fe60859d1662f70ef9f74706 
+Importing 'GUID: 0d9a36012a224080966c7b55896aa0f9 - Path: Packages/com.unity.ugui/Editor Resources/Textures/btn_AlignCapLine.psd' with importer (TextureImporter)
+Imported 'GUID: 0d9a36012a224080966c7b55896aa0f9' -> (Import Result ID: '1b139c15f2fe6fc88e3ba3b7e0a5658a') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=356e4fed3287d790ed054772f20ea71a DependenciesID=ce6182cce08be188422af1477d33d550 StaticDependenciesID=9221d101b9b9810e92c30fc199af23d1 
+Importing 'GUID: ed041e68439749a69d0efa0e3d896c2e - Path: Packages/com.unity.ugui/Editor Resources/Textures/btn_AlignTop_Light.psd' with importer (TextureImporter)
+Imported 'GUID: ed041e68439749a69d0efa0e3d896c2e' -> (Import Result ID: 'ed7c58c478e977901fa4fe9bd1a8b810') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=296341e6c6eff051f363f065bdc06234 DependenciesID=e569c0ac5f16056c1bb46c096d77ce49 StaticDependenciesID=cff6297ce7f83458541e2cc7b14df8bb 
+Importing 'GUID: 3ee40aa79cd242a5b53b0b0ca4f13f0f - Path: Packages/com.unity.ugui/Editor Resources/Gizmos/TMP - Input Field Icon.psd' with importer (TextureImporter)
+Imported 'GUID: 3ee40aa79cd242a5b53b0b0ca4f13f0f' -> (Import Result ID: 'b89c78b6cac2c2e0ff2cfe17b75a7197') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a008132ce3de77a4aa555df14f839c7a DependenciesID=b868e6146795b0a9a3cd2c9d1a6e8e75 StaticDependenciesID=7161c63cf97c0e0b1f843a12ea672410 
+Importing 'GUID: ee148e281f3c41c5b4ff5f8a5afe5a6c - Path: Packages/com.unity.ugui/Editor Resources/Gizmos/TMP - Font Asset Icon.psd' with importer (TextureImporter)
+Imported 'GUID: ee148e281f3c41c5b4ff5f8a5afe5a6c' -> (Import Result ID: 'd03b2b48e2b436d40566eae7b51b5655') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b610d6fc9b80d20a610fc38d08de0608 DependenciesID=4a030af1365db088e9e4528dd1323c29 StaticDependenciesID=f6fb8b45520767464e90df2a78b33b57 
+Importing 'GUID: 2fd6421f253b4ef1a19526541f9ffc0c - Path: Packages/com.unity.ugui/Editor Resources/Gizmos/TMP - Text Component Icon.psd' with importer (TextureImporter)
+Imported 'GUID: 2fd6421f253b4ef1a19526541f9ffc0c' -> (Import Result ID: '9259f222df9f4164459a8102c18a1bc4') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ffe81239b2f133157ffa9630bb2dde2e DependenciesID=ca95413d6875928840732b8c838edbe1 StaticDependenciesID=279d39d469c8806a5964f1898d84e31d 
+Importing 'GUID: abe6991365a27d341a10580f3b7c0f44 - Path: Packages/com.unity.ugui/Editor Resources/Shaders/TMP_SDF_SSD.cginc' with importer (ShaderIncludeImporter)
+Imported 'GUID: abe6991365a27d341a10580f3b7c0f44' -> (Import Result ID: 'cd76042a68f43c12c5fc241cc2dce666') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=f0b0edc1f6845df24f32404ef2846fef DependenciesID=7997af0e60f66d034a0561c1cdc03da0 StaticDependenciesID=ff97963374970e5b41f05a9e62284a2d 
+Importing 'GUID: 3c6c403084eacec478a1129ce20061ea - Path: Packages/com.unity.ugui/Editor Resources/Shaders/TMP_Properties.cginc' with importer (ShaderIncludeImporter)
+Imported 'GUID: 3c6c403084eacec478a1129ce20061ea' -> (Import Result ID: '81b1365ade80524ba8c50f7e6ec814db') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=75e4aafcd66ddfa4ba96feb8d8692d46 DependenciesID=b4b72d3b3ace47944b0bb555b7dc5f03 StaticDependenciesID=cafa208ba198ed32ac5f92f325b0b45b 
+Importing 'GUID: 9c442dc870b456e48b615cd8add0e9ef - Path: Packages/com.unity.ugui/Editor Resources/Shaders/TMP_SDF Internal Editor.shader' with importer (ShaderImporter)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
+Imported 'GUID: 9c442dc870b456e48b615cd8add0e9ef' -> (Import Result ID: '61447257136a134c048ab16609e52b24') in 0.061 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=217ae37ec1a2551cd23c1f2dfd06aa4a DependenciesID=8a2ebac69a7498270998200ddea5c9d3 StaticDependenciesID=44e1e3cc417c08023b5102c2d5784f16 
+Importing 'GUID: e0ae6629cc70b514889df37fccb76832 - Path: Packages/com.unity.ugui/README.md' with importer (TextScriptImporter)
+Imported 'GUID: e0ae6629cc70b514889df37fccb76832' -> (Import Result ID: 'ff4c6f164c81db02abbfbd12834460b6') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=9708c64e8b19c45326eb84a19a6a7c07 DependenciesID=ba75302d059da8d6d3d2fde9895d33e3 StaticDependenciesID=76a9e24c1d0e8e7ca8008f83a0018b4a 
+Importing 'GUID: 319b8889f363f5947acf209c17a94149 - Path: Packages/com.unity.ugui/package.json' with importer (PackageManifestImporter)
+Imported 'GUID: 319b8889f363f5947acf209c17a94149' -> (Import Result ID: '43c1b47d4f0c1bf86fed50788f16077a') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=292b4e110ecbc7cb6dc3071aa3f6c785 DependenciesID=63b01a958b096f30f261498ab1a14746 StaticDependenciesID=ed13dc2668c9194d82ef6ec854d363f7 
+Importing 'GUID: 05f5bfd584002f948982a1498890f9a9 - Path: Packages/com.unity.ugui/PackageConversionData.json' with importer (TextScriptImporter)
+Imported 'GUID: 05f5bfd584002f948982a1498890f9a9' -> (Import Result ID: '9d6044e8c23af260ec056506e9467f43') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=514ad8f63f1072d3b0a1e5a4464c8dfb DependenciesID=251e78c6e028cc4939d4363f316ac59f StaticDependenciesID=431e48ef2b7284a5ae6beeae3a9f4dab 
+Importing 'GUID: b5930dbc378b45d406aeb881f06b6dfa - Path: Packages/com.unity.modules.physicscore2d/package.json' with importer (PackageManifestImporter)
+Imported 'GUID: b5930dbc378b45d406aeb881f06b6dfa' -> (Import Result ID: '2a94add01761f8fc65c922a501319370') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=af44914a33c884dc4608f0447aad1ab8 DependenciesID=bbce0d58c26795613a52965175925ea9 StaticDependenciesID=920f07d595124003c9dbccbb35574a76 
+Importing 'GUID: f7a8357347c80dc69c08d0b1a05e2122 - Path: Packages/com.unity.modules.physics2d/package.json' with importer (PackageManifestImporter)
+Imported 'GUID: f7a8357347c80dc69c08d0b1a05e2122' -> (Import Result ID: '8e18bbb66b2b3d8f7842ee3a260e5e45') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=ffdd5cf71990097dc8e67f888e336b27 DependenciesID=68187d32eb6aebb86cb290844636b6d9 StaticDependenciesID=f56b4961831f9b23bfaa0e5ff6985f7e 
+Importing 'GUID: c851bee4305bddf438cc6ffc515991ce - Path: Packages/com.unity.ugui/CHANGELOG.md' with importer (TextScriptImporter)
+Imported 'GUID: c851bee4305bddf438cc6ffc515991ce' -> (Import Result ID: 'a012aa7a92d2b2145f8e32ab3761bb83') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=a17492c96aae21c813ce305b809d9038 DependenciesID=349b08313617deb0ba401464a877e20f StaticDependenciesID=cbffa6c092ccccd73df2f6f90f225dd4 
+Importing 'GUID: e9df95f53f1c1d0c9199e235d6c42b50 - Path: Packages/com.unity.modules.audio/package.json' with importer (PackageManifestImporter)
+Imported 'GUID: e9df95f53f1c1d0c9199e235d6c42b50' -> (Import Result ID: '3da0abae5321bad105734fca4c4bca28') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=9e7a8ca17c9ada176ee8f9feaacb145a DependenciesID=b61383e346dbc8a029c6c7d93da0c63e StaticDependenciesID=a6ba264de710eb848c1def723963e3cc 
+Importing 'GUID: 1a4266815e998967becf686f9c71f0a6 - Path: Packages/com.unity.modules.physics/package.json' with importer (PackageManifestImporter)
+Imported 'GUID: 1a4266815e998967becf686f9c71f0a6' -> (Import Result ID: '7b29e9278b7ae7ab0bcead621cf46af3') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=a2d6f3bfd9bb75782461acb9a5eb4f5a DependenciesID=bd4510c5c9c050edfefb2c84c95abf90 StaticDependenciesID=ff880c4980be6e10637516ee80719398 
+Importing 'GUID: 4d3d51749e989f747b2674e0b4d9b3d7 - Path: Packages/com.unity.ugui/LICENSE.md' with importer (TextScriptImporter)
+Imported 'GUID: 4d3d51749e989f747b2674e0b4d9b3d7' -> (Import Result ID: 'b6cf6630aa0fe2d51da6c53e19985b7b') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=c071a1e51437c55e108d087fc4bbb5cb DependenciesID=d6851ec9d112dd7adc80cd106fb91d8d StaticDependenciesID=a109e2cc911b59b49ef8492626e8c2f6 
+Importing 'GUID: 0e0afa652c0031c48896a97b424d027b - Path: Packages/com.unity.ugui/PackageConversionData_Assets.json' with importer (TextScriptImporter)
+Imported 'GUID: 0e0afa652c0031c48896a97b424d027b' -> (Import Result ID: '9ba8860fdb7523d0121a589b80e1db09') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=a8d1ec1a9aa70f2cb19b25741c2097d7 DependenciesID=b333c7e405e4deea9b63f8885c5d5c1f StaticDependenciesID=042f13c75eea42e7d5f0e98495fa9094 
+Importing 'GUID: 7ef8348b8ea834d7e1bc214b07f7fb87 - Path: Packages/com.unity.modules.animation/package.json' with importer (PackageManifestImporter)
+Imported 'GUID: 7ef8348b8ea834d7e1bc214b07f7fb87' -> (Import Result ID: '82e086625e3caaa7556c47741779fbbd') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=b91668c34ad33289ab3788464c3773fc DependenciesID=0065dbae8c760ef394d86b185f8b83a2 StaticDependenciesID=a1cddf4511130d831d577e406d2312e6 
+Importing 'GUID: bfd567a3d1631a761bca9e99fa53d86d - Path: Packages/com.unity.modules.ui/package.json' with importer (PackageManifestImporter)
+Imported 'GUID: bfd567a3d1631a761bca9e99fa53d86d' -> (Import Result ID: '4dd710bbce123bc757f4a8a01bdf269a') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=2c146ae310e14069b7968d16cdff2b0b DependenciesID=b1c5e489db4e32517744613cffb974f4 StaticDependenciesID=9d4c7cf74df7148af2e86e5b6924c57c 
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+
+Asset Pipeline Refresh (id=43a64797d4b667e439f562933b87e6b6): Total: 14.907 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=148 (actual=148, local cache=0, cache server=0)
+		Asset DB Process Time: managed=9 ms, native=1720 ms
+		Asset DB Callback time: managed=57 ms, native=2413 ms
+		Scripting: domain reloads=1, domain reload time=457 ms, compile time=10240 ms, other=6 ms
+		Project Asset Count: scripts=135, non-scripts=163
+		Asset File Changes: new=530, changed=534, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 2374.653ms
+	ApplyChangesToAssetFolders: 0.340ms
+	Scan: 946.268ms
+	Collect global state as custom dependencies: 9.565ms
+	OnSourceAssetsModified: 3.481ms
+	CategorizeScriptCompilationAssets: 1.133ms
+	ProcessAssetsWithTransientArtifactChanges: 7.913ms
+	CategorizeAssets: 1.686ms
+	CompileScripts: 10240.148ms
+	ImportOutOfDateAssets: 667.557ms (375.591ms without children)
+		ImportManagerImport: 270.913ms (6.169ms without children)
+			UpdateCategorizedAssets: 0.345ms
+		UnloadImportedAssets: 1.278ms
+		ImportSchedulerStart: 19.733ms
+	PostProcessAllAssets: 95.356ms
+		ShaderAssetModifiedCallback 26.292ms
+		VCAutoAddAssetPostprocess 1.563ms
+		AssemblyValidation.PostprocessAllAssets 1.389ms
+		PostProcessCallbackCreateDeferredMaterials 1.315ms
+		VersionControlSettings.HiddenFilePostprocess 0.718ms
+		ComputeShaderImportPostprocess 0.537ms
+		RaytracingShaderImportPostprocess 0.472ms
+		LocalizationDatabase.AssetDatabasePostprocessCallback 0.362ms
+		SpeedTreeImporter.PostprocessAllAssets 0.300ms
+		BlockShaderImporter.PostprocessAllAssets 0.175ms
+		MonoPostProcessAllAssets: 56.964ms
+			AssetPostprocessor.OnPostprocessAllAssets 13.655ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 7.465ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 6.993ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 4.683ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 3.400ms
+			AssetChangedListener.OnPostprocessAllAssets 3.203ms
+			SyncVS.PostprocessSyncProject 1.876ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.324ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.052ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.714ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.558ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.265ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.259ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.242ms
+			AssetEvents.OnPostprocessAllAssets 0.222ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.198ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.177ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.157ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.142ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.125ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.103ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.094ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.073ms
+	PostAssetChangesProfiler: 0.736ms
+	UnloadStreamsBegin: 1.194ms
+	PersistCurrentRevisions: 0.158ms
+	Untracked: 518.578ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Scanning for USB devices : 2.177ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-InventoryProbe
+Unloading 4 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 403 unused Assets / (490.0 KB). Loaded Objects now: 1147.
+Memory consumption went from 242.1 MB to 241.6 MB.
+Total: 4.843300 ms (FindLiveObjects: 0.124900 ms CreateObjectMapping: 0.017200 ms MarkObjects: 4.377800 ms  DeleteObjects: 0.223100 ms)
+
+[Project] Loading completed in 19.386 seconds
+	Project init time: 				17.536 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		0.423 seconds
+		Asset Database init time: 		0.402 seconds
+		Global illumination init time: 	0.003 seconds
+		Assemblies load time: 			1.192 seconds
+		Unity extensions init time: 	0.001 seconds
+		Asset Database refresh time: 	14.907 seconds
+	Scene opening time: 			1.345 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1796882044940,"processId":69288,"projectLoad":19.3856695,"projectInit":17.5356203,"templateInit":0.0,"packageManagerInit":0.4232751,"assetDatabaseInit":0.4016017,"globalIlluminationInit":0.0028032,"assembliesLoad":1.1918851,"unityExtensionsInit":0.0006379,"assetDatabaseRefresh":14.907003,"sceneOpening":1.3451033}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1796882044941,"processId":69288,"editorVersion":"6000.6.7f1 (b22767f04f04)","branch":"6000.6/staging","buildType":"Release","platform":"Windows"}
+Reloading assemblies for play mode.
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+Worker ready: AssetImportWorkerHW0 0
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.401 seconds
+Domain Reload Profiling: 788ms
+	BeginReloadAssembly (234ms)
+		DisableScriptedObjects (51ms)
+		CreateAndSetChildDomain (58ms)
+	RebuildCommonClasses (7ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (32ms)
+	LoadAllAssembliesAndSetupDomain (100ms)
+		LoadAssemblies (101ms)
+		TypeCache.Refresh (4ms)
+		AnalyzeDomain (3ms)
+	FinalizeReload (402ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			BeforeProcessingInitializeOnLoad (82ms)
+			ProcessInitializeOnLoadAttributes (49ms)
+			ProcessInitializeOnLoadMethodAttributes (36ms)
+		AwakeInstancesAfterBackupRestoration (30ms)
+
+Asset Pipeline Refresh (id=c1f38b8dbc18ac54f8d70e1b5a2abbe5): Total: 0.910 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=453 ms
+		Asset DB Callback time: managed=38 ms, native=7 ms
+		Scripting: domain reloads=1, domain reload time=408 ms, compile time=2 ms, other=0 ms
+		Project Asset Count: scripts=135, non-scripts=163
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 1.387ms
+	ApplyChangesToAssetFolders: 0.052ms
+	Collect global state as custom dependencies: 0.923ms
+	ProcessAssetsWithTransientArtifactChanges: 11.896ms
+	CategorizeAssets: 1.002ms
+	CompileScripts: 2.407ms
+	ImportOutOfDateAssets: 403.377ms (402.015ms without children)
+		UnloadImportedAssets: 1.204ms
+		ImportSchedulerStart: 0.119ms
+	PostProcessAllAssets: 41.765ms
+		PostProcessCallbackCreateDeferredMaterials 0.863ms
+		ShaderAssetModifiedCallback 0.469ms
+		SpeedTreeImporter.PostprocessAllAssets 0.194ms
+		RaytracingShaderImportPostprocess 0.158ms
+		ComputeShaderImportPostprocess 0.157ms
+		LocalizationDatabase.AssetDatabasePostprocessCallback 0.089ms
+		BlockShaderImporter.PostprocessAllAssets 0.075ms
+		AssemblyValidation.PostprocessAllAssets 0.074ms
+		MonoPostProcessAllAssets: 37.757ms
+			AssetPostprocessor.OnPostprocessAllAssets 5.968ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 5.774ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 4.457ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 3.929ms
+			AssetChangedListener.OnPostprocessAllAssets 1.495ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.051ms
+			SyncVS.PostprocessSyncProject 1.006ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.897ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 0.695ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.368ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.362ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.263ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.204ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.198ms
+			AssetEvents.OnPostprocessAllAssets 0.162ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.141ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.119ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.118ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.110ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.109ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.092ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.062ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.055ms
+	PostAssetChangesProfiler: 3.339ms
+	Untracked: 425.963ms
+
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.736 ms
+	Integration:            30.187 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       0.011 ms
+	Total Operation Time:   30.935 ms
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[Licensing::Client] Successfully resolved entitlement details
+Start Indexing on Editor startup
+ArgumentOutOfRangeException: Index was out of range. Must be non-negative and less than the size of the collection.
+Parameter name: index
+  at System.Collections.Generic.List`1[T].get_Item (System.Int32 index) [0x00009] in <a8858c8db8794c73aac95c6a07c9f981>:0 
+  at UnityEditor.Search.SearchDatabase+<EnumerateAll>d__78.MoveNext () [0x00089] in <e9ee74dcf85c46469a303ada77c6fec0>:0 
+  at System.Linq.Enumerable.TryGetFirst[TSource] (System.Collections.Generic.IEnumerable`1[T] source, System.Boolean& found) [0x00045] in <a20f1d2e02704095a3695abe8dca1148>:0 
+  at System.Linq.Enumerable.First[TSource] (System.Collections.Generic.IEnumerable`1[T] source) [0x00000] in <a20f1d2e02704095a3695abe8dca1148>:0 
+  at UnityEditor.Search.SearchDatabase.GetDefaultSearchDatabase () [0x00005] in <e9ee74dcf85c46469a303ada77c6fec0>:0 
+  at UnityEditor.Search.SearchInit.IndexationOnStartup () [0x0000a] in <e9ee74dcf85c46469a303ada77c6fec0>:0 
+  at UnityEditor.EditorApplication.Internal_CallDelayFunctions () [0x00029] in <10f329ca493444f3928e8ce715a27e16>:0 
+UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)
+
+Created GICache directory at C:/Users/Lenovo/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.008s, timestamps: [20.375 - 20.383]
+MonoPathRemapper: Attempts to remap: 7072; Successful remaps: 0
+Serialized file version minimum: 23, current 23
+Curl error 42: Callback aborted
+Request timed out while processing request "https://public-cdn.cloud.unity3d.com/config/production", HTTP error code 0
+.[UnityConnect] Request timed out.
+Killing ADB server in 2.1606273 seconds.
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-Lenovo-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-Lenovo channel disconnected successfully.
+Shut down.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+Shut down UDS service system complete
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+abort_threads: Failed aborting id: 0000000000007BD4, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 000000000000E66C, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000007BD4, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 000000000000E66C, mono_thread_manage will ignore it
+
+debugger-agent: Unable to listen on 4728
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1796882054178,"processId":69288,"allocatedMemory":15448171,"memoryLabels":[{"Default":4119643},{"Permanent":15516},{"NewDelete":69677},{"Thread":4205600},{"Manager":37085},{"VertexData":8},{"Geometry":824},{"Texture":24},{"Shader":834773},{"Material":132},{"GfxDevice":59160},{"Animation":952},{"Audio":896},{"FreeType":8},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":17144},{"Input":42840},{"JobScheduler":256},{"TextLib":45526},{"Mono":48},{"ScriptingNativeRuntime":1225616},{"BaseObject":48464},{"Resource":1444},{"Renderer":2504},{"Transform":4781},{"File":4416},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":931975},{"StaticString":3808},{"Utility":2675894},{"Curl":1828},{"PoolAlloc":2168},{"AI":80},{"TypeTree":18701},{"ScriptManager":18984},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"Director":8296},{"CloudService":7440},{"WebRequest":592},{"VR":49650},{"SceneManager":608},{"Video":208},{"LazyScriptCache":32},{"Camera":729},{"Secure":2377},{"SerializationCache":9256},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":592},{"Hierarchy":1188},{"UIElements":40},{"CoreStats":14456},{"Identifiers":7152},{"EntityIdStore":33088},{"Gui":128},{"EditorUtility":105140},{"VersionControl":8},{"Undo":931},{"AssetDatabase":386759},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":40428},{"Upm":1912},{"UpmDiagnostics":8},{"AssetCompliance":96},{"DrivenProperties":72},{"LocalIPC":212},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3602},{"Windowing":456},{"Licensing":1264},{"AssetReference":32},{"IPCStream":32}]}

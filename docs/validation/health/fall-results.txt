@@ -1,0 +1,36 @@
+PASS invalid fall distances do not damage
+PASS safe height threshold is inclusive
+PASS falls scale gently and damage increases with distance
+PASS extreme fall damage caps at max health
+PASS physical CharacterController reaches solid ground
+PASS two metre drop is safe
+PASS physical CharacterController reaches solid ground
+PASS four metre drop is now safe
+PASS physical CharacterController reaches solid ground
+PASS six metre physical landing deducts only about 1 HP (actual HP=99)
+PASS standing on ground does not repeat fall damage
+PASS physical CharacterController reaches solid ground
+PASS long frame landing produces same damage
+PASS physical CharacterController reaches solid ground
+PASS thirteen metre drop is no longer lethal at full health
+PASS physical CharacterController reaches solid ground
+PASS twenty-one metre physical landing is lethal
+PASS fall death can respawn
+PASS consecutive ordinary jump 1 lands without losing health
+PASS consecutive ordinary jump 2 lands without losing health
+PASS consecutive ordinary jump 3 lands without losing health
+PASS consecutive ordinary jump 4 lands without losing health
+PASS consecutive ordinary jump 5 lands without losing health
+PASS consecutive ordinary jump 6 lands without losing health
+PASS consecutive ordinary jump 7 lands without losing health
+PASS consecutive ordinary jump 8 lands without losing health
+PASS consecutive ordinary jump 9 lands without losing health
+PASS consecutive ordinary jump 10 lands without losing health
+PASS pause blocks direct fall damage
+PASS physical CharacterController reaches solid ground
+PASS pausing midair preserves accumulated fall distance
+PASS external teleport to ground clears old fall height
+PASS respawn clears prior airborne fall history
+PASS physical CharacterController reaches solid ground
+PASS spawn protection does not cancel a new genuine fall impact
+ALL CHECKS PASSED

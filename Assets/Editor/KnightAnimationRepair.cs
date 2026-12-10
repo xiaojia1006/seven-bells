@@ -52,6 +52,7 @@ public static class KnightAnimationRepair
                 || name.Equals("Walking_A", StringComparison.OrdinalIgnoreCase)
                 || name.Equals("Run", StringComparison.OrdinalIgnoreCase)
                 || name.Equals("Running_A", StringComparison.OrdinalIgnoreCase);
+            locomotion |= name.Equals("Blocking", StringComparison.OrdinalIgnoreCase);
             if (!locomotion) continue;
             if (clip.loopTime && clip.loopPose && clip.lockRootRotation && clip.lockRootHeightY && clip.lockRootPositionXZ) continue;
             clip.loopTime = true;
@@ -196,6 +197,17 @@ public static class KnightAnimationRepair
         var assets = AssetDatabase.LoadAllAssetsAtPath(modelPath);
         string[] clips = { "1H_Melee_Attack_Slice_Horizontal", "1H_Melee_Attack_Slice_Diagonal", "1H_Melee_Attack_Chop" };
         bool changed = false;
+        var blocking = Array.Find(assets, asset => asset is AnimationClip && asset.name == "Blocking") as AnimationClip;
+        if (blocking)
+        {
+            var guard = Array.Find(machine.states, entry => entry.state.name == "ShieldBlock").state;
+            if (!guard) { guard = machine.AddState("ShieldBlock", new Vector3(720f, 0)); changed = true; }
+            if (guard.motion != blocking || guard.tag != "Guard")
+            {
+                guard.motion = blocking; guard.tag = "Guard";
+                EditorUtility.SetDirty(guard); changed = true;
+            }
+        }
         for (int i = 0; i < clips.Length; i++)
         {
             var clip = Array.Find(assets, asset => asset is AnimationClip && asset.name == clips[i]) as AnimationClip;
@@ -204,6 +216,13 @@ public static class KnightAnimationRepair
             string name = "Attack_" + (i + 1);
             var state = Array.Find(machine.states, entry => entry.state.name == name).state;
             if (!state) { state = machine.AddState(name, new Vector3(480f, i * 80f)); changed = true; }
+            float attackSpeed = i == 2 ? 1.3f : 1.4f;
+            if (!Mathf.Approximately(state.speed, attackSpeed))
+            {
+                state.speed = attackSpeed;
+                EditorUtility.SetDirty(state);
+                changed = true;
+            }
             if (state.motion != clip || state.tag != "Attack")
             {
                 state.motion = clip;

@@ -43,7 +43,7 @@ Thumbs.db
 desktop.ini
 
 # ---------- 第三方大体积资源（Unity 官方 Fantasy Kingdom 示例）----------
-# 这些资源使用 Non-standard EULA：仅限学习/教育，禁止再分发。
+# 官方示例为教育 / 非商业用途；分发范围以具体许可为准，参见 THIRD_PARTY_NOTICES.md。
 # 因此不入库，本地保留；clone 后需自行从 Unity Asset Store 获取后放回。
 /[Aa]ssets/[Aa]rt/
 /[Aa]ssets/[Aa]udio/
@@ -51,3 +51,10 @@ desktop.ini
 
 # 角色 GLB 预览文件（FBX 已入库，GLB 只用于网页预览）
 /[Aa]ssets/**/*.glb
+
+# Local validation projects contain copied assets and generated Unity caches.
+# Keep validation reports in docs/validation instead.
+/Validation/
+
+# Generated IDE solution files
+*.slnx

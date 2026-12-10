@@ -1,0 +1,54 @@
+PASS player grounded for actual Attack API
+PASS forward nearby target selected for attack assist
+PASS assist does not turn player toward enemies behind them
+PASS windup cannot deal damage
+PASS first strike reaches enemy at 2.05m and subtracts actual health
+PASS successful hit creates exactly one popup
+PASS popup number equals actual health lost
+PASS multiple colliders and repeated window samples never duplicate damage
+PASS long frame crossing full hit window still deals second combo damage once
+PASS third combo strike uses increased damage
+PASS wall blocks both damage and popup
+PASS target assist respects walls
+PASS enemy behind player is outside weapon arc
+PASS enemy on another floor cannot be hit
+PASS out of range enemy cannot be hit
+PASS paused combat cannot subtract health
+PASS inventory modal blocks attack damage
+PASS actual Attack API starts the first animation state
+PASS buffered input advances to the second combo attack
+PASS recovery cancel releases movement and stops outgoing damage
+PASS being staggered cannot continue dealing attack damage
+PASS lethal damage clamps health and returns actual remaining HP
+PASS lethal strike displays a damage popup
+PASS dead enemies cannot take damage or spawn extra popups
+PASS non-player damage safely produces feedback with no source transform
+PASS real barbarian model and enemy animator available
+EQUIPMENT 1H_Axe_Offhand active=False
+EQUIPMENT Barbarian_Round_Shield active=True
+EQUIPMENT 1H_Axe active=True
+EQUIPMENT 2H_Axe active=False
+GUARD COMPONENT present
+PASS enemy equips visible shield and one-handed axe
+PASS nearby enemy chooses actual shield guard state
+PASS raising shield has a vulnerable startup window
+PASS startup hit deals full damage and interrupts shield raise
+PASS damage protection requires raised shield and real Blocking animation
+PASS frontal sword hit is reduced from 26 to 5 and does not stagger defender
+PASS second blocked strike keeps guard raised
+PASS third frontal hit exhausts shield and opens a stagger window
+PASS broken guard takes 1.5x damage during the opening
+PASS third-combo downstroke immediately breaks a fresh shield for full damage
+PASS guard break preserves full stagger duration and releases attack token
+PASS actual first combo strike is blocked without cancelling shield state
+PASS actual third combo strike carries guard-break intent through hit detection
+PASS rear attack bypasses shield and interrupts guard
+PASS side attack outside 120 degree shield arc deals full damage
+PASS lowering shield starts cooldown instead of immediately guarding again
+PASS shield lowers automatically at duration limit
+PASS hidden or missing shield cannot provide invisible protection
+PASS attack animation cannot retain shield protection
+PASS disabling shield defense in enemy definition disables guard decision
+PASS lethal chip damage exits defense and kills enemy
+PASS encounter reset clears guard cooldown and broken state
+Combat integration checks completed.

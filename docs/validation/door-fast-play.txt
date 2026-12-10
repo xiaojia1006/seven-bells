@@ -1,0 +1,16 @@
+Fast Play Mode test: domain and scene reload disabled
+PASS cycle 0 automatic door installation
+PASS cycle 0 active player input
+PASS cycle 0 real house door selected from player position
+STATE open=True moving=False key=False pos=(-1.25, 1.31, 0.80) time=2.65771
+PASS cycle 0 F opens door through actual Update
+PASS cycle 0 CharacterController passes through opened real doorway
+PASS cycle 0 F closes door through actual Update
+PASS cycle 1 automatic door installation
+PASS cycle 1 active player input
+PASS cycle 1 real house door selected from player position
+STATE open=True moving=False key=False pos=(-1.25, 1.31, 0.80) time=2.979239
+PASS cycle 1 F opens door through actual Update
+PASS cycle 1 CharacterController passes through opened real doorway
+PASS cycle 1 F closes door through actual Update
+PASS repeated fast Play startup and keyboard interaction

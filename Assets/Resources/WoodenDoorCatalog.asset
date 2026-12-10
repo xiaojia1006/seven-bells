@@ -1,0 +1,1625 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c2a9ec6a8abb68408478196395dbde9, type: 3}
+  m_Name: WoodenDoorCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::DoorModelCatalog
+  entries:
+  - source: {fileID: -5241703151327793742, guid: 84dc05273c85a5c4a89f5d7c9b98550a, type: 3}
+    frame: {fileID: 4300000, guid: 2cb4466deecead04b9e9bc8659d6eb67, type: 2}
+    visual: {fileID: 4300000, guid: 163272c4b59ac4241b0b892392ce85b8, type: 2}
+    floor: {fileID: 0}
+    leaves:
+    - mesh: {fileID: 4300000, guid: f9a3559b6e899ab49bc883b31550dd87, type: 2}
+      hinge: {x: 88.31947, y: 23.225693, z: -60.74762}
+      lift: 4.528196
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 88.31947, y: 25.18979, z: -59.286564}
+        m_Extent: {x: 0.0066070557, y: 1.964098, z: 1.4610558}
+  - source: {fileID: 8655141786860688904, guid: 84dc05273c85a5c4a89f5d7c9b98550a, type: 3}
+    frame: {fileID: 4300000, guid: b53e961b6c2c2f746b34976a7b1260f7, type: 2}
+    visual: {fileID: 4300000, guid: f1920b19f449fdf45a5a2ed6a4bd6218, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 9111976268623746404, guid: 84dc05273c85a5c4a89f5d7c9b98550a, type: 3}
+    frame: {fileID: 4300000, guid: 0127b3e8db3477f4398a52c1a7e4b48b, type: 2}
+    visual: {fileID: 4300000, guid: 1a154089564c808459aa693aecbd4cb6, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 5552815175088140483, guid: 84dc05273c85a5c4a89f5d7c9b98550a, type: 3}
+    frame: {fileID: 4300000, guid: 5bf249ba1e0f86541a2adfaa1e1f9ed6, type: 2}
+    visual: {fileID: 4300000, guid: 4511436a8f638ae44939ac83cc06039d, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 3768090321758347552, guid: 2a825abc79f15214284a2af56209a433, type: 3}
+    frame: {fileID: 4300000, guid: 578c2437a4768464c92b332fa3a83d27, type: 2}
+    visual: {fileID: 4300000, guid: 94fdd84a8ef0bc644abff17110795254, type: 2}
+    floor: {fileID: 0}
+    leaves:
+    - mesh: {fileID: 4300000, guid: 3c7e1f5cb61c8784d879d11d49248736, type: 2}
+      hinge: {x: 0.56791687, y: -5.202608, z: -3.2955213}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 0.56791687, y: -3.9920197, z: -2.7739606}
+        m_Extent: {x: 0, y: 1.2105885, z: 0.52156067}
+  - source: {fileID: -1725981807327866649, guid: 2a825abc79f15214284a2af56209a433, type: 3}
+    frame: {fileID: 4300000, guid: 1cc06659d278c6946b260857074e1b9b, type: 2}
+    visual: {fileID: 4300000, guid: 20e5c6816eb732144889d7e1ee7e45c1, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -1572445058779989384, guid: 2a825abc79f15214284a2af56209a433, type: 3}
+    frame: {fileID: 4300000, guid: 15e0ee3c04e1b7342ab914889290cb9f, type: 2}
+    visual: {fileID: 4300000, guid: f2dcbee53d44f17468a84ab228b90f6e, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -2956434557088222315, guid: 2a825abc79f15214284a2af56209a433, type: 3}
+    frame: {fileID: 4300000, guid: 1c7d7b345e2286546ad985b334436f81, type: 2}
+    visual: {fileID: 4300000, guid: 50f1c47a1acbdb24baa6d8c0ff595939, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -5315117965706894149, guid: 2d5cab17eec39594faae5062dc9f822c, type: 3}
+    frame: {fileID: 4300000, guid: d55e1a3f37f85cc459e9180f01ab07d8, type: 2}
+    visual: {fileID: 4300000, guid: 43eec178d2c37294fa318263576dc540, type: 2}
+    floor: {fileID: 0}
+    leaves:
+    - mesh: {fileID: 4300000, guid: 7acea9ebad4eb4d4b93f437a1c024a0e, type: 2}
+      hinge: {x: 156.10428, y: -1.6939679, z: -99.33348}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 156.10428, y: -0.47997856, z: -98.79947}
+        m_Extent: {x: 0, y: 1.2139894, z: 0.53401184}
+  - source: {fileID: -8201397080047417590, guid: 2d5cab17eec39594faae5062dc9f822c, type: 3}
+    frame: {fileID: 4300000, guid: e671795754e4b21458265d69cc5729bd, type: 2}
+    visual: {fileID: 4300000, guid: e72a5eee6f2328e4f8f07845d566f110, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -1058341276552438734, guid: 2d5cab17eec39594faae5062dc9f822c, type: 3}
+    frame: {fileID: 4300000, guid: 51f797f46f75e4c45a236771deb56be5, type: 2}
+    visual: {fileID: 4300000, guid: ed27771519e032f4185b2a7574a8a17b, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -8699820311927654191, guid: 2d5cab17eec39594faae5062dc9f822c, type: 3}
+    frame: {fileID: 4300000, guid: 5ba10462509bee448b270ad5df789779, type: 2}
+    visual: {fileID: 4300000, guid: f3dbdde873dea7d45b1305b8eeea7418, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -6110689885220600720, guid: 168a60a82bb12814b80ee594201aede4, type: 3}
+    frame: {fileID: 4300000, guid: 08760c65d93216a46b1deada26630f70, type: 2}
+    visual: {fileID: 4300000, guid: 2c148913daa7fd84280072ee34b069ea, type: 2}
+    floor: {fileID: 0}
+    leaves:
+    - mesh: {fileID: 4300000, guid: aacbd10c37b5b684a980d930eb3cdf5d, type: 2}
+      hinge: {x: 183.75441, y: -1.6756287, z: -98.93669}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 183.75441, y: -0.46503937, z: -98.41513}
+        m_Extent: {x: 0, y: 1.2105893, z: 0.52156067}
+    - mesh: {fileID: 4300000, guid: aec2d77d4c303524faf9fdf471d99cdc, type: 2}
+      hinge: {x: 178.68463, y: -1.6658134, z: -98.92268}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 178.68463, y: -0.45522404, z: -98.40112}
+        m_Extent: {x: 0, y: 1.2105894, z: 0.52156067}
+  - source: {fileID: 6235366011936527523, guid: 168a60a82bb12814b80ee594201aede4, type: 3}
+    frame: {fileID: 4300000, guid: b97f6670959812f42b0c2df6d37d5b9a, type: 2}
+    visual: {fileID: 4300000, guid: 168612bb353d95c4db681507d97f7b18, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -4522343588498898417, guid: 168a60a82bb12814b80ee594201aede4, type: 3}
+    frame: {fileID: 4300000, guid: 9ae717d60b93bf947b2e9bfccfa8c79a, type: 2}
+    visual: {fileID: 4300000, guid: 0e1a0a605c1f68046a32d22318c7ed60, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -5797282431877077598, guid: 168a60a82bb12814b80ee594201aede4, type: 3}
+    frame: {fileID: 4300000, guid: e3f3d231d0c346d49b1b57b39549feac, type: 2}
+    visual: {fileID: 4300000, guid: ec847a9999161df48930912cf8134e3d, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 9135060640554301066, guid: 755abc740329ee840b33491477e77ebc, type: 3}
+    frame: {fileID: 4300000, guid: d7b1aeb0e1a3d7345a218bf49d49f6e6, type: 2}
+    visual: {fileID: 4300000, guid: 6852e6038ceeb0b49aafbcdc5c504763, type: 2}
+    floor: {fileID: 0}
+    leaves:
+    - mesh: {fileID: 4300000, guid: 3f2248e66ea961141b186b341c3add26, type: 2}
+      hinge: {x: 218.7619, y: -1.6761398, z: -98.93674}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 218.7619, y: -0.46555054, z: -98.41518}
+        m_Extent: {x: 0, y: 1.2105893, z: 0.52156067}
+    - mesh: {fileID: 4300000, guid: 1ac7d25310a8c4148a7ea9bb35ba2d1c, type: 2}
+      hinge: {x: 213.69211, y: -1.6663246, z: -98.922714}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 213.69211, y: -0.4557352, z: -98.40115}
+        m_Extent: {x: 0, y: 1.2105894, z: 0.52156067}
+  - source: {fileID: -6188499584277360925, guid: 755abc740329ee840b33491477e77ebc, type: 3}
+    frame: {fileID: 4300000, guid: a37c8a974fd3fd541b2ae2ba1e9a476b, type: 2}
+    visual: {fileID: 4300000, guid: fe2ae23838dcfbf498b3948f258da770, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 6191558761142861485, guid: 755abc740329ee840b33491477e77ebc, type: 3}
+    frame: {fileID: 4300000, guid: c4720e4c4494eea448af1358574e12cc, type: 2}
+    visual: {fileID: 4300000, guid: 6b8492d996c606d40bdcb536d22acade, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -1102570730197850447, guid: 755abc740329ee840b33491477e77ebc, type: 3}
+    frame: {fileID: 4300000, guid: b2e9f4cbcf4b60a4d990eb8239035710, type: 2}
+    visual: {fileID: 4300000, guid: b1ed029dfb024ed46b562e7cb8ae7db8, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -2029359066802354014, guid: 9f17f3f52284dfc48923a23ae58dd98f, type: 3}
+    frame: {fileID: 4300000, guid: fec7ae9482a7ed74681b523400911a51, type: 2}
+    visual: {fileID: 4300000, guid: ff94f18988180df4593daea509b79483, type: 2}
+    floor: {fileID: 0}
+    leaves:
+    - mesh: {fileID: 4300000, guid: 76dd6a30530da034fa9e67b84592d184, type: 2}
+      hinge: {x: 241.42197, y: -1.6939679, z: -98.8835}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 241.42197, y: -0.47997856, z: -98.35152}
+        m_Extent: {x: 0.046539307, y: 1.2139894, z: 0.5319824}
+    - mesh: {fileID: 4300000, guid: b68dadba099ebe244882f0e1081246d5, type: 2}
+      hinge: {x: 246.1625, y: -1.6939679, z: -93.95116}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 246.69449, y: -0.47997856, z: -93.95116}
+        m_Extent: {x: 0.5319824, y: 1.2139894, z: 0.046539307}
+  - source: {fileID: 5547655680277063401, guid: 9f17f3f52284dfc48923a23ae58dd98f, type: 3}
+    frame: {fileID: 4300000, guid: 2650dc99f98ba514ba614a1ff8cd473d, type: 2}
+    visual: {fileID: 4300000, guid: acd7b478aa11a124ba79ac1f8d5037af, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 8574288756834060241, guid: 9f17f3f52284dfc48923a23ae58dd98f, type: 3}
+    frame: {fileID: 4300000, guid: f9c8fcf11a8b1d649b0fd56f62e7019f, type: 2}
+    visual: {fileID: 4300000, guid: 49e6c20057b82424aa0ace0cc49f62a5, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -1754683553658573070, guid: 9f17f3f52284dfc48923a23ae58dd98f, type: 3}
+    frame: {fileID: 4300000, guid: 39dd55462eab64143b6dd111402ee3d2, type: 2}
+    visual: {fileID: 4300000, guid: a11e7ac587f892c408bbf19a5a4a42a9, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -294645875819299388, guid: bd0e5bdd628507f4f97404f7f1f203b3, type: 3}
+    frame: {fileID: 4300000, guid: 43869d960fe5b3e4487707dd2d16f730, type: 2}
+    visual: {fileID: 4300000, guid: 13997148153ba494c945002b3ae9ffc6, type: 2}
+    floor: {fileID: 0}
+    leaves:
+    - mesh: {fileID: 4300000, guid: 5c74b22ea2ff73a41a8a0f05c0bc2d5e, type: 2}
+      hinge: {x: 71.6042, y: -6.6939526, z: 80.166595}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 71.6042, y: -5.4799633, z: 80.70061}
+        m_Extent: {x: 0, y: 1.2139893, z: 0.53401184}
+    - mesh: {fileID: 4300000, guid: 350a40cad33308549bf232c6ccd5f284, type: 2}
+      hinge: {x: 66.20126, y: -6.6939526, z: 75.74721}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 66.735275, y: -5.4799633, z: 75.74721}
+        m_Extent: {x: 0.53401184, y: 1.2139893, z: 0}
+  - source: {fileID: 5990657009574418350, guid: bd0e5bdd628507f4f97404f7f1f203b3, type: 3}
+    frame: {fileID: 4300000, guid: 6b6bb6fc4870d0e4fa21c6fda81c8a35, type: 2}
+    visual: {fileID: 4300000, guid: a375c4b77df3b1c42987ce0b907b4127, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -8802645376970543171, guid: bd0e5bdd628507f4f97404f7f1f203b3, type: 3}
+    frame: {fileID: 4300000, guid: b78c7fa2f5e36df49b9369127f861663, type: 2}
+    visual: {fileID: 4300000, guid: 4abf29020f232444794c764ec3c2f491, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 7075360269135402597, guid: bd0e5bdd628507f4f97404f7f1f203b3, type: 3}
+    frame: {fileID: 4300000, guid: e0a5af3414c307f4c9beeabeffd09d98, type: 2}
+    visual: {fileID: 4300000, guid: ae19ab97e21430b428057253f2369267, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 4241869432933493325, guid: 7f6629c48f8397046b709d8077e2ae0c, type: 3}
+    frame: {fileID: 4300000, guid: 2385912ee3f4d1c4ba65f95a8d2f122a, type: 2}
+    visual: {fileID: 4300000, guid: f78bab6bcf0c5e642a82303f15f0577a, type: 2}
+    floor: {fileID: 0}
+    leaves:
+    - mesh: {fileID: 4300000, guid: c49c45a9b205b1d4b902137211ef40a6, type: 2}
+      hinge: {x: 109.26633, y: -6.710059, z: 83.01149}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 109.26633, y: -5.287631, z: 83.89761}
+        m_Extent: {x: 0, y: 1.4224284, z: 0.88612366}
+    - mesh: {fileID: 4300000, guid: 3f495a6f3a1a1ff448520cbcd166172c, type: 2}
+      hinge: {x: 124.26637, y: -6.710059, z: 83.01149}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 124.26637, y: -5.287631, z: 83.89761}
+        m_Extent: {x: 0.0000076293945, y: 1.4224284, z: 0.88612366}
+    - mesh: {fileID: 4300000, guid: 07d432e0354fb3f458a32ad3564da769, type: 2}
+      hinge: {x: 94.22789, y: -6.6135316, z: 79.96602}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 94.22789, y: -5.402942, z: 80.48758}
+        m_Extent: {x: 0, y: 1.2105894, z: 0.52156067}
+    - mesh: {fileID: 4300000, guid: db00de9a706760043af5d218dfb351ec, type: 2}
+      hinge: {x: 99.29768, y: -6.6037164, z: 79.951996}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 99.29768, y: -5.393127, z: 80.47356}
+        m_Extent: {x: 0, y: 1.2105894, z: 0.52156067}
+  - source: {fileID: -1687154162474941843, guid: 7f6629c48f8397046b709d8077e2ae0c, type: 3}
+    frame: {fileID: 4300000, guid: e884db15e51a3d345a00f569dcd6064c, type: 2}
+    visual: {fileID: 4300000, guid: 6e74046fab33ff34d8b418ea294f3719, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -2743210424391697409, guid: 7f6629c48f8397046b709d8077e2ae0c, type: 3}
+    frame: {fileID: 4300000, guid: cbeb5772390f4284ca9dbdc7276e2b48, type: 2}
+    visual: {fileID: 4300000, guid: accd42766bc4e544597bbcddb82f516d, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -3969656688587143781, guid: 7f6629c48f8397046b709d8077e2ae0c, type: 3}
+    frame: {fileID: 4300000, guid: dbb7d136830e554449f8d7a696639d62, type: 2}
+    visual: {fileID: 4300000, guid: 215596e211bd9c443a65138ae3ca181e, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 7071038377722889224, guid: 1261f27e8e98efc4c9185c4ccb877ed5, type: 3}
+    frame: {fileID: 4300000, guid: c92dfc067886c874fb4449e3ad93253a, type: 2}
+    visual: {fileID: 4300000, guid: aa0ff98c729979b448085455fee1d025, type: 2}
+    floor: {fileID: 0}
+    leaves:
+    - mesh: {fileID: 4300000, guid: 1aaeb149978bc5d41941092b2e118209, type: 2}
+      hinge: {x: 134.21338, y: -6.6730614, z: 79.97247}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 134.21338, y: -5.462472, z: 80.49403}
+        m_Extent: {x: 0, y: 1.2105894, z: 0.52156067}
+    - mesh: {fileID: 4300000, guid: d5ab62bd816bb8546ade0cfe0b18a5c9, type: 2}
+      hinge: {x: 139.28316, y: -6.663246, z: 79.95845}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 139.28316, y: -5.4526567, z: 80.48001}
+        m_Extent: {x: 0, y: 1.2105894, z: 0.52156067}
+  - source: {fileID: -8517078499345618170, guid: 1261f27e8e98efc4c9185c4ccb877ed5, type: 3}
+    frame: {fileID: 4300000, guid: 7b9fe8a84fd1dea429e7f5726dc59bbf, type: 2}
+    visual: {fileID: 4300000, guid: a9d77ee831a8c704b8d8872100f58b3e, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -9170548906918598730, guid: 1261f27e8e98efc4c9185c4ccb877ed5, type: 3}
+    frame: {fileID: 4300000, guid: e16a3a99376560d45b906fea0f66a7b2, type: 2}
+    visual: {fileID: 4300000, guid: 51851d3ccf6483446bb3d810dafc55cf, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -1233118272593094477, guid: 1261f27e8e98efc4c9185c4ccb877ed5, type: 3}
+    frame: {fileID: 4300000, guid: 8c7a182865ac10f45a54d751ef2b4d21, type: 2}
+    visual: {fileID: 4300000, guid: 27ab1ce7ea843c8438a7294ef920740b, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -7476497823810812398, guid: d136d71f60796b44999bc2c81da8bbe1, type: 3}
+    frame: {fileID: 4300000, guid: 53d04df97c0966645b5c857084c8944a, type: 2}
+    visual: {fileID: 4300000, guid: 60c1190e7ae1bf24781a7324aa22f1c9, type: 2}
+    floor: {fileID: 0}
+    leaves:
+    - mesh: {fileID: 4300000, guid: 9c2f6e9d810936c4c88722f4db165bf2, type: 2}
+      hinge: {x: 194.10329, y: -6.660469, z: 79.8232}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 194.10329, y: -5.4498796, z: 80.34476}
+        m_Extent: {x: 0, y: 1.2105894, z: 0.52156067}
+    - mesh: {fileID: 4300000, guid: 8b04886415121334aaaac3ac248ffa20, type: 2}
+      hinge: {x: 184.28343, y: -6.6702843, z: 79.843704}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 184.28343, y: -5.459695, z: 80.365265}
+        m_Extent: {x: 0, y: 1.2105894, z: 0.52156067}
+  - source: {fileID: 1138746818119281237, guid: d136d71f60796b44999bc2c81da8bbe1, type: 3}
+    frame: {fileID: 4300000, guid: 8b2d063c4f15fc14bbf9949b29e0bcfa, type: 2}
+    visual: {fileID: 4300000, guid: 12c45b90d23a2204b93d9a97c06321ab, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -8378829452944123682, guid: d136d71f60796b44999bc2c81da8bbe1, type: 3}
+    frame: {fileID: 4300000, guid: fa6e6dc36d974044186156be07005a21, type: 2}
+    visual: {fileID: 4300000, guid: 62cc79f10ecea514181a81ba7fd68d69, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 5436427589848077199, guid: d136d71f60796b44999bc2c81da8bbe1, type: 3}
+    frame: {fileID: 4300000, guid: 38dc6ee84836af746af6d7855800904e, type: 2}
+    visual: {fileID: 4300000, guid: 1f551705528b1734fb1627d8a6a32937, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -2708493532296804160, guid: 79bc69fa4ba22e843895a45d250fd3b3, type: 3}
+    frame: {fileID: 4300000, guid: 8979c21317d702b4e80d698a46dbaccb, type: 2}
+    visual: {fileID: 4300000, guid: cfb9950219af31444b0bba8ccea41d72, type: 2}
+    floor: {fileID: 0}
+    leaves:
+    - mesh: {fileID: 4300000, guid: 18a8b841bc2ea7d44afb80e07ab02549, type: 2}
+      hinge: {x: 248.54613, y: -6.710079, z: 3.6953616}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 249.43227, y: -5.287651, z: 3.6953616}
+        m_Extent: {x: 0.8861389, y: 1.4224281, z: 0.0000039339066}
+    - mesh: {fileID: 4300000, guid: 5e7ef871b0d07154eb8c36a283a71fc8, type: 2}
+      hinge: {x: 248.54613, y: -6.710079, z: -11.30468}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 249.43227, y: -5.287651, z: -11.30468}
+        m_Extent: {x: 0.8861389, y: 1.4224281, z: 0.0000023841858}
+    - mesh: {fileID: 4300000, guid: 20c286d964929cd4d9d7c7adde6b1e31, type: 2}
+      hinge: {x: 245.53183, y: -6.5993214, z: 18.870045}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 246.05339, y: -5.388732, z: 18.870045}
+        m_Extent: {x: 0.52156067, y: 1.2105894, z: 0}
+    - mesh: {fileID: 4300000, guid: 509e07fec364817498d477089f5e214d, type: 2}
+      hinge: {x: 245.55234, y: -6.6091366, z: 28.6899}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 246.07391, y: -5.398547, z: 28.6899}
+        m_Extent: {x: 0.5215759, y: 1.2105894, z: 0}
+  - source: {fileID: -4059247347125265248, guid: 79bc69fa4ba22e843895a45d250fd3b3, type: 3}
+    frame: {fileID: 4300000, guid: 36d328eb9b8d5aa419ec363137765c19, type: 2}
+    visual: {fileID: 4300000, guid: b2cf58ae8c0145c48901aa36b4575404, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 8199833159368879801, guid: 79bc69fa4ba22e843895a45d250fd3b3, type: 3}
+    frame: {fileID: 4300000, guid: 01a7eabcaea2dc94f88ab5bc31251dba, type: 2}
+    visual: {fileID: 4300000, guid: 1d306d02648ee1b4d831c0731638d57f, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -3830478463651563811, guid: 79bc69fa4ba22e843895a45d250fd3b3, type: 3}
+    frame: {fileID: 4300000, guid: 0bc9db796cd0ca545be12f70fb8cbd57, type: 2}
+    visual: {fileID: 4300000, guid: abbdeaa29a3abca4383fceb528b3f1d3, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 8470637225842639578, guid: a9d56e7d28b50a34586a1036fbc5aa6c, type: 3}
+    frame: {fileID: 4300000, guid: 1b5e8ef7e35fd6e4c8e8608886836342, type: 2}
+    visual: {fileID: 4300000, guid: dc7eb382f861b0348b6d68de59e296a7, type: 2}
+    floor: {fileID: 0}
+    leaves:
+    - mesh: {fileID: 4300000, guid: 77d595dba09ca834bbd27ebf0b555a7b, type: 2}
+      hinge: {x: 245.7226, y: -6.693964, z: -18.93092}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 246.2566, y: -5.4799747, z: -18.93092}
+        m_Extent: {x: 0.53401184, y: 1.2139893, z: 0.0000038146973}
+    - mesh: {fileID: 4300000, guid: 110e9b62dcb7aaf448aa95fc8d6b368f, type: 2}
+      hinge: {x: 245.69684, y: -1.6939609, z: -28.642975}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 246.23083, y: -0.4799714, z: -28.642975}
+        m_Extent: {x: 0.5339966, y: 1.2139895, z: 0}
+  - source: {fileID: 189820155499016972, guid: a9d56e7d28b50a34586a1036fbc5aa6c, type: 3}
+    frame: {fileID: 4300000, guid: 38c7a97795e6c7f48811b54ca487b6fe, type: 2}
+    visual: {fileID: 4300000, guid: 13c3bed3d2a52394f8b6ca97d64cd9a7, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -7004770891264122977, guid: a9d56e7d28b50a34586a1036fbc5aa6c, type: 3}
+    frame: {fileID: 4300000, guid: 6504a94289e1fa84a842ed877046aecd, type: 2}
+    visual: {fileID: 4300000, guid: 06ddbab4c5179244689ef9995c9c7841, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 3853502024352317635, guid: a9d56e7d28b50a34586a1036fbc5aa6c, type: 3}
+    frame: {fileID: 4300000, guid: 42a1274aba5fa7947bc163fc80438e7b, type: 2}
+    visual: {fileID: 4300000, guid: 80e974ac41450a34283cf8d0aeaedd4f, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -8608732778876538943, guid: 5373492bbe089144684882d50c643447, type: 3}
+    frame: {fileID: 4300000, guid: 8d40c43b468088f45bbe5a1b63c983b0, type: 2}
+    visual: {fileID: 4300000, guid: a6ca60dfda0529242b608b84d811f109, type: 2}
+    floor: {fileID: 0}
+    leaves:
+    - mesh: {fileID: 4300000, guid: af90373ade48c624b82aa97d094bad09, type: 2}
+      hinge: {x: 248.9055, y: -9.274303, z: -65.90257}
+      lift: 6.193109
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 248.9055, y: -6.477749, z: -63.7865}
+        m_Extent: {x: 0, y: 2.7965546, z: 2.1160736}
+    - mesh: {fileID: 4300000, guid: be1c0f3cc6667ac4ea29220bdf986ce2, type: 2}
+      hinge: {x: 243.59091, y: -9.274303, z: -65.90254}
+      lift: 6.193109
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 243.59091, y: -6.477749, z: -63.786465}
+        m_Extent: {x: 0, y: 2.7965546, z: 2.1160774}
+    - mesh: {fileID: 4300000, guid: bddf1533f1c852a4291d994b2c8b9d7b, type: 2}
+      hinge: {x: 245.72607, y: 0.8007312, z: -71.32146}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 246.24763, y: 2.01132, z: -71.32146}
+        m_Extent: {x: 0.52156067, y: 1.2105889, z: 0}
+    - mesh: {fileID: 4300000, guid: f5cc8c90a0f8a7945801879447fff10c, type: 2}
+      hinge: {x: 245.72726, y: 0.80073166, z: -56.251526}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 246.24883, y: 2.0113204, z: -56.251526}
+        m_Extent: {x: 0.52156067, y: 1.2105887, z: 0}
+  - source: {fileID: -4327001662272401230, guid: 5373492bbe089144684882d50c643447, type: 3}
+    frame: {fileID: 4300000, guid: bf4d7f71e0072ba40915c857f0da3cfb, type: 2}
+    visual: {fileID: 4300000, guid: da9fd6cc4379d1a45bcd23eb8af475f6, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 6762658878458620337, guid: 5373492bbe089144684882d50c643447, type: 3}
+    frame: {fileID: 4300000, guid: 98fba5adab7774440afaea64853b089f, type: 2}
+    visual: {fileID: 4300000, guid: c47b4baa259ce4049a32452bc0409f7d, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -849241020774269631, guid: 5373492bbe089144684882d50c643447, type: 3}
+    frame: {fileID: 4300000, guid: f1556ea3a289885489adab8737a28b3f, type: 2}
+    visual: {fileID: 4300000, guid: be871f9d238a20a4193575a86aeddff0, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 6892959399500950756, guid: fb432764aee78524cafc8a4fd1e44ca1, type: 3}
+    frame: {fileID: 4300000, guid: 1f3cb369c9eddf340aef395a2a8b7e34, type: 2}
+    visual: {fileID: 4300000, guid: 8c6696ea6eb726642a7d2cd63cc5bbe2, type: 2}
+    floor: {fileID: 0}
+    leaves:
+    - mesh: {fileID: 4300000, guid: 2b3137cd96c48f5419d97037798a7514, type: 2}
+      hinge: {x: 63.219948, y: 23.299269, z: -14.82143}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 63.74748, y: 24.493448, z: -14.82143}
+        m_Extent: {x: 0.52753067, y: 1.1941795, z: 0}
+    - mesh: {fileID: 4300000, guid: 39ce1a80d6623b2439b2ae79ea72e6d1, type: 2}
+      hinge: {x: 63.225464, y: 18.29927, z: -9.740068}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 63.752995, y: 19.49345, z: -9.740068}
+        m_Extent: {x: 0.52753067, y: 1.1941795, z: 0}
+    - mesh: {fileID: 4300000, guid: d6dcf85c936cba74ba20602617deb4a4, type: 2}
+      hinge: {x: 63.227196, y: 13.300737, z: 20.248478}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 63.748756, y: 14.511327, z: 20.248478}
+        m_Extent: {x: 0.52156067, y: 1.2105894, z: 0}
+    - mesh: {fileID: 4300000, guid: 1209b8eb3128d0e4aafc1676df5ac1d5, type: 2}
+      hinge: {x: 63.21994, y: 18.29927, z: 15.178568}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 63.747475, y: 19.49345, z: 15.178568}
+        m_Extent: {x: 0.5275345, y: 1.1941795, z: 0.00000047683716}
+  - source: {fileID: 7696398676170108977, guid: fb432764aee78524cafc8a4fd1e44ca1, type: 3}
+    frame: {fileID: 4300000, guid: 770a3323b4bde7441b61293ad5a0677f, type: 2}
+    visual: {fileID: 4300000, guid: 08dd264bbe06cb543a23ebe42685be3c, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 7210497740577574420, guid: fb432764aee78524cafc8a4fd1e44ca1, type: 3}
+    frame: {fileID: 4300000, guid: 877e06ca0f755794e99bd2004c48b409, type: 2}
+    visual: {fileID: 4300000, guid: cb75ac9941c0441449ef84649294219c, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -3742233198404350659, guid: fb432764aee78524cafc8a4fd1e44ca1, type: 3}
+    frame: {fileID: 4300000, guid: c49793959a65fff48b67b6a405a3823e, type: 2}
+    visual: {fileID: 4300000, guid: b2401dc648aaf314b8c27f5b3398717a, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 2733253218080633052, guid: 93e957adf7c7d4447aa2864985ff26d3, type: 3}
+    frame: {fileID: 4300000, guid: fedb0826492f491458cd7d31ee6f3d6c, type: 2}
+    visual: {fileID: 4300000, guid: e919ededabaed7740bf671dcb0679f30, type: 2}
+    floor: {fileID: 0}
+    leaves:
+    - mesh: {fileID: 4300000, guid: 1b581323bf5a69c4b9974afbd673a5ce, type: 2}
+      hinge: {x: 78.66893, y: 38.300728, z: -74.807434}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 78.66893, y: 39.51132, z: -74.28587}
+        m_Extent: {x: 0, y: 1.2105904, z: 0.52156067}
+    - mesh: {fileID: 4300000, guid: c2da3a6978856c8408ab5217de8ff410, type: 2}
+      hinge: {x: 78.7132, y: 28.300728, z: -69.80745}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 78.7132, y: 29.511318, z: -69.28589}
+        m_Extent: {x: 0, y: 1.2105904, z: 0.52156067}
+  - source: {fileID: 2485455602350691844, guid: 93e957adf7c7d4447aa2864985ff26d3, type: 3}
+    frame: {fileID: 4300000, guid: c7ec0bcffd5aaa640a5600fc56c3a176, type: 2}
+    visual: {fileID: 4300000, guid: 67e538c6d8eae48449825b33d2239d0c, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 7800315078369311472, guid: 93e957adf7c7d4447aa2864985ff26d3, type: 3}
+    frame: {fileID: 4300000, guid: 659584474f3a8d84f83ec9aefbeefea5, type: 2}
+    visual: {fileID: 4300000, guid: ff9a8443c996e3940aaab4e5bfe34bfa, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 1855000831928544412, guid: 93e957adf7c7d4447aa2864985ff26d3, type: 3}
+    frame: {fileID: 4300000, guid: f56b4c553279a004a8df8a29b94e1c1e, type: 2}
+    visual: {fileID: 4300000, guid: 9723277cca718eb46a92fa4885d7c6bb, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -1755264401313732542, guid: 88cb42d3cc19ef349835ac7541da920a, type: 3}
+    frame: {fileID: 4300000, guid: 0b82420ebfeb7de4597637b7fb7e8a99, type: 2}
+    visual: {fileID: 4300000, guid: e754418666c7524409e64ea3cf717dab, type: 2}
+    floor: {fileID: 0}
+    leaves:
+    - mesh: {fileID: 4300000, guid: 05514b73f2f854e4fa2f67afe8e0d8e0, type: 2}
+      hinge: {x: 82.62187, y: 53.163673, z: -81.786476}
+      lift: 4.38672
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 83.74815, y: 55.057034, z: -81.786476}
+        m_Extent: {x: 1.1262817, y: 1.8933601, z: 0}
+    - mesh: {fileID: 4300000, guid: e38c609261fe81a4bbb57a3a55c3c060, type: 2}
+      hinge: {x: 80.121864, y: 38.325867, z: -91.78648}
+      lift: 4.2586646
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 81.248146, y: 40.155197, z: -91.78648}
+        m_Extent: {x: 1.1262817, y: 1.8293324, z: 0}
+  - source: {fileID: 2437601815835084053, guid: 88cb42d3cc19ef349835ac7541da920a, type: 3}
+    frame: {fileID: 4300000, guid: 46e313988004e3b40a91d03784611b05, type: 2}
+    visual: {fileID: 4300000, guid: c13c1d368890ad0469c2c34fb48462cf, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 4359269141115485288, guid: 88cb42d3cc19ef349835ac7541da920a, type: 3}
+    frame: {fileID: 4300000, guid: 81f8f175a8481b844a1fa8ca0cbe20bf, type: 2}
+    visual: {fileID: 4300000, guid: 0b56ae2189738bb4b93e4b6a2be34a83, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -8312188414185912427, guid: 88cb42d3cc19ef349835ac7541da920a, type: 3}
+    frame: {fileID: 4300000, guid: 7ccfba1a90a6168449b4ce41424a74f3, type: 2}
+    visual: {fileID: 4300000, guid: 7442be943f6daab4ca37bbc31454b481, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 875231249108121669, guid: 4db9dd9acc3cf5646be76b8b382e75ef, type: 3}
+    frame: {fileID: 4300000, guid: 9d2f6cdfb3627d14699543a7c242a44d, type: 2}
+    visual: {fileID: 4300000, guid: 4f8fec02ca5f27441a7eb8f6beaff891, type: 2}
+    floor: {fileID: 0}
+    leaves:
+    - mesh: {fileID: 4300000, guid: eb4636f3a84fc294aaf29afc94a67df7, type: 2}
+      hinge: {x: 50.726006, y: 43.300728, z: -81.82144}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 51.247562, y: 44.511322, z: -81.82144}
+        m_Extent: {x: 0.52155685, y: 1.2105942, z: 0}
+    - mesh: {fileID: 4300000, guid: 6c54b60baf3ef24459216621a87ecd3c, type: 2}
+      hinge: {x: 50.72602, y: 43.300728, z: -66.751526}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 51.24758, y: 44.51132, z: -66.751526}
+        m_Extent: {x: 0.52156067, y: 1.2105904, z: 0}
+    - mesh: {fileID: 4300000, guid: 1420eab016b874a419ef0d2623e187c5, type: 2}
+      hinge: {x: 63.748154, y: 38.325874, z: -75.412766}
+      lift: 4.2586646
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 63.748154, y: 40.155205, z: -74.28649}
+        m_Extent: {x: 0.0000019073486, y: 1.8293324, z: 1.1262741}
+    - mesh: {fileID: 4300000, guid: 49fac4529d97fa446bc62ff4d6260efb, type: 2}
+      hinge: {x: 43.74816, y: 48.325874, z: -75.41275}
+      lift: 4.2586646
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 43.74816, y: 50.155205, z: -74.28647}
+        m_Extent: {x: 0.0000076293945, y: 1.8293324, z: 1.1262817}
+  - source: {fileID: 914537915018466425, guid: 4db9dd9acc3cf5646be76b8b382e75ef, type: 3}
+    frame: {fileID: 4300000, guid: 5d7b80ce0d3892847987c7e91ab528cf, type: 2}
+    visual: {fileID: 4300000, guid: 08afabe720bc6f248b147bbe0126fe69, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 4495445205086592701, guid: 4db9dd9acc3cf5646be76b8b382e75ef, type: 3}
+    frame: {fileID: 4300000, guid: 99f92b39fa3cf1a488ef10c7841a0f59, type: 2}
+    visual: {fileID: 4300000, guid: 567d379c3c415454c93081a3f857beff, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -1549023279167488809, guid: 4db9dd9acc3cf5646be76b8b382e75ef, type: 3}
+    frame: {fileID: 4300000, guid: 8cff2d5a5ada47d46addec001f8b4553, type: 2}
+    visual: {fileID: 4300000, guid: b13c2ef0e176300468346adf341e4041, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 1633257996777416883, guid: e2d24fe0a8216524e9b9376f9b9249d9, type: 3}
+    frame: {fileID: 4300000, guid: b1feddfc267982d49bdfe15447be8624, type: 2}
+    visual: {fileID: 4300000, guid: 1a81884d3e29cbf4cb13b33ecd7ff0e4, type: 2}
+    floor: {fileID: 0}
+    leaves:
+    - mesh: {fileID: 4300000, guid: 7b12ce50fd4dac34ab0df98345ad5a1b, type: 2}
+      hinge: {x: 78.955734, y: 23.300735, z: -65.03549}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 78.955734, y: 24.511326, z: -64.51393}
+        m_Extent: {x: 0, y: 1.2105913, z: 0.52156067}
+  - source: {fileID: -6554129298709267004, guid: e2d24fe0a8216524e9b9376f9b9249d9, type: 3}
+    frame: {fileID: 4300000, guid: 6773d1395e8b3b642a743994ae53b2ae, type: 2}
+    visual: {fileID: 4300000, guid: 0441093c63222d94f848c06320606026, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 1358388328876205495, guid: e2d24fe0a8216524e9b9376f9b9249d9, type: 3}
+    frame: {fileID: 4300000, guid: a433b9096d86ede42adbeefad09562f4, type: 2}
+    visual: {fileID: 4300000, guid: 879ae5f31b3bc4440a4891b9dfb790c4, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -1144814635569204799, guid: e2d24fe0a8216524e9b9376f9b9249d9, type: 3}
+    frame: {fileID: 4300000, guid: 1f88fe104dbde454abce6a1dd741f6ff, type: 2}
+    visual: {fileID: 4300000, guid: e08eb9cf0b6262c41913454a9fde365e, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -4067590354547423880, guid: 175c5afa3ecc07e4dbc27c9e3d961403, type: 3}
+    frame: {fileID: 4300000, guid: 38b2c3ed05463e04888cbed8e4bd7ec6, type: 2}
+    visual: {fileID: 4300000, guid: d5431953c54a28543a6ebf72be871180, type: 2}
+    floor: {fileID: 0}
+    leaves:
+    - mesh: {fileID: 4300000, guid: c56f4f48e036a3c478a8e64a9215fa54, type: 2}
+      hinge: {x: 68.74816, y: 28.325878, z: -65.412766}
+      lift: 4.2586684
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 68.74816, y: 30.155212, z: -64.28648}
+        m_Extent: {x: 0, y: 1.8293343, z: 1.1262836}
+    - mesh: {fileID: 4300000, guid: 441b46fdedf90fe4ba69348a56133817, type: 2}
+      hinge: {x: 68.74816, y: 28.325878, z: -60.412766}
+      lift: 4.2586646
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 68.74816, y: 30.15521, z: -59.286484}
+        m_Extent: {x: 0, y: 1.8293324, z: 1.1262836}
+    - mesh: {fileID: 4300000, guid: 5b6e00f543856634abe23447d5d2bf24, type: 2}
+      hinge: {x: 65.14189, y: 28.32588, z: -66.81752}
+      lift: 4.2586646
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 66.268166, y: 30.155212, z: -66.81752}
+        m_Extent: {x: 1.1262741, y: 1.8293324, z: 0}
+  - source: {fileID: 5897153349555432491, guid: 175c5afa3ecc07e4dbc27c9e3d961403, type: 3}
+    frame: {fileID: 4300000, guid: 152a88aaaf7d5aa41baffc40913d468c, type: 2}
+    visual: {fileID: 4300000, guid: 0da5e0e8f3377ca49b01bc9333b31f97, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 5892247620645072481, guid: 175c5afa3ecc07e4dbc27c9e3d961403, type: 3}
+    frame: {fileID: 4300000, guid: 02d8a9b07ab2f7d4f88307565a59222a, type: 2}
+    visual: {fileID: 4300000, guid: 47393a8958766fd4d95f11df57b28760, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -2704196793444245697, guid: 175c5afa3ecc07e4dbc27c9e3d961403, type: 3}
+    frame: {fileID: 4300000, guid: 2cb226521c19dfc47b43f90b110995c7, type: 2}
+    visual: {fileID: 4300000, guid: 7b4e2944a8c512742bc1b1259e72019a, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -3840432920828007568, guid: 99a7e391d682d3d488f8b89412278714, type: 3}
+    frame: {fileID: 4300000, guid: d205bf130c1c0b3448a3739397dec06a, type: 2}
+    visual: {fileID: 4300000, guid: 2279d6fa042207941a30d2f7003a1d75, type: 2}
+    floor: {fileID: 0}
+    leaves:
+    - mesh: {fileID: 4300000, guid: c67296d32bea9bd4da1eccfc04b678e4, type: 2}
+      hinge: {x: 55.121887, y: 38.325867, z: -66.78648}
+      lift: 4.258672
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 56.24817, y: 40.155205, z: -66.78648}
+        m_Extent: {x: 1.1262817, y: 1.8293362, z: 0}
+  - source: {fileID: -4616448636910889433, guid: 99a7e391d682d3d488f8b89412278714, type: 3}
+    frame: {fileID: 4300000, guid: 1a50df54a9c76ce4fa6c3cb1c3f27aff, type: 2}
+    visual: {fileID: 4300000, guid: 0bb85296d4bd14640b14790605e12fda, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -6715910519705831042, guid: 99a7e391d682d3d488f8b89412278714, type: 3}
+    frame: {fileID: 4300000, guid: 7ee359618e70bce499ba5ab234dc0f4d, type: 2}
+    visual: {fileID: 4300000, guid: ff12783fb6588f3449871a7911551846, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 6483595381803276288, guid: 99a7e391d682d3d488f8b89412278714, type: 3}
+    frame: {fileID: 4300000, guid: 261865804f6cce24db6e80dda9776e4c, type: 2}
+    visual: {fileID: 4300000, guid: a18103acfb2720c4a9556bce95015404, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 2574329142546670774, guid: 915d7c2ea388ba542a083de51dcaacf0, type: 3}
+    frame: {fileID: 4300000, guid: 11afec8144eae0c468991b2af8c2bc13, type: 2}
+    visual: {fileID: 4300000, guid: c9d63928f7ede0040be82e63d58d8daf, type: 2}
+    floor: {fileID: 0}
+    leaves:
+    - mesh: {fileID: 4300000, guid: 1b01a97e52c8d774b8f6964be2dcbfb4, type: 2}
+      hinge: {x: 4.5085306, y: 1.2499998, z: 0.031353872}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 5.0004635, y: 2.3410249, z: 0.031353872}
+        m_Extent: {x: 0.49193287, y: 1.0910251, z: 0.00000022351742}
+  - source: {fileID: -2848090364023615174, guid: 915d7c2ea388ba542a083de51dcaacf0, type: 3}
+    frame: {fileID: 4300000, guid: 824ad6926d4f10d4e83f9901efd19998, type: 2}
+    visual: {fileID: 4300000, guid: c45ab02d72fd7044f8420e94892d0ba2, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -978448480295916116, guid: 915d7c2ea388ba542a083de51dcaacf0, type: 3}
+    frame: {fileID: 4300000, guid: 7e380a484a19d8a499536f5c7a648b0c, type: 2}
+    visual: {fileID: 4300000, guid: 5a921f4afeee1704e9ae3a5261f44a6f, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 4653337452931641077, guid: 915d7c2ea388ba542a083de51dcaacf0, type: 3}
+    frame: {fileID: 4300000, guid: b0725f647676ae64fb0a7eb124a6a85e, type: 2}
+    visual: {fileID: 4300000, guid: dca11b28c64fe80428448183e3e46e06, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -744184443769498778, guid: f6ed845751ee3f744b691b7ce993b077, type: 3}
+    frame: {fileID: 4300000, guid: 71b68a0a426b68348925eaa54cbd72ac, type: 2}
+    visual: {fileID: 4300000, guid: 94c903a888d3d284196756094d13fa4b, type: 2}
+    floor: {fileID: 0}
+    leaves:
+    - mesh: {fileID: 4300000, guid: fe6215df4926cc5408182a863a831b20, type: 2}
+      hinge: {x: -1.7431304, y: 1.256233, z: 0.00240436}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: -1.2499961, y: 2.3334708, z: 0.00240436}
+        m_Extent: {x: 0.49313438, y: 1.0772378, z: 0.031355582}
+  - source: {fileID: 1529849216195374763, guid: f6ed845751ee3f744b691b7ce993b077, type: 3}
+    frame: {fileID: 4300000, guid: f277ecb70dd83d947830ab90fd1ef821, type: 2}
+    visual: {fileID: 4300000, guid: 448909e4b664cb447b18c4ec48d3cdda, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -8516356607516892075, guid: f6ed845751ee3f744b691b7ce993b077, type: 3}
+    frame: {fileID: 4300000, guid: dd14429de4e42a04a8fcba175d0dbcd6, type: 2}
+    visual: {fileID: 4300000, guid: 98b923902fbec6447934d21becee3c35, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -8145910682840619081, guid: f6ed845751ee3f744b691b7ce993b077, type: 3}
+    frame: {fileID: 4300000, guid: b1eff4ef094863e4f81adfda4a79825f, type: 2}
+    visual: {fileID: 4300000, guid: e2c33e82df687b448b83ac1894d53ed7, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 719155464941166659, guid: a8126aabbdc8aff47bbd8954a6535d34, type: 3}
+    frame: {fileID: 4300000, guid: 5bed080f8efcc2641b6ed27bcc25ea4c, type: 2}
+    visual: {fileID: 4300000, guid: 3b5172dae630587438ebc6de8a759bd6, type: 2}
+    floor: {fileID: 0}
+    leaves:
+    - mesh: {fileID: 4300000, guid: e6432ae2205490a46a9db8cc35a90105, type: 2}
+      hinge: {x: -1.7431304, y: 1.256233, z: 0.00240436}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: -1.2499961, y: 2.3334708, z: 0.00240436}
+        m_Extent: {x: 0.49313438, y: 1.0772378, z: 0.031355582}
+  - source: {fileID: 2174528092889835876, guid: a8126aabbdc8aff47bbd8954a6535d34, type: 3}
+    frame: {fileID: 4300000, guid: c06579d4e15d0cb438c6a29598c57247, type: 2}
+    visual: {fileID: 4300000, guid: 8c316b367478f944bbec3074a3df6207, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -4183351038449970712, guid: a8126aabbdc8aff47bbd8954a6535d34, type: 3}
+    frame: {fileID: 4300000, guid: 6001b545600679a489bf2fb4a1151576, type: 2}
+    visual: {fileID: 4300000, guid: 12d625bb62be350488fd425e69b9f807, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -3241916640075730360, guid: a8126aabbdc8aff47bbd8954a6535d34, type: 3}
+    frame: {fileID: 4300000, guid: f1be01392dc2cb74dac4489b2d4b187c, type: 2}
+    visual: {fileID: 4300000, guid: 58bc83a1216066948a13cf07f767356d, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 1606671062318096950, guid: a8475f77a48e61d4fbd8c86d4dc851ea, type: 3}
+    frame: {fileID: 4300000, guid: 87facc87220257c4e8e17d01210d8d19, type: 2}
+    visual: {fileID: 4300000, guid: ec7ad156ad23ce24083ca142a3977277, type: 2}
+    floor: {fileID: 4300000, guid: d9681869e128f8744b618d285ba1241a, type: 2}
+    leaves:
+    - mesh: {fileID: 4300000, guid: 772ed9aabb72baa4db7b74a859b234ad, type: 2}
+      hinge: {x: -4.243138, y: 1.2562331, z: 0.0024048258}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: -3.7500036, y: 2.3334708, z: 0.0024048258}
+        m_Extent: {x: 0.49313426, y: 1.0772377, z: 0.031356074}
+  - source: {fileID: 2927936627993023704, guid: a8475f77a48e61d4fbd8c86d4dc851ea, type: 3}
+    frame: {fileID: 4300000, guid: 53afcb80f99645940adf6c6ad96cb485, type: 2}
+    visual: {fileID: 4300000, guid: e2c6da11db74ce94f9c6d2e2ff8521ea, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 7370436747786475165, guid: a8475f77a48e61d4fbd8c86d4dc851ea, type: 3}
+    frame: {fileID: 4300000, guid: b0707ad6ad2b0154aa4cfee07a5c6524, type: 2}
+    visual: {fileID: 4300000, guid: cb9772b90c5116e4ea2e8103362157b9, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -7516474098579008452, guid: a8475f77a48e61d4fbd8c86d4dc851ea, type: 3}
+    frame: {fileID: 4300000, guid: d60b248db4f60ae48b4b67ff46489067, type: 2}
+    visual: {fileID: 4300000, guid: d9a64732860b0ce418ea469612a8f490, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 5764255509395120312, guid: d6c28d7bfe29c6145be752b0e49d662a, type: 3}
+    frame: {fileID: 4300000, guid: 115f6f050f6c6c04292d9fb33166a843, type: 2}
+    visual: {fileID: 4300000, guid: dac935c47c134df4b8f6cf97bd50e197, type: 2}
+    floor: {fileID: 4300000, guid: f3b5056f924c562408226102a43aea8d, type: 2}
+    leaves:
+    - mesh: {fileID: 4300000, guid: 4cf1d20f02c9e914282073a26b9c4253, type: 2}
+      hinge: {x: -4.243138, y: 1.2562331, z: 0.0024048258}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: -3.7500036, y: 2.3334708, z: 0.0024048258}
+        m_Extent: {x: 0.49313426, y: 1.0772377, z: 0.031356074}
+  - source: {fileID: -5849307647921946495, guid: d6c28d7bfe29c6145be752b0e49d662a, type: 3}
+    frame: {fileID: 4300000, guid: 5be783f920b3b4243880c87c4fbe8b40, type: 2}
+    visual: {fileID: 4300000, guid: 5ef7a2fafc988eb4f8c0813801facee3, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -890624515009104768, guid: d6c28d7bfe29c6145be752b0e49d662a, type: 3}
+    frame: {fileID: 4300000, guid: 52899308ce81d4e44960a4660c4ada46, type: 2}
+    visual: {fileID: 4300000, guid: 99d15ce347a2eeb4eba50480be4bfd31, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 8408326507071230392, guid: d6c28d7bfe29c6145be752b0e49d662a, type: 3}
+    frame: {fileID: 4300000, guid: 9b0149641e80182468abe8cd05fa1c24, type: 2}
+    visual: {fileID: 4300000, guid: bb60e5e225fb90a4f8fda3658497eaa0, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 818102125335211379, guid: 36886894e3a54e64f986a08bfb5e5e00, type: 3}
+    frame: {fileID: 4300000, guid: 569b166a4262f0f41bd35197a80f37d2, type: 2}
+    visual: {fileID: 4300000, guid: 4f05ab514b003ae4ba019851a6c508cb, type: 2}
+    floor: {fileID: 4300000, guid: c2a50da695fcd2b40a2b402bf1508bac, type: 2}
+    leaves:
+    - mesh: {fileID: 4300000, guid: 80af086a81872f64f98809c0ca3533ca, type: 2}
+      hinge: {x: -1.7431304, y: 1.2562327, z: 0.0024041794}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: -1.2499962, y: 2.3334703, z: 0.0024041794}
+        m_Extent: {x: 0.49313426, y: 1.0772376, z: 0.03135559}
+  - source: {fileID: 937055457945428964, guid: 36886894e3a54e64f986a08bfb5e5e00, type: 3}
+    frame: {fileID: 4300000, guid: 0e8f782b66739be47b4d704aaa9b6187, type: 2}
+    visual: {fileID: 4300000, guid: e80cfb04cf0e73644b35aeb58896e3c4, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -8214582066133239087, guid: 36886894e3a54e64f986a08bfb5e5e00, type: 3}
+    frame: {fileID: 4300000, guid: 27979ba1447157a4b881fdb91d60fa16, type: 2}
+    visual: {fileID: 4300000, guid: 51d0be660b293754884b9bb8b4d7a7fd, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 5064146534117053726, guid: 36886894e3a54e64f986a08bfb5e5e00, type: 3}
+    frame: {fileID: 4300000, guid: 7e39990257054df4c8c49e737753131c, type: 2}
+    visual: {fileID: 4300000, guid: 953fd2f8a9383194fb795f1076cf1cfe, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 9201094563245272027, guid: 6104cd3df8648304ebf153052587d1f1, type: 3}
+    frame: {fileID: 4300000, guid: 67942b921f9f9024081eea730aa328c3, type: 2}
+    visual: {fileID: 4300000, guid: f4fba75e310537c4d869757cc8a28505, type: 2}
+    floor: {fileID: 4300000, guid: 868abc988c0c7214b8f95ce96597559d, type: 2}
+    leaves:
+    - mesh: {fileID: 4300000, guid: 9159297112967324a9774c6f028b2f39, type: 2}
+      hinge: {x: -1.7431304, y: 1.2562327, z: 0.0024041794}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: -1.2499962, y: 2.3334703, z: 0.0024041794}
+        m_Extent: {x: 0.49313426, y: 1.0772376, z: 0.03135559}
+  - source: {fileID: 6553087670740682939, guid: 6104cd3df8648304ebf153052587d1f1, type: 3}
+    frame: {fileID: 4300000, guid: b0ae54c5f6924e942acada8b14798ae7, type: 2}
+    visual: {fileID: 4300000, guid: d115d407bbb19184f9c593ab07e75ced, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 5918477476467808887, guid: 6104cd3df8648304ebf153052587d1f1, type: 3}
+    frame: {fileID: 4300000, guid: 7f3821b35f086e54f9a6231b04b54265, type: 2}
+    visual: {fileID: 4300000, guid: 7ca0e3c00d5372f41a29c93e1d50cadf, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -1542111534596097258, guid: 6104cd3df8648304ebf153052587d1f1, type: 3}
+    frame: {fileID: 4300000, guid: a88b7104accf713499a05e4e4c7a7d26, type: 2}
+    visual: {fileID: 4300000, guid: 13d22e6e9ab35c042825a1baf333df87, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 6119100520945205587, guid: a67ab6e95a33af74088f7d8024b2def1, type: 3}
+    frame: {fileID: 4300000, guid: 0aba910c7fa81a74a8ecd80f57a89886, type: 2}
+    visual: {fileID: 4300000, guid: 8f65ba8fbe6ee8944875eec51c651a28, type: 2}
+    floor: {fileID: 4300000, guid: 0f3a713c301f1ea4d9d5018bd442108a, type: 2}
+    leaves:
+    - mesh: {fileID: 4300000, guid: a2ee6f596c18bc44c9a82faace8cf3ac, type: 2}
+      hinge: {x: -1.7431304, y: 1.2562327, z: 0.0024041794}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: -1.2499962, y: 2.3334703, z: 0.0024041794}
+        m_Extent: {x: 0.49313426, y: 1.0772376, z: 0.03135559}
+  - source: {fileID: 3163793349596393607, guid: a67ab6e95a33af74088f7d8024b2def1, type: 3}
+    frame: {fileID: 4300000, guid: 22fe3f5ae8e1c6446b4496b297d4220b, type: 2}
+    visual: {fileID: 4300000, guid: 8f7a992a0738e12408e328a6b7dc6171, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 7165395396201638901, guid: a67ab6e95a33af74088f7d8024b2def1, type: 3}
+    frame: {fileID: 4300000, guid: 4a3e55654cc170648812b0093ac8f8c4, type: 2}
+    visual: {fileID: 4300000, guid: 7d4c86c4d7cfe7046aafda1292474518, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -3918282486126359113, guid: a67ab6e95a33af74088f7d8024b2def1, type: 3}
+    frame: {fileID: 4300000, guid: abe7fc57dc222944998d5b3a8a96e9a4, type: 2}
+    visual: {fileID: 4300000, guid: f3efbf332b24fef4abff3373055e7afd, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 3850997614308038804, guid: e354fb35d8b02ed45a207ce79e996fb9, type: 3}
+    frame: {fileID: 4300000, guid: a6a3843e0d1ce20458e2e919e0205c0c, type: 2}
+    visual: {fileID: 4300000, guid: a183f1b303ce0cc4e81f09f4695049cd, type: 2}
+    floor: {fileID: 4300000, guid: fa1f4e4d59b97f542b387eeb94147f36, type: 2}
+    leaves:
+    - mesh: {fileID: 4300000, guid: 9ccbdfd5259ac454da47408cc40e3355, type: 2}
+      hinge: {x: 3.2568903, y: 1.2562344, z: 0.0024141818}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 3.7500246, y: 2.3334723, z: 0.0024141818}
+        m_Extent: {x: 0.49313426, y: 1.0772378, z: 0.031355575}
+  - source: {fileID: -4834325458457834482, guid: e354fb35d8b02ed45a207ce79e996fb9, type: 3}
+    frame: {fileID: 4300000, guid: 32c76836b6b81834fb0ec42da95461b5, type: 2}
+    visual: {fileID: 4300000, guid: 48d5cc58e0da7b84282d428cdf2c459e, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -5115577034047685044, guid: e354fb35d8b02ed45a207ce79e996fb9, type: 3}
+    frame: {fileID: 4300000, guid: 27009bb13534f81419d04865588b6b39, type: 2}
+    visual: {fileID: 4300000, guid: 8a308cf500af4a44db96eb67e2e07d61, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -2013835414119036925, guid: e354fb35d8b02ed45a207ce79e996fb9, type: 3}
+    frame: {fileID: 4300000, guid: 8a27623762ee0984aa0db69f7d5b96cc, type: 2}
+    visual: {fileID: 4300000, guid: cccc687cf5ec1844e82eb59b4f1f560e, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -207751966785031471, guid: 5d56127d68382014fa412450d3113c9f, type: 3}
+    frame: {fileID: 4300000, guid: 314693ae3e3ff1c4fbe1a76533f7361b, type: 2}
+    visual: {fileID: 4300000, guid: 8de8cd4f61d99ea47a99168c1aba2cfe, type: 2}
+    floor: {fileID: 4300000, guid: 81ab0c9b7b3bb3e4a89fa13d72b8d4b1, type: 2}
+    leaves:
+    - mesh: {fileID: 4300000, guid: 761244448440a8749975fe0f5311f8cf, type: 2}
+      hinge: {x: -0.00656157, y: 1.2499995, z: -6.7423973}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: -0.00656157, y: 2.3410246, z: -6.2504644}
+        m_Extent: {x: 0.00000013387762, y: 1.0910251, z: 0.49193287}
+    - mesh: {fileID: 4300000, guid: 00f06c137192d57419f54b223c81c2be, type: 2}
+      hinge: {x: -9.926962, y: 1.2499998, z: -4.1738095}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: -9.926962, y: 2.3410249, z: -3.6837485}
+        m_Extent: {x: 0.04287529, y: 1.0910251, z: 0.49006104}
+  - source: {fileID: -3056954379452199371, guid: 5d56127d68382014fa412450d3113c9f, type: 3}
+    frame: {fileID: 4300000, guid: cf95c11cb4dee0e43bd839ddd4ccdb76, type: 2}
+    visual: {fileID: 4300000, guid: 056b5957d1c97af4fa3e452670c7ab58, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 3855715497559082903, guid: 5d56127d68382014fa412450d3113c9f, type: 3}
+    frame: {fileID: 4300000, guid: 805ec872b32cf0f42a8868d55e835422, type: 2}
+    visual: {fileID: 4300000, guid: 24b30c6b23b2f4242be22b4eccbcf9d8, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 5623944153230929868, guid: 5d56127d68382014fa412450d3113c9f, type: 3}
+    frame: {fileID: 4300000, guid: f2f6112de7b28c04497229bb7b4cb2a6, type: 2}
+    visual: {fileID: 4300000, guid: a97af3f14d01d5746a12e162f1ae73e0, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 434970812555899933, guid: bda2b83f93fd8754092f7d8afcc203de, type: 3}
+    frame: {fileID: 4300000, guid: f579c8d8ecde15e488698e62238df37d, type: 2}
+    visual: {fileID: 4300000, guid: d29702153f9629e46bd05ee2e883d173, type: 2}
+    floor: {fileID: 4300000, guid: 4b67552e564295a4c9ce2d15bca18b3b, type: 2}
+    leaves:
+    - mesh: {fileID: 4300000, guid: 80fe5d6405951074c8cf056e8702477d, type: 2}
+      hinge: {x: 3.258531, y: 1.2500002, z: 0.03135337}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 3.750464, y: 2.3410254, z: 0.03135337}
+        m_Extent: {x: 0.49193287, y: 1.0910251, z: 0.00000052154064}
+  - source: {fileID: 5579242222133059667, guid: bda2b83f93fd8754092f7d8afcc203de, type: 3}
+    frame: {fileID: 4300000, guid: ecdf6d946d755cc4a914dd794fa34014, type: 2}
+    visual: {fileID: 4300000, guid: d959d1893cc1b404baac78197016f565, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 8552589874877270407, guid: bda2b83f93fd8754092f7d8afcc203de, type: 3}
+    frame: {fileID: 4300000, guid: d4507a38437033c46970edf582de8503, type: 2}
+    visual: {fileID: 4300000, guid: 10baa62610fd2b9458a9b0ecc6c12408, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -8731305651466193965, guid: bda2b83f93fd8754092f7d8afcc203de, type: 3}
+    frame: {fileID: 4300000, guid: e9b23f3ccc85dc04794213f7dfd3caaa, type: 2}
+    visual: {fileID: 4300000, guid: 6ec61d753dc24ed4693b6b2f9e3c3006, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -9222545244546165497, guid: bf74d8934dd24ec48a6f729a21c1f3ea, type: 3}
+    frame: {fileID: 4300000, guid: 9aaf3e991cccc244dae9a32afe0acff9, type: 2}
+    visual: {fileID: 4300000, guid: 5815b36ee407abe408c4044a16bd9dc8, type: 2}
+    floor: {fileID: 4300000, guid: 8709f1256678f5847a19825ec0b61b31, type: 2}
+    leaves:
+    - mesh: {fileID: 4300000, guid: ac0bc60dfae939544b21815431ef8dbc, type: 2}
+      hinge: {x: -1.7414694, y: 2, z: -1.4686462}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: -1.2495365, y: 3.0910254, z: -1.4686462}
+        m_Extent: {x: 0.4919329, y: 1.0910254, z: 0.00000023841858}
+  - source: {fileID: 5026674501076575891, guid: bf74d8934dd24ec48a6f729a21c1f3ea, type: 3}
+    frame: {fileID: 4300000, guid: b11a3d30d88993947bb5b25ee3166ca8, type: 2}
+    visual: {fileID: 4300000, guid: 4b91c186804a13047b496af94a630ccf, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 2629602755282937019, guid: bf74d8934dd24ec48a6f729a21c1f3ea, type: 3}
+    frame: {fileID: 4300000, guid: 153a6ce2fd5c3564fbbebbe80637b20e, type: 2}
+    visual: {fileID: 4300000, guid: 89fa1f0e889d2af489d428f87120e9dc, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -6184156318451559049, guid: bf74d8934dd24ec48a6f729a21c1f3ea, type: 3}
+    frame: {fileID: 4300000, guid: 14e28fb8f50149c4e842abbaac25509d, type: 2}
+    visual: {fileID: 4300000, guid: 8bfa9a3dfb7f38142b66ad61884e9be8, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -9123170402164099774, guid: 7668e04e6bf24694d8551f634cd53a91, type: 3}
+    frame: {fileID: 4300000, guid: 594d5b9497a998a4ba21e387f5fd92dc, type: 2}
+    visual: {fileID: 4300000, guid: 3f2bf19a742480b44a397a498d988f58, type: 2}
+    floor: {fileID: 4300000, guid: 509eadbf27fa4344e80883d8fce93306, type: 2}
+    leaves:
+    - mesh: {fileID: 4300000, guid: b26e03fb6e88c194396195c70c47a768, type: 2}
+      hinge: {x: 0.75687003, y: 1.2562342, z: -2.4975953}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 1.2500042, y: 2.3334723, z: -2.4975953}
+        m_Extent: {x: 0.49313414, y: 1.0772381, z: 0.031355858}
+  - source: {fileID: -3405401405859095237, guid: 7668e04e6bf24694d8551f634cd53a91, type: 3}
+    frame: {fileID: 4300000, guid: 80d9d82bbdbced64291258613b9f1563, type: 2}
+    visual: {fileID: 4300000, guid: e70d503c812865d4293bb92422496d65, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -7509000883934783242, guid: 7668e04e6bf24694d8551f634cd53a91, type: 3}
+    frame: {fileID: 4300000, guid: 7d6d5a79c72b7a3489ccae15be1120e1, type: 2}
+    visual: {fileID: 4300000, guid: e962ee927e9302c4384fd2c3c4255ff9, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -8315646172329547805, guid: 7668e04e6bf24694d8551f634cd53a91, type: 3}
+    frame: {fileID: 4300000, guid: 66d508032f4278a44bfcc939fc1a7683, type: 2}
+    visual: {fileID: 4300000, guid: ad36c0185af0de345b1a93d4800adf94, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 5882397017134963760, guid: 5964e3a7bfd8b214fb557457e1d8a714, type: 3}
+    frame: {fileID: 4300000, guid: 06e969c50001c354681cae95a96cdf56, type: 2}
+    visual: {fileID: 4300000, guid: 925a1283e10e6bf4189eda4c9a093071, type: 2}
+    floor: {fileID: 4300000, guid: fb8812f3ecafcad49b4324bfea7b4469, type: 2}
+    leaves:
+    - mesh: {fileID: 4300000, guid: 2a67ae7a69cce004c9ed66f91af22c2f, type: 2}
+      hinge: {x: -2.9939504, y: 1.2562335, z: 0.0012497902}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: -2.500816, y: 2.3334708, z: 0.0012497902}
+        m_Extent: {x: 0.49313426, y: 1.0772374, z: 0.03135538}
+    - mesh: {fileID: 4300000, guid: 5bbd966839188f74bb543b1723f266b3, type: 2}
+      hinge: {x: -1.7414699, y: 6.25, z: -1.218647}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: -1.2495368, y: 7.3410254, z: -1.218647}
+        m_Extent: {x: 0.4919331, y: 1.0910254, z: 0.0000009536743}
+    - mesh: {fileID: 4300000, guid: ae541040cecfd1c499e5e82aae90e6f7, type: 2}
+      hinge: {x: 0.03135383, y: 3.75, z: -2.9923983}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 0.03135383, y: 4.8410254, z: -2.5004654}
+        m_Extent: {x: 0.00000011920929, y: 1.0910252, z: 0.49193287}
+  - source: {fileID: -3216050653012307778, guid: 5964e3a7bfd8b214fb557457e1d8a714, type: 3}
+    frame: {fileID: 4300000, guid: f6cc5396fb7cdf34981ac2dc744db518, type: 2}
+    visual: {fileID: 4300000, guid: 65941d17e3eeab44694ed322c499f847, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 6567706133028189254, guid: 5964e3a7bfd8b214fb557457e1d8a714, type: 3}
+    frame: {fileID: 4300000, guid: cc1409f29551cbd45a64382dbc362a93, type: 2}
+    visual: {fileID: 4300000, guid: bdb69a0babd5f7f469bab83c13342113, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -9057625963296765490, guid: 5964e3a7bfd8b214fb557457e1d8a714, type: 3}
+    frame: {fileID: 4300000, guid: 1243276e335769e4db1af910ef851a43, type: 2}
+    visual: {fileID: 4300000, guid: 200021dfee09fa044a6ed8d2211cd60d, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 4472992837818752342, guid: 41936a4c4e02a6b4995eeed098fa4b1a, type: 3}
+    frame: {fileID: 4300000, guid: 14b6d3d63fbf907479e050d86f1a8a6b, type: 2}
+    visual: {fileID: 4300000, guid: 0012dc6d6871795429f440ac1da9ee6b, type: 2}
+    floor: {fileID: 4300000, guid: c1f5a8456c32a91488e7674b0980fccb, type: 2}
+    leaves:
+    - mesh: {fileID: 4300000, guid: b576ed78ba6cdc840bfb97664024abdf, type: 2}
+      hinge: {x: -1.7431381, y: 1.256233, z: 0.00240455}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: -1.2500038, y: 2.3334708, z: 0.00240455}
+        m_Extent: {x: 0.49313426, y: 1.0772378, z: 0.031355713}
+  - source: {fileID: -2264118289269066804, guid: 41936a4c4e02a6b4995eeed098fa4b1a, type: 3}
+    frame: {fileID: 4300000, guid: 631ac48d013816d4bb0e02d607150452, type: 2}
+    visual: {fileID: 4300000, guid: 1a2ddb074c5eacb43a9306d83b2b8154, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -8226079856056293660, guid: 41936a4c4e02a6b4995eeed098fa4b1a, type: 3}
+    frame: {fileID: 4300000, guid: 4bb946db1f74a0e4cace52241c47f9eb, type: 2}
+    visual: {fileID: 4300000, guid: 1588502d98e72854dadf7ea6b45fdabe, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -7397410673634055466, guid: 41936a4c4e02a6b4995eeed098fa4b1a, type: 3}
+    frame: {fileID: 4300000, guid: 67ca39e3039bbd044a2651d054da40c6, type: 2}
+    visual: {fileID: 4300000, guid: 2cd0a2bd2b002ad4aab715561b5905dc, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -1794112021168195108, guid: 4cda38fa88a9e8248a29c50a95685287, type: 3}
+    frame: {fileID: 4300000, guid: 7845ea60eda9d004083b8471ff1144ae, type: 2}
+    visual: {fileID: 4300000, guid: 8f15617de162b9147afbf8b2fec194b8, type: 2}
+    floor: {fileID: 4300000, guid: f227e1ee062d34846bea36b810a72184, type: 2}
+    leaves:
+    - mesh: {fileID: 4300000, guid: 4e114b599a27c31478250aba577d4a2f, type: 2}
+      hinge: {x: -1.7431381, y: 1.256233, z: 0.00240455}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: -1.2500038, y: 2.3334708, z: 0.00240455}
+        m_Extent: {x: 0.49313426, y: 1.0772378, z: 0.031355713}
+  - source: {fileID: 4841057173774780978, guid: 4cda38fa88a9e8248a29c50a95685287, type: 3}
+    frame: {fileID: 4300000, guid: add02163b7277024485c54a147b2da63, type: 2}
+    visual: {fileID: 4300000, guid: 5a2d999c2aea4d94188bd180d534058a, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -5718893171823526393, guid: 4cda38fa88a9e8248a29c50a95685287, type: 3}
+    frame: {fileID: 4300000, guid: 5221ffbf839a0724ba2f75ba3133a2f6, type: 2}
+    visual: {fileID: 4300000, guid: 9d92852c78681af49aa5469f8c2cafd6, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 5344422185081930143, guid: 4cda38fa88a9e8248a29c50a95685287, type: 3}
+    frame: {fileID: 4300000, guid: 1d859130c0868594e9b46d3971786cfa, type: 2}
+    visual: {fileID: 4300000, guid: b794502eb2b8c4f41a07921c4b5d7022, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 7694229027018527051, guid: b60d9796dccd51841a363562543a65fb, type: 3}
+    frame: {fileID: 4300000, guid: 9f9d2879d0d6fb148be8282dd2e92b3e, type: 2}
+    visual: {fileID: 4300000, guid: a00ead166eee8c845828d92c61cf3de8, type: 2}
+    floor: {fileID: 4300000, guid: 83ac1477dd5b3f7438b7c6f3b850e079, type: 2}
+    leaves:
+    - mesh: {fileID: 4300000, guid: 873c6a3559f67554c9252904c5999724, type: 2}
+      hinge: {x: -1.7431381, y: 1.256233, z: 0.00240455}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: -1.2500038, y: 2.3334708, z: 0.00240455}
+        m_Extent: {x: 0.49313426, y: 1.0772378, z: 0.031355713}
+  - source: {fileID: -821447400513412614, guid: b60d9796dccd51841a363562543a65fb, type: 3}
+    frame: {fileID: 4300000, guid: ed4f3100c198ec14283d5960d9901012, type: 2}
+    visual: {fileID: 4300000, guid: a544110bceb58c4409877a5eb0012534, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 1187894632848954358, guid: b60d9796dccd51841a363562543a65fb, type: 3}
+    frame: {fileID: 4300000, guid: aaa219d5802c53141b4fa34845342018, type: 2}
+    visual: {fileID: 4300000, guid: 123706e937e1ff640b02db205f44fda9, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 56049813210130235, guid: b60d9796dccd51841a363562543a65fb, type: 3}
+    frame: {fileID: 4300000, guid: c4206554215f4414d82e7f65643459e8, type: 2}
+    visual: {fileID: 4300000, guid: 12182338253dc5b4797bac5b4be75c7d, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -523271206030206221, guid: a666e12587399cc41a2ae68f7ffc7cae, type: 3}
+    frame: {fileID: 4300000, guid: 676e2d8ebca78a54f8ae5020cf642e95, type: 2}
+    visual: {fileID: 4300000, guid: 846bc46e9ced0dc43888b4f68de24916, type: 2}
+    floor: {fileID: 4300000, guid: da14095f1916570418be6ea4051fedb9, type: 2}
+    leaves:
+    - mesh: {fileID: 4300000, guid: b10f4eb59b8dd2e4faa310925817b418, type: 2}
+      hinge: {x: -1.7431381, y: 1.256233, z: 0.00240455}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: -1.2500038, y: 2.3334708, z: 0.00240455}
+        m_Extent: {x: 0.49313426, y: 1.0772378, z: 0.031355713}
+  - source: {fileID: -7153288483690803664, guid: a666e12587399cc41a2ae68f7ffc7cae, type: 3}
+    frame: {fileID: 4300000, guid: aa5987cacefb835478a2cc9411ac7c04, type: 2}
+    visual: {fileID: 4300000, guid: dfe2b707211693d47b673a4e306f7b2e, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -2177886324445510562, guid: a666e12587399cc41a2ae68f7ffc7cae, type: 3}
+    frame: {fileID: 4300000, guid: 5d06da0cd1db2754ca57148a89cbd2eb, type: 2}
+    visual: {fileID: 4300000, guid: 45e6aea0a28906b43a77c6926ddb2219, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 2638685087350970804, guid: a666e12587399cc41a2ae68f7ffc7cae, type: 3}
+    frame: {fileID: 4300000, guid: d53c6796f50227f4a8432e6f0068c9a7, type: 2}
+    visual: {fileID: 4300000, guid: 09d49bd0d4814054588e8606d93d0d42, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 2354976126065941987, guid: 248737b0ab21e8a47ade76742af830c3, type: 3}
+    frame: {fileID: 4300000, guid: 3ff02524e9996da4bbe983517d8ed03e, type: 2}
+    visual: {fileID: 4300000, guid: ca0fd249ae96eff4988f2787177c6eb8, type: 2}
+    floor: {fileID: 4300000, guid: 379eadaefc3b01543b91d35805f29ed5, type: 2}
+    leaves:
+    - mesh: {fileID: 4300000, guid: eb337aeb463f5064d94c991f8135873e, type: 2}
+      hinge: {x: -1.5201309, y: -4.272766, z: 3.8304036}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: -1.0269966, y: -3.1955283, z: 3.8304036}
+        m_Extent: {x: 0.49313426, y: 1.0772378, z: 0.03135562}
+    - mesh: {fileID: 4300000, guid: 5ba436576e3aee74d8cc2efa5cd54280, type: 2}
+      hinge: {x: 3.867515, y: -0.52276766, z: -2.839017}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 3.867515, y: 0.5544703, z: -2.3458822}
+        m_Extent: {x: 0.03135729, y: 1.077238, z: 0.49313474}
+    - mesh: {fileID: 4300000, guid: 9f6a593662f71994cb5505f22833b9a1, type: 2}
+      hinge: {x: 1.4705912, y: -0.5227674, z: -2.915131}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 1.4705912, y: 0.5544704, z: -2.4219968}
+        m_Extent: {x: 0.03135717, y: 1.0772378, z: 0.49313426}
+    - mesh: {fileID: 4300000, guid: d92cfbef0b60fdd4ab4a4e12335981b2, type: 2}
+      hinge: {x: 3.4815297, y: -4.2789984, z: 8.859352}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 3.9734628, y: -3.1879733, z: 8.859352}
+        m_Extent: {x: 0.4919331, y: 1.0910251, z: 0}
+  - source: {fileID: -9057285235697252309, guid: 248737b0ab21e8a47ade76742af830c3, type: 3}
+    frame: {fileID: 4300000, guid: 457605e1eba8b9642980e8c3301e82a0, type: 2}
+    visual: {fileID: 4300000, guid: c910e818741813041b8d1866841fc91c, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -8396466919155569424, guid: 248737b0ab21e8a47ade76742af830c3, type: 3}
+    frame: {fileID: 4300000, guid: 58055356690e7ba4182b09660fd0c97f, type: 2}
+    visual: {fileID: 4300000, guid: 8bfe94dd22e66f446aecbe9869c44068, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -7841772083752007276, guid: 248737b0ab21e8a47ade76742af830c3, type: 3}
+    frame: {fileID: 4300000, guid: 26503577384609c43a3e778b14834330, type: 2}
+    visual: {fileID: 4300000, guid: f487d5d329a931b449ef058e53981086, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 7236921718605898304, guid: 9b26a60116aabec428378cc1841944c4, type: 3}
+    frame: {fileID: 4300000, guid: 27557404d731c464393d16d09e9c4871, type: 2}
+    visual: {fileID: 4300000, guid: b18d15643a000ba4fb1b9f76d9018144, type: 2}
+    floor: {fileID: 0}
+    leaves:
+    - mesh: {fileID: 4300000, guid: 2d136667f6b13004a938410c9f2335a6, type: 2}
+      hinge: {x: -4.243138, y: 1.2562337, z: -1.2524073}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: -3.7500033, y: 2.3334715, z: -1.2524073}
+        m_Extent: {x: 0.4931345, y: 1.0772378, z: 0.03135538}
+    - mesh: {fileID: 4300000, guid: ec5080c91111d8349b01c2e834971426, type: 2}
+      hinge: {x: 5.002404, y: 1.2562323, z: -10.493139}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 5.002404, y: 2.33347, z: -10.000006}
+        m_Extent: {x: 0.031355858, y: 1.0772378, z: 0.49313354}
+    - mesh: {fileID: 4300000, guid: 88e7163981ae8004a9a7844f50c2f231, type: 2}
+      hinge: {x: -4.2431297, y: 3.7562332, z: -1.2475994}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: -3.7499952, y: 4.8334713, z: -1.2475994}
+        m_Extent: {x: 0.4931345, y: 1.0772381, z: 0.031356096}
+    - mesh: {fileID: 4300000, guid: 0ec60ec61f35dba47a79a95bd2b74e92, type: 2}
+      hinge: {x: -2.5024056, y: 3.7562323, z: -11.743132}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: -2.5024056, y: 4.8334703, z: -11.249998}
+        m_Extent: {x: 0.031356335, y: 1.0772381, z: 0.49313354}
+  - source: {fileID: 2416137454461341465, guid: 9b26a60116aabec428378cc1841944c4, type: 3}
+    frame: {fileID: 4300000, guid: 2236f8197d971cf4a9430ce0ecca6462, type: 2}
+    visual: {fileID: 4300000, guid: 44ec7914a13ccb845a3efcf90e4ec6df, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 2497626827355907103, guid: 9b26a60116aabec428378cc1841944c4, type: 3}
+    frame: {fileID: 4300000, guid: 181a2278bc0b3114787fb3a878c06a59, type: 2}
+    visual: {fileID: 4300000, guid: 58618776f672c264d941f0a33594b3ce, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -8824134832135274274, guid: 9b26a60116aabec428378cc1841944c4, type: 3}
+    frame: {fileID: 4300000, guid: 7f0ea75a0ed81ab4dba76b525b59a77e, type: 2}
+    visual: {fileID: 4300000, guid: 6971ccc836f103f45b2cb2a1fd053851, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 268306572321364430, guid: a9c4d68050ab8a34aa51795380ef2c90, type: 3}
+    frame: {fileID: 4300000, guid: e55bdc42641357145a86e46f7272e2e1, type: 2}
+    visual: {fileID: 4300000, guid: 79f7fcac31d694d47b1393a4a6e87513, type: 2}
+    floor: {fileID: 4300000, guid: 4d8adbb84bdfd4049aea5db7b541a8e4, type: 2}
+    leaves:
+    - mesh: {fileID: 4300000, guid: 9aed36e73c62e9c4d8bf57359b9b49c9, type: 2}
+      hinge: {x: -1.7414703, y: 3.7469993, z: -10.031077}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: -1.2495373, y: 4.838024, z: -10.031077}
+        m_Extent: {x: 0.491933, y: 1.0910249, z: 0.0000009536743}
+  - source: {fileID: -3988763497439017096, guid: a9c4d68050ab8a34aa51795380ef2c90, type: 3}
+    frame: {fileID: 4300000, guid: 577c929eff5a3ad4698783133c2045e8, type: 2}
+    visual: {fileID: 4300000, guid: f5314e338febf104fb611f2cafddb728, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -4450055304125044590, guid: a9c4d68050ab8a34aa51795380ef2c90, type: 3}
+    frame: {fileID: 4300000, guid: e3340dbdee99a6546a054cf1d4e76bd1, type: 2}
+    visual: {fileID: 4300000, guid: bf75f2f9361a91c498abe8c970e73def, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 1243700442342610512, guid: a9c4d68050ab8a34aa51795380ef2c90, type: 3}
+    frame: {fileID: 4300000, guid: 392570a65cd59fa488389ca01c5d2ef5, type: 2}
+    visual: {fileID: 4300000, guid: 03cd8513ca97983479339e5f2a1f1059, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 2906569155038814956, guid: acfb7b0abc7a85546b33fd904956e405, type: 3}
+    frame: {fileID: 4300000, guid: 7187e09d11631574e896f932b899d55b, type: 2}
+    visual: {fileID: 4300000, guid: 7a46b1b3e59ac4343a01e14692e1a9a3, type: 2}
+    floor: {fileID: 4300000, guid: e49a57de3471763479bcb6d7ba967e41, type: 2}
+    leaves:
+    - mesh: {fileID: 4300000, guid: de7b7956156e41b4888856452fb9e2b1, type: 2}
+      hinge: {x: -1.7431303, y: 1.256233, z: 0.025921848}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: -1.2499961, y: 2.3334708, z: 0.025921848}
+        m_Extent: {x: 0.49313426, y: 1.0772378, z: 0.007837977}
+    - mesh: {fileID: 4300000, guid: 0711245b7d4896f41a41ef7f17de3aad, type: 2}
+      hinge: {x: -1.7331376, y: 3.7562323, z: -5.0259237}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: -1.2400035, y: 4.8334703, z: -5.0259237}
+        m_Extent: {x: 0.49313414, y: 1.0772381, z: 0.007838249}
+  - source: {fileID: -3049259846775919622, guid: acfb7b0abc7a85546b33fd904956e405, type: 3}
+    frame: {fileID: 4300000, guid: 5d092d5bca2bae84a9ceed678933d8fc, type: 2}
+    visual: {fileID: 4300000, guid: 099d1f8b7b9ccf84ea892e1657ef25f4, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 3937287448774737373, guid: acfb7b0abc7a85546b33fd904956e405, type: 3}
+    frame: {fileID: 4300000, guid: 2d42262f7ecf49d4ca6618acd6334f9b, type: 2}
+    visual: {fileID: 4300000, guid: e60e8ea1a52c3054da9ed81a0b4bc50f, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -1698321375495911233, guid: acfb7b0abc7a85546b33fd904956e405, type: 3}
+    frame: {fileID: 4300000, guid: 1c64e37b921baca4a9f3adc2566a2422, type: 2}
+    visual: {fileID: 4300000, guid: 548926ad563b9e64b99500e314a72322, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -422708617211670774, guid: a71f2316f46f6514da64556fbd3acd41, type: 3}
+    frame: {fileID: 4300000, guid: 1eca84ddff8bc034594b2779137a1b41, type: 2}
+    visual: {fileID: 4300000, guid: d374823d098b5c647981815050602f27, type: 2}
+    floor: {fileID: 0}
+    leaves:
+    - mesh: {fileID: 4300000, guid: e78a485874654884db9fd72f5190619a, type: 2}
+      hinge: {x: -1.218646, y: 1.25, z: -5.4923964}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: -1.218646, y: 2.3410249, z: -5.0004635}
+        m_Extent: {x: 0.00000017881393, y: 1.0910249, z: 0.49193287}
+  - source: {fileID: 1330914002888234893, guid: a71f2316f46f6514da64556fbd3acd41, type: 3}
+    frame: {fileID: 4300000, guid: 8233506cd3d8d0f4a8bcf014c4defe29, type: 2}
+    visual: {fileID: 4300000, guid: 30dad8cc56820e2499e13cee5668ef15, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 4908297831188798000, guid: a71f2316f46f6514da64556fbd3acd41, type: 3}
+    frame: {fileID: 4300000, guid: 3e7837d867971b84bbd3edaccc1c4a19, type: 2}
+    visual: {fileID: 4300000, guid: bc45dbef4f9bb7347bb4be5c8fdb1e2c, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 7947015499741303221, guid: a71f2316f46f6514da64556fbd3acd41, type: 3}
+    frame: {fileID: 4300000, guid: ad19b45879a060e40af2cc26d4c51076, type: 2}
+    visual: {fileID: 4300000, guid: 9468125cbbf6178418e8aadcc20cf420, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 5430704090757831995, guid: f4cbe221b95c7bf4cb7f40c7d386d40c, type: 3}
+    frame: {fileID: 4300000, guid: 19f152ba96604c646afc5dfeb08ba0b3, type: 2}
+    visual: {fileID: 4300000, guid: f2d19cae1db46d14aa897a464aff1b0c, type: 2}
+    floor: {fileID: 0}
+    leaves:
+    - mesh: {fileID: 4300000, guid: 168ebf377aec92a428c388568c39bc30, type: 2}
+      hinge: {x: 0.037437864, y: 1.25, z: -1.7423965}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 0.037437864, y: 2.3410254, z: -1.2504634}
+        m_Extent: {x: 0.0000040382147, y: 1.0910254, z: 0.49193308}
+  - source: {fileID: -2196738987796436431, guid: f4cbe221b95c7bf4cb7f40c7d386d40c, type: 3}
+    frame: {fileID: 4300000, guid: d9ba0c7b7bb9c9840b09921dd73e767b, type: 2}
+    visual: {fileID: 4300000, guid: e65bf6deaddbe0f4d8611e28f0753aa9, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 1806036607326315549, guid: f4cbe221b95c7bf4cb7f40c7d386d40c, type: 3}
+    frame: {fileID: 4300000, guid: 7c6cab2309fb866499c6e4f91ee540cb, type: 2}
+    visual: {fileID: 4300000, guid: eab6e58a4e59bc0488bd67c824991fb2, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 3188245343070637358, guid: f4cbe221b95c7bf4cb7f40c7d386d40c, type: 3}
+    frame: {fileID: 4300000, guid: d509ee122b5f7b5489e9dff538488461, type: 2}
+    visual: {fileID: 4300000, guid: ab536cb159f100743b869891d09a3459, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 8885673254878867021, guid: 578e454f3f6a38c45bc1039e7ffddc60, type: 3}
+    frame: {fileID: 4300000, guid: befa6b1fe90c764459a311285dabc025, type: 2}
+    visual: {fileID: 4300000, guid: 70c760c77a919b8498345286f21df1ae, type: 2}
+    floor: {fileID: 0}
+    leaves:
+    - mesh: {fileID: 4300000, guid: 450a8713ddbe1024b963ed21180ea92e, type: 2}
+      hinge: {x: -1.7431304, y: 0.25623286, z: 0.002404254}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: -1.2499962, y: 1.3334707, z: 0.002404254}
+        m_Extent: {x: 0.49313426, y: 1.0772378, z: 0.031355545}
+  - source: {fileID: -8761422196482149775, guid: 578e454f3f6a38c45bc1039e7ffddc60, type: 3}
+    frame: {fileID: 4300000, guid: 7a9013e32ebfe4c4494e46a196952f65, type: 2}
+    visual: {fileID: 4300000, guid: eb64f43e72896e4499447f8366c7564e, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -8817363269183680280, guid: 578e454f3f6a38c45bc1039e7ffddc60, type: 3}
+    frame: {fileID: 4300000, guid: c488ac33fbe132e4a943be8421931116, type: 2}
+    visual: {fileID: 4300000, guid: 29a5112e66edda148bed9349b9ac6dae, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -2745694067996812499, guid: 578e454f3f6a38c45bc1039e7ffddc60, type: 3}
+    frame: {fileID: 4300000, guid: fd9180ea8a6c52b45a4dc08cb4ea6fe1, type: 2}
+    visual: {fileID: 4300000, guid: a88036de81c97164da83061169eedfbe, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -2767406966590252241, guid: d847b54c70dcb4a4db0494690b5ac601, type: 3}
+    frame: {fileID: 4300000, guid: d4f7c2f4d29d7a54da8067e958747358, type: 2}
+    visual: {fileID: 4300000, guid: 8b858e757a4465747b10e5b5e3363e5f, type: 2}
+    floor: {fileID: 0}
+    leaves:
+    - mesh: {fileID: 4300000, guid: c143b406aaffbd746943557e76e16e01, type: 2}
+      hinge: {x: -2.468646, y: 1.2500002, z: -1.7414683}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: -2.468646, y: 2.3410254, z: -1.2495354}
+        m_Extent: {x: 0.00000047683716, y: 1.0910251, z: 0.49193287}
+  - source: {fileID: 3543309842140367246, guid: d847b54c70dcb4a4db0494690b5ac601, type: 3}
+    frame: {fileID: 4300000, guid: 2819cab44d7bb7c408ab79f3ebcf4a02, type: 2}
+    visual: {fileID: 4300000, guid: 8893b816f1abce14e801751d229da50f, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -2266335146826088439, guid: d847b54c70dcb4a4db0494690b5ac601, type: 3}
+    frame: {fileID: 4300000, guid: a63014ca029c4c94ab95397b6f1ca610, type: 2}
+    visual: {fileID: 4300000, guid: 3b29b40487809084aac7355d5231b5d6, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 8712383850951867551, guid: d847b54c70dcb4a4db0494690b5ac601, type: 3}
+    frame: {fileID: 4300000, guid: 955b9ba60e911034186eacc78960484c, type: 2}
+    visual: {fileID: 4300000, guid: 5cd515cdc97677c4497b096db481a8e5, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 8153779361303565607, guid: e8c31028dd47e8146808e99f93e30bee, type: 3}
+    frame: {fileID: 4300000, guid: b712dfee72968d94fb5f5b8820837582, type: 2}
+    visual: {fileID: 4300000, guid: 66ea360d604d57941aa244e18ff04bc8, type: 2}
+    floor: {fileID: 0}
+    leaves:
+    - mesh: {fileID: 4300000, guid: 610917ce4e8075842b5d5c8b4eef78fa, type: 2}
+      hinge: {x: -2.5024047, y: 1.2562327, z: 0.75686955}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: -2.5024047, y: 2.3334708, z: 1.2500038}
+        m_Extent: {x: 0.031355858, y: 1.0772381, z: 0.49313426}
+    - mesh: {fileID: 4300000, guid: 72afd69e6ae16104e9dec9d47e17d4ba, type: 2}
+      hinge: {x: 0.031354003, y: 1.2499998, z: -1.7423967}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 0.031354003, y: 2.3410249, z: -1.2504636}
+        m_Extent: {x: 0.00000013411045, y: 1.0910251, z: 0.4919331}
+  - source: {fileID: 3805681604858842017, guid: e8c31028dd47e8146808e99f93e30bee, type: 3}
+    frame: {fileID: 4300000, guid: 24fe226c62c0c3d4990877b34631ff33, type: 2}
+    visual: {fileID: 4300000, guid: a7532e75d05905f4b8c2b451824ec3e1, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -4231724439267516887, guid: e8c31028dd47e8146808e99f93e30bee, type: 3}
+    frame: {fileID: 4300000, guid: 4c9e23f3621ff0b409712c7949be8234, type: 2}
+    visual: {fileID: 4300000, guid: f0ae5eb8300255c44a52c84afe8fee69, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 3333384155122731612, guid: e8c31028dd47e8146808e99f93e30bee, type: 3}
+    frame: {fileID: 4300000, guid: 914e9921dff5c254d984eae82c6ea05b, type: 2}
+    visual: {fileID: 4300000, guid: 72e1814fdef05014fa691e03197b0ee9, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -3064511836909758718, guid: 3d30192929556e041abcb784abe5bd10, type: 3}
+    frame: {fileID: 4300000, guid: 4f1df2926b9955841beb34dfc916dd95, type: 2}
+    visual: {fileID: 4300000, guid: d2323b3dd58243d4889078390fcce164, type: 2}
+    floor: {fileID: 0}
+    leaves:
+    - mesh: {fileID: 4300000, guid: 3d6ccee3410c6aa46b8d747dbbf15bca, type: 2}
+      hinge: {x: 0.7568612, y: 1.2562315, z: -10.002403}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 1.2499957, y: 2.3334694, z: -10.002403}
+        m_Extent: {x: 0.4931345, y: 1.0772378, z: 0.03135538}
+    - mesh: {fileID: 4300000, guid: 8bc91285647754344b922358d175f7d3, type: 2}
+      hinge: {x: -1.7431312, y: 3.7562323, z: -2.4975953}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: -1.2499967, y: 4.8334703, z: -2.4975953}
+        m_Extent: {x: 0.4931345, y: 1.0772381, z: 0.031355858}
+    - mesh: {fileID: 4300000, guid: 9ba931d68354bd44bbe760d5d5294d94, type: 2}
+      hinge: {x: 2.5313535, y: 6.249999, z: -6.7423964}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: 2.5313535, y: 7.3410244, z: -6.2504635}
+        m_Extent: {x: 0, y: 1.0910254, z: 0.49193287}
+    - mesh: {fileID: 4300000, guid: 06ce8639122f19b449975d5bdc35f524, type: 2}
+      hinge: {x: -4.2414703, y: 1.2499992, z: -2.4686456}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: -3.749537, y: 2.3410244, z: -2.4686456}
+        m_Extent: {x: 0.49193335, y: 1.0910252, z: 0.00000047683716}
+  - source: {fileID: -3380344197466229600, guid: 3d30192929556e041abcb784abe5bd10, type: 3}
+    frame: {fileID: 4300000, guid: b5a7cdf68660df24aa4ef4def406af37, type: 2}
+    visual: {fileID: 4300000, guid: 3e3ac77bf7217b04cac5826f778af373, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -1338196402438091033, guid: 3d30192929556e041abcb784abe5bd10, type: 3}
+    frame: {fileID: 4300000, guid: 3217fa3ec96930840bbe69d0f66667da, type: 2}
+    visual: {fileID: 4300000, guid: 7efb5120122e0784eaefee2fcd2e15b5, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -6138949063904863950, guid: 3d30192929556e041abcb784abe5bd10, type: 3}
+    frame: {fileID: 4300000, guid: a32d3f66a6df07244bf1f8cb418109f8, type: 2}
+    visual: {fileID: 4300000, guid: cf098907c9ac80b4fb520f045869cd20, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: 6010440758812011820, guid: b96436b1032fa924c91b0c3db82a439c, type: 3}
+    frame: {fileID: 4300000, guid: 5fe77fb9cc25f1849939728e8ad32205, type: 2}
+    visual: {fileID: 4300000, guid: 9a351d602e23aca43ac877131860f007, type: 2}
+    floor: {fileID: 0}
+    leaves:
+    - mesh: {fileID: 4300000, guid: 2f2d0d7eb249da149b2ac4b00b6674e2, type: 2}
+      hinge: {x: -0.49239615, y: 0.50000024, z: 2.9191213}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: -0.0004632771, y: 1.5910254, z: 2.9191213}
+        m_Extent: {x: 0.49193287, y: 1.0910251, z: 0.0000010728836}
+    - mesh: {fileID: 4300000, guid: 4490b7859405c984eb487a9e45be337a, type: 2}
+      hinge: {x: -0.49239615, y: 8, z: 2.9191222}
+      lift: 0
+      openAngle: 100
+      interactionBounds:
+        m_Center: {x: -0.0004632771, y: 9.091025, z: 2.9191222}
+        m_Extent: {x: 0.49193287, y: 1.0910254, z: 0.0000010728836}
+  - source: {fileID: 1155065743897672747, guid: b96436b1032fa924c91b0c3db82a439c, type: 3}
+    frame: {fileID: 4300000, guid: 758cfc96156ec0245b27e1c50316d02e, type: 2}
+    visual: {fileID: 4300000, guid: 6ed98b8aec857354aaf3bfef0f6870f5, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -2609012533008072537, guid: b96436b1032fa924c91b0c3db82a439c, type: 3}
+    frame: {fileID: 4300000, guid: cf4a4569c5ce640439a9047626d3250c, type: 2}
+    visual: {fileID: 4300000, guid: 9de92b3270e0918499bf371bfd54475b, type: 2}
+    floor: {fileID: 0}
+    leaves: []
+  - source: {fileID: -4938611099511121700, guid: b96436b1032fa924c91b0c3db82a439c, type: 3}
+    frame: {fileID: 4300000, guid: 4efd491de3c3f104b80516da4c761a72, type: 2}
+    visual: {fileID: 4300000, guid: 2d83cfc87ab32dc48bbff1589df78262, type: 2}
+    floor: {fileID: 0}
+    leaves: []

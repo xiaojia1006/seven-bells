@@ -1,0 +1,49 @@
+PASS purchase updates inventory, gold and stock
+PASS equip updates attack
+PASS sale reserves equipped copy
+PASS locked item cannot be discarded or sold
+PASS shared item API adds potion stack
+PASS full health does not waste a potion
+PASS potion restores health and consumes one
+PASS mana potion restores mana
+PASS capacity fill 0
+PASS capacity fill 1
+PASS capacity fill 2
+PASS capacity fill 3
+PASS capacity fill 4
+PASS capacity fill 5
+PASS capacity fill 6
+PASS capacity fill 7
+PASS capacity fill 8
+PASS capacity fill 9
+PASS capacity fill 10
+PASS capacity fill 11
+PASS capacity fill 12
+PASS capacity fill 13
+PASS capacity fill 14
+PASS capacity fill 15
+PASS capacity fill 16
+PASS capacity fill 17
+PASS capacity fill 18
+PASS capacity fill 19
+PASS capacity fill 20
+PASS capacity fill 21
+PASS capacity fill 22
+PASS capacity fill 23
+PASS capacity fill 24
+PASS capacity fill 25
+PASS capacity fill 26
+PASS full pack purchase leaves gold and stock intact
+PASS full pack accepts an existing stack
+PASS full pack leaves quest reward unclaimed
+PASS quest reward enters inventory after making room
+PASS reward cannot be claimed twice
+PASS stack overflow is rejected
+PASS equipment rejects wrong slot
+PASS equip weapon and armor
+PASS reload preserves equipment, lock, vitals and order
+PASS opening pauses gameplay
+PASS market and backpack are mutually exclusive
+PASS journal replaces market
+PASS closing restores original pause and cursor state
+ALL CHECKS PASSED

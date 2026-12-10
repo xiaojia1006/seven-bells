@@ -1,6 +1,8 @@
 using UnityEngine;
 using Unity.Cinemachine;
 using UnityEngine.Rendering.Universal;
+using Unity.FantasyKingdom;
+using UnityEngine.EventSystems;
 #if ENABLE_INPUT_SYSTEM
 using UnityEngine.InputSystem;
 #endif
@@ -10,6 +12,13 @@ using UnityEngine.InputSystem;
 [DefaultExecutionOrder(100)]
 public class ThirdPersonCamera : MonoBehaviour
 {
+    public enum ViewMode
+    {
+        ThirdPerson,
+        FirstPerson,
+        God
+    }
+
     [Header("Follow")]
     public Transform target;
     public float height = 1.55f;
@@ -34,6 +43,14 @@ public class ThirdPersonCamera : MonoBehaviour
     [Header("Cursor")]
     public bool lockCursorOnStart = true;
 
+    [Header("View Modes")]
+    [Tooltip("Eye height used by first-person view, measured from the player root.")]
+    public float firstPersonEyeHeight = 1.55f;
+    [Tooltip("F5 toggles the scene's RTS camera. V toggles first-person view.")]
+    public bool enableViewModeHotkeys = true;
+    [Tooltip("Hide the player mesh while looking from inside the player.")]
+    public bool hideTargetInFirstPerson = true;
+
     float yaw, pitch, actualDistance, distanceVelocity;
     Vector3 smoothPivot, pivotVelocity;
     Transform previousTarget;
@@ -45,17 +62,158 @@ public class ThirdPersonCamera : MonoBehaviour
     bool previousPhysicalCamera;
     CursorLockMode previousCursorLock;
     bool previousCursorVisible;
+    bool cursorLockRequested;
     UniversalAdditionalCameraData cameraData;
     AntialiasingMode previousAntialiasing;
+    RTSCameraController rtsCameraController;
+    CinemachineBrain rtsBrain;
+    Transform godCameraTarget;
+    bool godMode;
+    bool firstPerson;
+    bool previousFirstPerson;
+    Renderer[] hiddenRenderers;
+    bool[] hiddenRendererStates;
 
-    Vector3 Pivot => target.position + Vector3.up * height;
+    Vector3 Pivot => target.position + Vector3.up * (firstPerson ? firstPersonEyeHeight : height);
 
     void OnEnable()
     {
         viewCamera = GetComponent<Camera>();
         previousCursorLock = Cursor.lockState;
         previousCursorVisible = Cursor.visible;
+        cursorLockRequested = lockCursorOnStart;
         previousTarget = null;
+        rtsCameraController = FindFirstObjectByType<RTSCameraController>(FindObjectsInactive.Include);
+        firstPerson = false;
+        godMode = false;
+    }
+
+    void HandleViewModeHotkeys()
+    {
+        if (!enableViewModeHotkeys || !Application.isFocused) return;
+        bool toggleGod = false;
+        bool toggleFirstPerson = false;
+#if ENABLE_INPUT_SYSTEM
+        var keyboard = Keyboard.current;
+        if (keyboard != null)
+        {
+            toggleGod = keyboard.f5Key.wasPressedThisFrame;
+            toggleFirstPerson = keyboard.vKey.wasPressedThisFrame;
+        }
+#elif ENABLE_LEGACY_INPUT_MANAGER
+        toggleGod = Input.GetKeyDown(KeyCode.F5);
+        toggleFirstPerson = Input.GetKeyDown(KeyCode.V);
+#endif
+        if (toggleGod) ToggleGodMode();
+        if (toggleFirstPerson) ToggleFirstPersonMode();
+    }
+
+    public ViewMode CurrentViewMode => godMode ? ViewMode.God : (firstPerson ? ViewMode.FirstPerson : ViewMode.ThirdPerson);
+
+    public void ToggleFirstPersonMode()
+    {
+        if (godMode)
+        {
+            ExitGodMode();
+            SetFirstPerson(true);
+            SetCursorLocked(true);
+            return;
+        }
+        SetFirstPerson(!firstPerson);
+        SetCursorLocked(true);
+    }
+
+    public void SetFirstPerson(bool enabled)
+    {
+        if (firstPerson == enabled) return;
+        firstPerson = enabled;
+        ApplyFirstPersonVisibility();
+        if (firstPerson)
+        {
+            pitch = Mathf.Clamp(pitch, -80f, 80f);
+            actualDistance = 0f;
+        }
+    }
+
+    public void ToggleGodMode()
+    {
+        if (godMode) ExitGodMode();
+        else EnterGodMode();
+    }
+
+    void EnterGodMode()
+    {
+        if (!rtsCameraController)
+            rtsCameraController = FindFirstObjectByType<RTSCameraController>(FindObjectsInactive.Include);
+        if (!rtsCameraController)
+        {
+            Debug.LogWarning("[Camera] F5 was pressed, but no RTSCameraController exists in the active scene.", this);
+            return;
+        }
+
+        previousFirstPerson = firstPerson;
+        SetFirstPerson(false);
+        ReleaseCamera();
+        ApplyCursorLock(false);
+        previousTarget = null;
+
+        godCameraTarget = rtsCameraController.CameraTarget;
+        if (!godCameraTarget)
+        {
+            var targetObject = new GameObject("GodCameraTarget");
+            godCameraTarget = targetObject.transform;
+            targetObject.hideFlags = HideFlags.DontSave;
+        }
+        if (target) godCameraTarget.position = target.position;
+        rtsCameraController.CameraTarget = godCameraTarget;
+
+        if (!rtsBrain) rtsBrain = GetComponent<CinemachineBrain>();
+        if (!rtsBrain) rtsBrain = gameObject.AddComponent<CinemachineBrain>();
+        rtsBrain.enabled = false;
+        rtsCameraController.gameObject.SetActive(true);
+        if (rtsCameraController.VirtualCamera)
+            rtsCameraController.VirtualCamera.gameObject.SetActive(true);
+        rtsBrain.enabled = true;
+        godMode = true;
+    }
+
+    void ExitGodMode()
+    {
+        if (!godMode) return;
+        if (rtsBrain) rtsBrain.enabled = false;
+        if (rtsCameraController && rtsCameraController.VirtualCamera)
+            rtsCameraController.VirtualCamera.gameObject.SetActive(false);
+        if (rtsCameraController) rtsCameraController.gameObject.SetActive(false);
+        godMode = false;
+        previousTarget = null;
+        SetFirstPerson(previousFirstPerson);
+    }
+
+    void ApplyFirstPersonVisibility()
+    {
+        if (firstPerson && hideTargetInFirstPerson && playerRoot)
+        {
+            if (hiddenRenderers != null) return;
+            hiddenRenderers = playerRoot.GetComponentsInChildren<Renderer>(true);
+            hiddenRendererStates = new bool[hiddenRenderers.Length];
+            for (int i = 0; i < hiddenRenderers.Length; i++)
+            {
+                hiddenRendererStates[i] = hiddenRenderers[i].enabled;
+                hiddenRenderers[i].enabled = false;
+            }
+        }
+        else RestoreTargetVisibility();
+    }
+
+    void RestoreTargetVisibility()
+    {
+        if (hiddenRenderers != null)
+        {
+            for (int i = 0; i < hiddenRenderers.Length; i++)
+                if (hiddenRenderers[i]) hiddenRenderers[i].enabled = hiddenRendererStates[i];
+            hiddenRenderers = null;
+            hiddenRendererStates = null;
+        }
     }
 
     void AcquireCamera()
@@ -81,7 +239,7 @@ public class ThirdPersonCamera : MonoBehaviour
             cameraData.antialiasing = AntialiasingMode.SubpixelMorphologicalAntiAliasing;
         }
         ownsCamera = true;
-        if (lockCursorOnStart) SetCursorLocked(true);
+        ApplyCursorLock(cursorLockRequested && Application.isFocused);
     }
 
     void ReleaseCamera()
@@ -97,14 +255,35 @@ public class ThirdPersonCamera : MonoBehaviour
         ownsCamera = false;
     }
 
-    static void SetCursorLocked(bool locked)
+    void SetCursorLocked(bool locked)
     {
-        Cursor.lockState = locked ? CursorLockMode.Locked : CursorLockMode.None;
-        Cursor.visible = !locked;
+        cursorLockRequested = locked;
+        ApplyCursorLock(locked && Application.isFocused);
+    }
+
+    static void ApplyCursorLock(bool locked)
+    {
+        var mode = locked ? CursorLockMode.Locked : CursorLockMode.None;
+        if (Cursor.lockState != mode) Cursor.lockState = mode;
+        if (Cursor.visible == locked) Cursor.visible = !locked;
+    }
+
+    void UpdateCursorLock(bool releasePressed, bool capturePressed, Vector2 mousePosition)
+    {
+        // Keep the player's intent through focus loss and temporary menu unlocks.
+        if (releasePressed) cursorLockRequested = false;
+        else if (capturePressed && mousePosition.x >= 0f && mousePosition.x < Screen.width
+            && mousePosition.y >= 0f && mousePosition.y < Screen.height
+            && (EventSystem.current == null || !EventSystem.current.IsPointerOverGameObject()))
+            cursorLockRequested = true;
+        ApplyCursorLock(cursorLockRequested && Application.isFocused);
     }
 
     void LateUpdate()
     {
+        if (FantasyKingdom.Quests.QuestJournal.IsAnyModalOpen) return;
+        HandleViewModeHotkeys();
+        if (godMode) return;
         if (!target)
         {
             ReleaseCamera();
@@ -117,8 +296,10 @@ public class ThirdPersonCamera : MonoBehaviour
         if (previousTarget != target)
         {
             previousTarget = target;
+            RestoreTargetVisibility();
             var player = target.GetComponentInParent<SimplePlayerController>();
             playerRoot = player ? player.transform : target;
+            ApplyFirstPersonVisibility();
             yaw = target.eulerAngles.y;
             pitch = Mathf.Clamp(initialPitch, minPitch, maxPitch);
             smoothPivot = Pivot;
@@ -129,14 +310,18 @@ public class ThirdPersonCamera : MonoBehaviour
 
         Vector2 look = Vector2.zero;
         float scroll = 0f;
+        bool cursorWasLocked = Cursor.lockState == CursorLockMode.Locked;
 #if ENABLE_INPUT_SYSTEM
         if (Application.isFocused)
         {
-            if (Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame) SetCursorLocked(false);
+            bool releasePressed = Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame;
+            bool capturePressed = Mouse.current != null
+                && (Mouse.current.leftButton.wasPressedThisFrame || Mouse.current.rightButton.wasPressedThisFrame);
+            UpdateCursorLock(releasePressed, capturePressed,
+                Mouse.current != null ? Mouse.current.position.ReadValue() : Vector2.zero);
             if (Mouse.current != null)
             {
-                if (Mouse.current.rightButton.wasPressedThisFrame) SetCursorLocked(true);
-                if (Cursor.lockState == CursorLockMode.Locked)
+                if (cursorWasLocked && Cursor.lockState == CursorLockMode.Locked)
                 {
                     look = Mouse.current.delta.ReadValue() * 0.1f;
                     scroll = Mouse.current.scroll.ReadValue().y * 0.002f;
@@ -146,9 +331,9 @@ public class ThirdPersonCamera : MonoBehaviour
 #elif ENABLE_LEGACY_INPUT_MANAGER
         if (Application.isFocused)
         {
-            if (Input.GetKeyDown(KeyCode.Escape)) SetCursorLocked(false);
-            if (Input.GetMouseButtonDown(1)) SetCursorLocked(true);
-            if (Cursor.lockState == CursorLockMode.Locked)
+            UpdateCursorLock(Input.GetKeyDown(KeyCode.Escape),
+                Input.GetMouseButtonDown(0) || Input.GetMouseButtonDown(1), Input.mousePosition);
+            if (cursorWasLocked && Cursor.lockState == CursorLockMode.Locked)
             {
                 look = new Vector2(Input.GetAxis("Mouse X"), Input.GetAxis("Mouse Y"));
                 scroll = Input.mouseScrollDelta.y * 0.24f;
@@ -160,6 +345,11 @@ public class ThirdPersonCamera : MonoBehaviour
         distance = Mathf.Clamp(distance - scroll, minimum, Mathf.Max(minimum, maxDistance));
         smoothPivot = Vector3.SmoothDamp(smoothPivot, Pivot, ref pivotVelocity, 1f / Mathf.Max(0.01f, followSmooth));
         Quaternion rotation = Quaternion.Euler(pitch, yaw, 0f);
+        if (firstPerson)
+        {
+            transform.SetPositionAndRotation(smoothPivot, rotation);
+            return;
+        }
         Vector3 direction = -(rotation * Vector3.forward);
         float safeDistance = distance;
         float radius = Mathf.Max(0.01f, collisionRadius);
@@ -176,10 +366,19 @@ public class ThirdPersonCamera : MonoBehaviour
         transform.SetPositionAndRotation(smoothPivot + direction * actualDistance, rotation);
     }
 
-    void OnDisable() => ReleaseCamera();
+    void OnDisable()
+    {
+        ExitGodMode();
+        SetFirstPerson(false);
+        RestoreTargetVisibility();
+        ReleaseCamera();
+    }
     void OnApplicationFocus(bool focused)
     {
-        if (!focused && ownsCamera) SetCursorLocked(false);
+        if (!ownsCamera || godMode) return;
+        if (!focused) ApplyCursorLock(false);
+        else if (!FantasyKingdom.Quests.QuestJournal.IsAnyModalOpen)
+            ApplyCursorLock(cursorLockRequested);
     }
     public float Yaw => yaw;
 }

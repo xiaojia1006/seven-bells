@@ -1,0 +1,91 @@
+Rogue import validation
+2026-12-04T16:54:39
+Avatar: valid Humanoid; imported clips: 76
+Renderers: 9; dedicated texture: 1024x1024; height: 2.372m
+Clip PickUp: 1.300s; moving bones=13
+Clip Sit_Floor_StandUp: 1.133s; moving bones=15
+Clip Walking_B: 1.067s; moving bones=15
+Clip Sit_Floor_Idle: 4.000s; moving bones=8
+Clip Running_Strafe_Right: 0.800s; moving bones=16
+Clip T-Pose: 0.033s; moving bones=0
+Clip 2H_Ranged_Aiming: 1.600s; moving bones=15
+Clip 2H_Ranged_Reload: 1.600s; moving bones=7
+Clip 1H_Ranged_Shooting: 1.600s; moving bones=13
+Clip 1H_Melee_Attack_Slice_Horizontal: 1.067s; moving bones=13
+Clip Lie_StandUp: 2.333s; moving bones=17
+Clip Unarmed_Melee_Attack_Punch_A: 1.467s; moving bones=12
+Clip Lie_Idle: 2.667s; moving bones=0
+Clip Spellcast_Long: 2.533s; moving bones=15
+Clip Use_Item: 1.600s; moving bones=7
+Clip 2H_Melee_Attack_Spin: 2.400s; moving bones=15
+Clip Sit_Chair_StandUp: 0.800s; moving bones=15
+Clip Spellcasting: 0.667s; moving bones=12
+Clip Jump_Idle: 1.067s; moving bones=13
+Clip Sit_Chair_Down: 0.800s; moving bones=14
+Clip 2H_Melee_Idle: 1.067s; moving bones=13
+Clip Jump_Land: 0.667s; moving bones=14
+Clip Walking_Backwards: 1.067s; moving bones=15
+Clip 1H_Melee_Attack_Slice_Diagonal: 1.000s; moving bones=15
+Clip 2H_Melee_Attack_Spinning: 0.667s; moving bones=15
+Clip Running_A: 0.800s; moving bones=16
+Clip 2H_Melee_Attack_Chop: 1.633s; moving bones=16
+Clip Cheer: 1.667s; moving bones=15
+Clip Sit_Chair_Idle: 3.600s; moving bones=6
+Clip Sit_Floor_Down: 1.000s; moving bones=15
+Clip Unarmed_Pose: 0.033s; moving bones=0
+Clip 2H_Ranged_Shoot: 1.067s; moving bones=15
+Clip Running_B: 1.067s; moving bones=14
+Clip Lie_Down: 3.000s; moving bones=15
+Clip Unarmed_Idle: 1.067s; moving bones=11
+Clip Walking_A: 1.067s; moving bones=15
+Clip 1H_Ranged_Aiming: 1.067s; moving bones=15
+Clip Unarmed_Melee_Attack_Kick: 0.933s; moving bones=15
+Clip Sit_Floor_Pose: 0.033s; moving bones=0
+Clip Spellcast_Raise: 2.100s; moving bones=15
+Clip Spellcast_Shoot: 0.933s; moving bones=14
+Clip Throw: 1.367s; moving bones=15
+Clip Dualwield_Melee_Attack_Slice: 1.167s; moving bones=15
+Clip Dualwield_Melee_Attack_Stab: 1.600s; moving bones=15
+Clip Hit_A: 0.667s; moving bones=13
+Clip Hit_B: 0.867s; moving bones=12
+Clip Idle: 1.067s; moving bones=10
+Clip Interact: 1.300s; moving bones=13
+Clip Jump_Full_Long: 2.333s; moving bones=14
+Clip Jump_Full_Short: 1.167s; moving bones=14
+Clip Death_A_Pose: 0.033s; moving bones=0
+Clip Death_B: 2.633s; moving bones=16
+Clip Death_B_Pose: 0.033s; moving bones=0
+Clip Dodge_Backward: 0.400s; moving bones=14
+Clip Dodge_Forward: 0.400s; moving bones=15
+Clip Dodge_Left: 0.400s; moving bones=15
+Clip Dodge_Right: 0.400s; moving bones=15
+Clip Dualwield_Melee_Attack_Chop: 1.267s; moving bones=13
+Clip 1H_Melee_Attack_Stab: 1.600s; moving bones=12
+Clip 1H_Melee_Attack_Chop: 1.067s; moving bones=15
+Clip Block_Hit: 1.067s; moving bones=14
+Clip Blocking: 1.067s; moving bones=12
+Clip 2H_Melee_Attack_Slice: 1.100s; moving bones=12
+Clip 2H_Ranged_Shooting: 1.067s; moving bones=14
+Clip Unarmed_Melee_Attack_Punch_B: 1.667s; moving bones=15
+Clip Jump_Start: 0.600s; moving bones=14
+Clip 1H_Ranged_Reload: 1.167s; moving bones=13
+Clip 1H_Ranged_Shoot: 1.067s; moving bones=15
+Clip Block: 1.067s; moving bones=14
+Clip Block_Attack: 1.067s; moving bones=14
+Clip Lie_Pose: 0.033s; moving bones=0
+Clip Sit_Chair_Pose: 0.033s; moving bones=0
+Clip Walking_C: 1.600s; moving bones=12
+Clip Death_A: 0.800s; moving bones=15
+Clip 2H_Melee_Attack_Stab: 1.600s; moving bones=15
+Clip Running_Strafe_Left: 0.800s; moving bones=16
+Locomotion speed=0: moving bones=10
+Locomotion speed=3.5: moving bones=15
+Locomotion speed=7: moving bones=16
+Melee Attack_1: moving bones=15; returned to Locomotion
+Melee Attack_2: moving bones=13; returned to Locomotion
+Melee Attack_3: moving bones=15; returned to Locomotion
+Airborne -> Landing -> Locomotion: passed
+Buffered melee combo: Attack_1 -> Attack_2 -> Attack_3 -> Locomotion; movement released.
+Movement integration: walk 1.750m/0.5s; jump height 1.140m; grounded after landing; wall blocks running; Attack() starts attack.
+Rogue equipment v1: Knife + Knife_Offhand; alternative weapons hidden.
+PASS: import, material, avatar, all animation samples, locomotion, attacks and landing transitions.

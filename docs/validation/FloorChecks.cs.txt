@@ -1,0 +1,24 @@
+using System;
+using System.IO;
+using System.Linq;
+using UnityEditor;
+using UnityEngine;
+public static class FloorChecks {
+ public static void Run(){
+ FloorRepair.Run();var catalog=Resources.Load<DoorModelCatalog>("WoodenDoorCatalog");var report=new System.Text.StringBuilder();int total=0;
+ foreach(var e in catalog.entries.Where(x=>x.floor)){
+ var go=new GameObject("Floor");var collider=go.AddComponent<MeshCollider>();collider.sharedMesh=e.floor;
+ foreach(var l in e.leaves){var b=l.interactionBounds;Vector3 n=b.size.x>b.size.z?Vector3.forward:Vector3.right;if(Vector3.Dot(e.floor.bounds.center-b.center,n)<0)n=-n;var point=b.center+n*.35f;point.y=b.min.y+1;
+ if(!collider.Raycast(new Ray(point,Vector3.down),out var hit,2)||Mathf.Abs(hit.point.y-(b.min.y-.008f))>.02f)throw new Exception("Missing floor behind "+e.frame.name);
+ var leaf=new GameObject("Door");var d=leaf.AddComponent<InteractiveDoor>();d.hingeLocalPosition=l.hinge;d.RefreshClosedPose();d.Toggle();for(int i=0;i<120;i++)d.Advance(1f/60);if(!d.IsOpen||d.IsMoving)throw new Exception("Open failed");d.Toggle();for(int i=0;i<120;i++)d.Advance(1f/60);if(d.IsOpen||d.IsMoving)throw new Exception("Close failed");UnityEngine.Object.DestroyImmediate(leaf);total++;
+ }
+ report.AppendLine("PASS "+e.frame.name+" fixed floor / threshold height / door open-close");UnityEngine.Object.DestroyImmediate(go);
+ }
+ File.WriteAllText("../floor-checks.txt",report+"TOTAL doors="+total);
+ var entry=catalog.entries.First(x=>x.frame.name=="Preset_House_02_B_LOD0_DoorFrame");var mat=new Material(Shader.Find("Unlit/Texture"));mat.mainTexture=AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/Atlas.tga");
+ var building=new GameObject("House");building.AddComponent<MeshFilter>().sharedMesh=entry.visual;building.AddComponent<MeshRenderer>().sharedMaterial=mat;
+ var floor=new GameObject("Floor");floor.AddComponent<MeshFilter>().sharedMesh=entry.floor;floor.AddComponent<MeshRenderer>().sharedMaterial=mat;
+ var camera=new GameObject("Camera").AddComponent<Camera>();camera.transform.position=new Vector3(-1.25f,4.4f,3);camera.transform.LookAt(new Vector3(-1.25f,1.25f,-1.5f));camera.nearClipPlane=.03f;camera.backgroundColor=Color.cyan;camera.clearFlags=CameraClearFlags.SolidColor;camera.fieldOfView=65;
+ var rt=new RenderTexture(800,600,24);camera.targetTexture=rt;ShaderUtil.allowAsyncCompilation=false;camera.Render();RenderTexture.active=rt;var image=new Texture2D(800,600,TextureFormat.RGB24,false);image.ReadPixels(new Rect(0,0,800,600),0,0);image.Apply();File.WriteAllBytes("../floor-preview.png",image.EncodeToPNG());
+ }
+}

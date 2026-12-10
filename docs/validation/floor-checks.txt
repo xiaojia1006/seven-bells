@@ -1,0 +1,17 @@
+PASS Preset_House_01_A_LOD0_DoorFrame fixed floor / threshold height / door open-close
+PASS Preset_House_01_B_LOD0_DoorFrame fixed floor / threshold height / door open-close
+PASS Preset_House_02_A_LOD0_DoorFrame fixed floor / threshold height / door open-close
+PASS Preset_House_02_B_LOD0_DoorFrame fixed floor / threshold height / door open-close
+PASS Preset_House_02_C_LOD0_DoorFrame fixed floor / threshold height / door open-close
+PASS Preset_House_03_LOD0_DoorFrame fixed floor / threshold height / door open-close
+PASS Preset_House_04_LOD0_DoorFrame fixed floor / threshold height / door open-close
+PASS Preset_House_05_LOD0_DoorFrame fixed floor / threshold height / door open-close
+PASS Preset_House_06_LOD0_DoorFrame fixed floor / threshold height / door open-close
+PASS Preset_House_07_LOD0_DoorFrame fixed floor / threshold height / door open-close
+PASS Preset_House_09_A_LOD0_DoorFrame fixed floor / threshold height / door open-close
+PASS Preset_House_09_B_LOD0_DoorFrame fixed floor / threshold height / door open-close
+PASS Preset_House_09_C_LOD0_DoorFrame fixed floor / threshold height / door open-close
+PASS Preset_House_09_D_LOD0_DoorFrame fixed floor / threshold height / door open-close
+PASS Preset_House_Archway_02_LOD0_DoorFrame fixed floor / threshold height / door open-close
+PASS Preset_House_Windmill_01_LOD0_DoorFrame fixed floor / threshold height / door open-close
+TOTAL doors=18
